@@ -1,2 +1,86 @@
-# tram-ai-thuc-chien
-tram-ai-thuc-chien
+# Trạm AI Thực Chiến, Git Library
+
+Kho repo, skill và giáo trình AI thực chiến của SPART AI (Smart Partner AI).
+Website tĩnh, không backend, không cần build. Mở trang chính là `index.html`.
+
+Trang live: https://tramaithucchien.vercel.app
+
+## Nội dung
+
+- **Thư Viện Git**: hơn 1.100 repo GitHub chọn lọc, kèm bài review chấm điểm theo 8 tiêu chí.
+- **Thư Viện Claude**: thư viện Claude cơ bản theo ngành nghề, prompt và skill.
+- **Skill Edit Video**: thư viện 101+ phong cách video và repo edit video mã nguồn mở.
+- **Thư Viện YouTube**: giáo trình làm YouTube (Skool OBF) và giáo trình viết kịch bản chuyên gia.
+- **Giới Thiệu**: giới thiệu SPART AI, Văn phòng AI và đội ngũ sáng lập.
+
+## Chạy local
+
+Không cần cài dependency. Chỉ cần một static server trỏ vào thư mục này.
+
+```bash
+# Cách 1: Python
+python3 -m http.server 8000
+
+# Cách 2: Node
+npx serve .
+
+# Cách 3: VS Code, extension Live Server, chuột phải index.html, Open with Live Server
+```
+
+Mở trình duyệt tại `http://localhost:8000`.
+
+## Deploy
+
+Đây là website tĩnh. Deploy bằng cách đưa toàn bộ thư mục này lên bất kỳ static host nào:
+
+- **Vercel**: `vercel deploy --prod` trong thư mục này, hoặc import repo trên vercel.com.
+- **Netlify**: kéo thả thư mục vào Netlify Drop, hoặc nối repo rồi deploy.
+- **GitHub Pages**: bật Pages cho repo, chọn branch chính, thư mục gốc `/`.
+
+## Cấu trúc
+
+```
+index.html                  Trang chính (SPA, toàn bộ giao diện và dữ liệu repo)
+assets/
+  reviews-data.js           Dữ liệu bài review (1.115 repo, chấm điểm 8 tiêu chí)
+  claude-data.js            Dữ liệu Thư Viện Claude (ngành nghề, prompt, skill)
+  experts-data.js           Dữ liệu giáo trình viết kịch bản chuyên gia
+  obf-data.js               Dữ liệu giáo trình YouTube Skool OBF
+  i18n.js / i18n-en.js      Engine và từ điển dịch VI/EN
+  i18n-data-en.js           Từ điển dịch cho dữ liệu (repo, bài học, skill)
+  orbital-sphere.js         Quả cầu hạt hero (WebGL / canvas 2D dự phòng)
+  three.min.js              Thư viện three.js (vendor local, không dùng CDN)
+  covers/                   Ảnh bìa repo (1200x600)
+  covers-fixed/             Ảnh bìa repo vẽ lại cho các repo tên dài bị cắt chữ
+  repos/                    Ảnh bìa OG gốc của repo
+  experts/                  Ảnh minh họa giáo trình viết kịch bản
+  obf/                      Ảnh minh họa giáo trình OBF
+  posters/                  Poster video
+  spart-ai-mark.jpg         Logo SPART AI (biểu tượng)
+  spart-ai-logo.jpg         Logo SPART AI (đầy đủ)
+  tra-da.jpg                Ảnh trà đá (mục Mời trà đá)
+  vietqr-tra-da.png         Mã VietQR ủng hộ (mục Mời trà đá)
+  van-phong-ai-poster.jpg   Poster video Văn phòng AI
+icon.webp                   Favicon / icon của trang
+```
+
+Dữ liệu repo và review lấy từ GitHub API và README thật, chấm điểm theo khung mẫu 8 tiêu chí.
+Số liệu tổng (tổng repo, tổng sao, số chủ đề) được tính trực tiếp từ dữ liệu lúc hiển thị,
+không ghi cứng.
+
+## Lưu ý về dữ liệu nhạy cảm
+
+Repo này là bản công khai phục vụ truy cập, nghiên cứu và kiểm định mã nguồn.
+Một số thông tin cá nhân trong bản gốc đã được thay bằng placeholder `x`:
+
+- Số tài khoản ngân hàng trong mục Mời trà đá (alt text ảnh VietQR và bản dịch EN).
+- Số điện thoại Zalo trong nút Zalo nổi và chân trang.
+- Mã mời nhóm Zalo trong tab Giới thiệu.
+
+Chức năng Zalo và VietQR trên bản live không bị ảnh hưởng. Nếu cần khôi phục các
+thông tin này trong bản deploy riêng, thay placeholder `x` bằng giá trị thật.
+
+## Giấy phép
+
+Nội dung giáo trình và bài review thuộc SPART AI. Các repo được liệt kê giữ nguyên
+giấy phép mã nguồn mở của từng repo gốc trên GitHub.
