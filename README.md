@@ -59,9 +59,9 @@ assets/
   spart-ai-mark.jpg         Logo SPART AI (biểu tượng)
   spart-ai-logo.jpg         Logo SPART AI (đầy đủ)
   tra-da.jpg                Ảnh trà đá (mục Mời trà đá)
-  vietqr-tra-da.png         Mã VietQR ủng hộ (mục Mời trà đá)
+  vietqr-tra-da.png         Mã VietQR ủng hộ (không nằm trong repo)
   van-phong-ai-poster.jpg   Poster video Văn phòng AI
-  favicon.svg, favicon-32.png, apple-touch-icon.png   Icon của trang
+  favicon-32.png, favicon-192.png, apple-touch-icon.png   Icon của trang
   og-cover.jpg              Ảnh xem trước khi chia sẻ link (1200x630)
 ```
 
@@ -72,14 +72,9 @@ không ghi cứng.
 ## Lưu ý về dữ liệu nhạy cảm
 
 Repo này là bản công khai phục vụ truy cập, nghiên cứu và kiểm định mã nguồn.
-Một số thông tin cá nhân trong bản gốc đã được thay bằng placeholder `x`:
-
-- Số tài khoản ngân hàng trong mục Mời trà đá: đã bỏ hẳn khỏi trang, không còn placeholder.
-- Số điện thoại Zalo trong nút Zalo nổi và chân trang.
-- Mã mời nhóm Zalo trong tab Giới thiệu.
-
-Chức năng Zalo và VietQR trên bản live không bị ảnh hưởng. Nếu cần khôi phục các
-thông tin này trong bản deploy riêng, thay placeholder `x` bằng giá trị thật.
+Số tài khoản ngân hàng và ảnh mã VietQR (`assets/vietqr-tra-da.png`) trong mục Mời trà đá
+không nằm trong repo. Khi thiếu ảnh này, trang tự ẩn khung mã và thông tin chuyển khoản.
+Bản deploy riêng có thể thêm ảnh vào đúng đường dẫn trên để hiện lại mã.
 
 ## Giấy phép
 

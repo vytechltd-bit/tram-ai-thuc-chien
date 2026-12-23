@@ -1,5 +1,6 @@
 /* Từ điển dịch tiếng Anh cho Git Library. Khóa là chuỗi tiếng Việt đã chuẩn hóa khoảng trắng. */
 window.GL_I18N_EN = {
+"Mã ủng hộ đang tạm ẩn. Cảm ơn bạn đã có lòng!": "The donation code is hidden for now. Thank you for the kind thought!",
 "Git Library · Trạm AI Thực Chiến - SPART AI": "Git Library · Hands-on AI Station - SPART AI",
 "Trạm AI Thực Chiến · SPART AI": "Hands-on AI Station · SPART AI",
 "Trạm AI Thực Chiến - SPART AI": "Hands-on AI Station - SPART AI",
