@@ -593,7 +593,7 @@ window.TRAM_SKILLS = {
     },
     {
      "t": "Phục hồi khuôn mặt mờ",
-     "d": "CodeFormer dựng lại mắt, môi và đường nét, ở mức can thiệp vừa phải để hạn chế lệch mặt so với người thật."
+     "d": "CodeFormer dựng lại mắt, môi và đường nét, ở mức can thiệp vừa phải để hạn chế lệch mặt so với người thật. Bước này chỉ dùng cho ảnh cá nhân, phi thương mại."
     },
     {
      "t": "Cân sáng và màu",
@@ -611,7 +611,7 @@ window.TRAM_SKILLS = {
    "steps": [
     {
      "t": "Đưa ảnh",
-     "d": "Gửi đường dẫn ảnh và nói mục đích dùng: ảnh đại diện, hồ sơ hay ảnh kỷ niệm."
+     "d": "Gửi đường dẫn ảnh và nói dùng cho cá nhân hay cho kinh doanh, để AI chọn đúng các bước được phép chạy."
     },
     {
      "t": "Xem bản đầu",
@@ -661,6 +661,7 @@ window.TRAM_SKILLS = {
     "Làm nét ảnh món ăn D:\\quan\\pho-bo.png, ảnh không có người nên chỉ chỉnh nét và màu."
    ],
    "limits": [
+    "CodeFormer có giấy phép phi thương mại. Ảnh dùng để bán hàng, quảng cáo hay trả khách sẽ bỏ bước phục hồi khuôn mặt, chỉ làm nét toàn ảnh, cân màu và làm đẹp da.",
     "Khuôn mặt quá nhỏ hoặc mờ nặng có thể ra khác người thật, vì chi tiết mất đi phải do mô hình đoán lại.",
     "Vùng nền có màu gần màu da có thể bị làm mịn và sáng theo.",
     "Không thay trang phục, kiểu tóc hay bối cảnh."
@@ -669,7 +670,7 @@ window.TRAM_SKILLS = {
     "Người cần cứu ảnh chân dung cũ",
     "Người làm ảnh đại diện, ảnh CV",
     "Shop chỉnh ảnh chụp bằng điện thoại",
-    "Tiệm ảnh nhận phục hồi ảnh"
+    "Gia đình muốn làm lại ảnh kỷ niệm"
    ],
    "tags": [
     "làm nét ảnh",
@@ -899,14 +900,14 @@ window.TRAM_SKILLS = {
    "groups": [
     "image"
    ],
-   "short": "Đưa ảnh mẫu, nhận ảnh có bối cảnh và góc máy tương tự, người trong ảnh thay bằng nhân vật thương hiệu.",
+   "short": "Đưa ảnh mẫu, nhận ảnh có bối cảnh và góc máy tương tự, người trong ảnh thay bằng nhân vật của bạn.",
    "intro": [
-    "Bạn thấy một bộ ảnh có bối cảnh, góc máy và ánh sáng đúng ý, chỉ cần người trong ảnh là gương mặt của kênh mình. Gửi ảnh mẫu lên, skill tạo ảnh mới bám theo khung cảnh đó và thay người bằng nhân vật thương hiệu.",
-    "Nhân vật được khóa cả gương mặt lẫn trang phục, nên các ảnh dùng chung một nhận diện. Bộ skill có sẵn nhân vật mẫu là cô gái áo vàng. Muốn dùng nhân vật của bạn, thay ảnh gốc và phần tả trang phục một lần theo hướng dẫn cài."
+    "Bạn thấy một bộ ảnh có bối cảnh, góc máy và ánh sáng đúng ý, chỉ cần người trong ảnh là gương mặt của kênh mình. Gửi ảnh mẫu lên, skill tạo ảnh mới bám theo khung cảnh đó và thay người bằng nhân vật của bạn.",
+    "Lần đầu, bạn đưa một ảnh nhân vật và đặt tên gọi cho nhân vật đó. Skill khóa cả gương mặt lẫn trang phục trong ảnh này, nên mọi ảnh làm sau đều chung một nhận diện."
    ],
    "input": [
-    "Một hoặc nhiều ảnh mẫu muốn làm theo",
-    "Ảnh nhân vật của bạn, nếu không dùng cô gái áo vàng có sẵn"
+    "Một ảnh nhân vật của bạn, rõ mặt và thấy trọn trang phục",
+    "Một hoặc nhiều ảnh mẫu muốn làm theo"
    ],
    "output": [
     "Mỗi ảnh mẫu một ảnh mới, trả theo đúng thứ tự",
@@ -927,7 +928,7 @@ window.TRAM_SKILLS = {
     },
     {
      "t": "Đổi dáng khi không hợp đồ",
-     "d": "Dáng trong ảnh mẫu không hợp với váy dài thì chuyển sang dáng tự nhiên hơn, vẫn giữ không gian và góc nhìn."
+     "d": "Dáng trong ảnh mẫu không hợp với trang phục của nhân vật thì chuyển sang dáng tự nhiên hơn, vẫn giữ không gian và góc nhìn."
     },
     {
      "t": "Không tự thêm chữ",
@@ -936,8 +937,8 @@ window.TRAM_SKILLS = {
    ],
    "steps": [
     {
-     "t": "Chọn nhân vật",
-     "d": "Dùng cô gái áo vàng có sẵn hoặc thay bằng nhân vật của bạn trước lần dùng đầu."
+     "t": "Cài nhân vật",
+     "d": "Gửi ảnh nhân vật, đặt tên gọi và xác nhận bạn được phép dùng hình người đó."
     },
     {
      "t": "Gửi ảnh mẫu",
@@ -959,13 +960,13 @@ window.TRAM_SKILLS = {
     },
     {
      "t": "Ảnh rõ mặt của nhân vật",
-     "d": "Chỉ cần khi thay nhân vật mẫu. Ảnh nên thấy cả trang phục, và bạn phải có quyền dùng hình người đó."
+     "d": "Ảnh một người, đủ sáng, nhìn gần thẳng, thấy cả trang phục. Dùng ảnh của chính bạn, người đã đồng ý hoặc nhân vật do AI tạo."
     }
    ],
    "setup": [
-    "Bỏ qua các bước dưới nếu bạn dùng nhân vật mẫu cô gái áo vàng.",
-    "Chép ảnh nhân vật của bạn vào thư mục assets của skill, đặt đúng tên co-gai-ao-vang-face-brand.jpg để thay ảnh cũ.",
-    "Nói với AI: “Sửa phần tả trang phục và tên nhân vật trong skill hoán đổi nhân vật cho khớp ảnh mới”."
+    "Gửi ảnh nhân vật và nói: “Cài nhân vật này cho skill hoán đổi nhân vật, tên gọi là ...”.",
+    "AI lưu ảnh cùng phần tả trang phục vào thư mục assets của skill để lần sau không hỏi lại.",
+    "Muốn đổi nhân vật, gửi ảnh mới và yêu cầu AI thay ảnh cũ."
    ],
    "platforms": [
     "codex",
@@ -973,12 +974,12 @@ window.TRAM_SKILLS = {
    ],
    "platformNote": "Claude không tạo được ảnh AI, chỉ soạn được câu lệnh cho từng ảnh mẫu để bạn dán sang nơi khác.",
    "prompts": [
-    "Tạo cho cô gái áo vàng một hình ảnh tương tự hình ảnh tham chiếu.",
+    "Tạo cho nhân vật của tôi một hình ảnh tương tự hình ảnh tham chiếu.",
     "Hoán đổi nhân vật trong 10 ảnh này, trả kết quả đúng thứ tự từ 1 đến 10.",
-    "Thay nhân vật trong ảnh quán cà phê này bằng mặt thương hiệu, đổi khung sang 9:16."
+    "Thay người trong ảnh quán cà phê này bằng nhân vật của tôi, đổi khung sang 9:16."
    ],
    "limits": [
-    "Nhân vật có sẵn mặc cố định áo quây vàng in chữ và váy trắng dài, muốn bộ khác phải sửa skill.",
+    "Trang phục cố định theo ảnh nhân vật, muốn bộ đồ khác phải đưa ảnh nhân vật mới.",
     "Ảnh được AI vẽ lại, nên bối cảnh giống ảnh mẫu nhưng không trùng từng chi tiết.",
     "Mặt có thể lệch ở ảnh chụp xa hoặc góc nghiêng nhiều.",
     "Mỗi lần cài chỉ khóa một nhân vật."

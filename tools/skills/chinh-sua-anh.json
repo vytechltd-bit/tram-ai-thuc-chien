@@ -27,7 +27,7 @@
   },
   {
    "t": "Phục hồi khuôn mặt mờ",
-   "d": "CodeFormer dựng lại mắt, môi và đường nét, ở mức can thiệp vừa phải để hạn chế lệch mặt so với người thật."
+   "d": "CodeFormer dựng lại mắt, môi và đường nét, ở mức can thiệp vừa phải để hạn chế lệch mặt so với người thật. Bước này chỉ dùng cho ảnh cá nhân, phi thương mại."
   },
   {
    "t": "Cân sáng và màu",
@@ -45,7 +45,7 @@
  "steps": [
   {
    "t": "Đưa ảnh",
-   "d": "Gửi đường dẫn ảnh và nói mục đích dùng: ảnh đại diện, hồ sơ hay ảnh kỷ niệm."
+   "d": "Gửi đường dẫn ảnh và nói dùng cho cá nhân hay cho kinh doanh, để AI chọn đúng các bước được phép chạy."
   },
   {
    "t": "Xem bản đầu",
@@ -95,6 +95,7 @@
   "Làm nét ảnh món ăn D:\\quan\\pho-bo.png, ảnh không có người nên chỉ chỉnh nét và màu."
  ],
  "limits": [
+  "CodeFormer có giấy phép phi thương mại. Ảnh dùng để bán hàng, quảng cáo hay trả khách sẽ bỏ bước phục hồi khuôn mặt, chỉ làm nét toàn ảnh, cân màu và làm đẹp da.",
   "Khuôn mặt quá nhỏ hoặc mờ nặng có thể ra khác người thật, vì chi tiết mất đi phải do mô hình đoán lại.",
   "Vùng nền có màu gần màu da có thể bị làm mịn và sáng theo.",
   "Không thay trang phục, kiểu tóc hay bối cảnh."
@@ -103,7 +104,7 @@
   "Người cần cứu ảnh chân dung cũ",
   "Người làm ảnh đại diện, ảnh CV",
   "Shop chỉnh ảnh chụp bằng điện thoại",
-  "Tiệm ảnh nhận phục hồi ảnh"
+  "Gia đình muốn làm lại ảnh kỷ niệm"
  ],
  "tags": [
   "làm nét ảnh",
