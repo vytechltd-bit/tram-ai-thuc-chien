@@ -297,6 +297,10 @@ html[data-theme="dark"] #viewRepo .dash{--card:#141414;--card2:#26221a;--line:#2
 @media (max-width:700px){
   .hero{--gut:16px}
   .hero-stats{grid-template-columns:repeat(2,1fr)}
+  /* Nút Combo Skill chiếm trọn hàng đầu, hai nút còn lại chung hàng dưới */
+  .hero-ctas{gap:10px}
+  .hero-cta-primary{flex:1 0 100%;justify-content:center}
+  .hero-cta-ghost{flex:1 1 auto;justify-content:center;padding:13px 12px;font-size:14.5px;white-space:nowrap}
   .hstat-num{font-size:26px}
 }
 
@@ -1150,7 +1154,8 @@ html[data-theme="dark"] #viewClaude{--cl-teal:#5ec2ae;--cl-teal-soft:#17332d;--c
           <h1>Kho tri thức AI<br>repo và kỹ năng<br><span class="accent">thực chiến</span></h1>
           <p class="hero-desc">Khám phá hơn 1,000 repo, công cụ và hướng dẫn chọn lọc dành cho AI Agent, lập trình, dữ liệu và tự học.</p>
           <div class="hero-ctas">
-            <a class="hero-cta-primary" href="#browseTitle">Khám phá thư viện <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="hero-cta-primary" href="goi.html">Combo Skill <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="hero-cta-ghost" href="#browseTitle">Khám phá thư viện</a>
             <a class="hero-cta-ghost" href="#/gioi-thieu"><img src="assets/spart-ai-mark.jpg" alt="" width="20" height="20" style="border-radius:5px;display:block"> Spart AI <svg class="gh-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
           <div class="hero-stats" id="heroStats" aria-label="Số liệu thư viện"></div>
