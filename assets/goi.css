@@ -101,6 +101,17 @@ section.hero{padding-top:44px}
 .steps b,.steps span{display:block}
 .steps span{color:var(--muted);font-size:14.5px}
 
+.pay{margin-top:18px;padding:30px 36px;background:var(--card);border:1px solid var(--line2);border-radius:18px;scroll-margin-top:90px}
+.pay label{display:block;font-weight:700;margin-bottom:8px}
+.pay h3{font-size:21px;font-weight:800}
+.qr{display:flex;gap:34px;align-items:center}
+.qr img{flex:none;width:240px;height:240px;object-fit:contain;background:#fff;border-radius:12px;padding:8px}
+.qr dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 22px;margin:16px 0 0}
+.qr dt{color:var(--muted)}
+.qr dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+#ckNoiDung,.new-code{font-family:var(--mono)}
+.new-code{margin:14px 0 20px;font-size:clamp(19px,3vw,30px);font-weight:600;color:var(--accent);overflow-wrap:anywhere}
+
 /* Nhập mã */
 .unlock{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:36px;align-items:center;background:var(--card);border:1px solid var(--line2);border-radius:18px;padding:36px}
 .unlock h2{margin-bottom:10px}
@@ -179,7 +190,9 @@ footer b{color:var(--ink)}
   section.hero{padding-top:30px;gap:32px}
   .brand small{display:none}
   .wall{height:300px}
-  .plan-in,.plan-buy,.unlock{padding:24px 20px}
+  .plan-in,.plan-buy,.unlock,.pay{padding:24px 20px}
+  .qr{flex-direction:column;gap:20px}
+  .qr>div{width:100%}
   .checks,.steps{grid-template-columns:minmax(0,1fr)}
   .steps{gap:18px}
   .field{flex-direction:column}

@@ -1,22 +1,19 @@
 /* Trang gói trọn bộ.
    Repo này công khai: KHÔNG đặt mã, link Google Drive hay nội dung trả phí ở đây.
    Trình duyệt chỉ hỏi máy chủ, máy chủ quyết định có mở khóa hay không:
-     GET    /api/kho      -> 200 {khach, hetHan} nếu cookie phiên còn hạn, 401 nếu chưa nhập mã
+     GET    /api/kho      -> 200 {khach, hetHan} nếu cookie phiên còn hạn, 401 nếu chưa nhập mã,
+                          403 mã bị khóa, 410 hết hạn
      POST   /api/mo-khoa  {ma} -> 200 {khach, hetHan} và đặt cookie httpOnly;
                           404 sai mã, 403 mã bị khóa, 409 quá số máy, 410 hết hạn, 429 thử quá nhiều
      POST   /api/tai      {slug} hoặc {tatCa: true} -> 200 {url} là link tải tạm, hết hạn sau ít phút
      DELETE /api/kho      -> 200 {} và xóa cookie phiên
+     POST   /api/don      {lienHe} -> 200 thông tin chuyển khoản; 503 chưa mở bán
+     GET    /api/don      -> 200 đơn đang có, kèm {ma} khi tiền đã về; 404 chưa có đơn
 */
 (function () {
   "use strict";
 
-  /* ---------- Thông tin gói: giá trị null hiện thành ô "chờ chốt" ---------- */
-  var GOI = {
-    ten: null,       // ví dụ "Gói Trạm AI Trọn Bộ"
-    gia: null,       // ví dụ "999.000đ"
-    thoiHan: null,   // ví dụ "Dùng trọn đời" hoặc "Dùng trong 1 năm"
-    zalo: "https://zalo.me/0968126922"
-  };
+  var GOI = window.TRAM_GOI;
 
   var LOI = {
     404: "Mã này không đúng. Bạn kiểm tra lại từng ký tự, hoặc dán nguyên mã từ tin nhắn.",
@@ -57,14 +54,15 @@
   }
   function bao(el, chu, loai) { el.textContent = chu; el.className = "msg" + (loai ? " " + loai : ""); }
 
+  function tien(n) { return Number(n).toLocaleString("vi-VN") + "đ"; }
+
   /* ---------- Phần giới thiệu gói ---------- */
   var tong = KHO.items.length;
   var soAgent = KHO.items.filter(function (x) { return x.kind === "agent"; }).length;
   document.querySelectorAll("[data-tong]").forEach(function (el) { el.textContent = tong; });
   dienHoacCho($("tenGoi"), GOI.ten, "Tên gói: chờ chốt");
-  dienHoacCho($("gia"), GOI.gia, "Giá: chờ chốt");
+  dienHoacCho($("gia"), GOI.gia && tien(GOI.gia), "Giá: chờ chốt");
   dienHoacCho($("thoiHan"), GOI.thoiHan, "Thời hạn: chờ chốt");
-  $("nutMua").href = GOI.zalo;
   [(tong - soAgent) + " skill", soAgent + " AI agent"]
     .concat(KHO.groups.map(function (g) {
       return g.name + ": " + KHO.items.filter(function (x) { return x.groups.indexOf(g.id) > -1; }).length + " sản phẩm";
@@ -202,9 +200,9 @@
       bao(tb, "Đang tải: " + ten + ".", "ok");
       location.assign(d.url);
     }).catch(function (err) {
-      if (err.status === 401) {
+      if (err.status === 401 || err.status === 403 || err.status === 410) {
         khoaLai();
-        bao($("thongBao"), "Phiên đã hết. Bạn nhập lại mã để tải tiếp.", "bad");
+        bao($("thongBao"), LOI[err.status] || "Phiên đã hết. Bạn nhập lại mã để tải tiếp.", "bad");
         $("nhap-ma").scrollIntoView();
         return;
       }
@@ -217,6 +215,61 @@
     goi("/api/kho", "DELETE").then(function () { khoaLai(); window.scrollTo(0, 0); })
       .catch(function () { bao($("thongBaoTai"), "Chưa thoát được. Bạn thử lại.", "bad"); });
   });
+
+  /* ---------- Mua gói: chuyển khoản QR, tiền về thì hiện mã ---------- */
+  var hen = null, maMoi = "";
+  function hienBuoc(id) {
+    ["buocLienHe", "buocQR", "buocMa"].forEach(function (b) { $(b).hidden = b !== id; });
+    $("muaHang").hidden = !id;
+  }
+  function hienDon(d) {
+    clearTimeout(hen);
+    if (d.ma) {
+      maMoi = d.ma;
+      $("maMoi").textContent = d.ma;
+      hienBuoc("buocMa");
+      return;
+    }
+    $("qr").src = d.qr;
+    $("ckTien").textContent = tien(d.soTien - d.daNhan);
+    $("ckNganHang").textContent = d.nganHang;
+    $("ckSo").textContent = d.soTaiKhoan;
+    $("ckTen").textContent = d.chuTaiKhoan;
+    $("ckNoiDung").textContent = d.noiDung;
+    bao($("thongBaoDon"), d.daNhan > 0
+      ? "Đã nhận " + tien(d.daNhan) + ", còn thiếu " + tien(d.soTien - d.daNhan) + ". Bạn chuyển bù với đúng nội dung trên."
+      : "Đang chờ tiền về. Mã sẽ tự hiện ở đây, bạn cứ để trang mở.", d.daNhan > 0 ? "bad" : "");
+    hienBuoc("buocQR");
+    hen = setTimeout(xemDon, 5000);
+  }
+  function xemDon() {
+    if (daMo) return;
+    /* Tab đang ẩn thì tạm dừng hỏi, mở lại tab sẽ hỏi ngay */
+    if (document.hidden) { hen = setTimeout(xemDon, 5000); return; }
+    goi("/api/don", "GET").then(hienDon).catch(function () { hen = setTimeout(xemDon, 15000); });
+  }
+  $("nutMua").addEventListener("click", function () {
+    if (!GOI.gia) { bao($("thongBaoMua"), "Gói chưa mở bán. Bạn nhắn Zalo để được báo khi có.", "bad"); return; }
+    var nut = this;
+    nut.disabled = true;
+    goi("/api/don", "GET").then(hienDon).catch(function () { hienBuoc("buocLienHe"); $("lienHe").focus({ preventScroll: true }); })
+      .then(function () { nut.disabled = false; $("muaHang").scrollIntoView({ block: "center" }); });
+  });
+  $("buocLienHe").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var o = $("lienHe"), nut = $("nutTaoDon"), lh = o.value.trim();
+    if (lh.length < 6) { bao($("thongBaoLienHe"), "Bạn nhập số Zalo hoặc email để được cấp lại mã khi cần.", "bad"); o.focus(); return; }
+    nut.disabled = true;
+    goi("/api/don", "POST", { lienHe: lh }).then(hienDon).catch(function (err) {
+      bao($("thongBaoLienHe"), err.status === 429 ? LOI[429] : "Chưa tạo được đơn. Bạn thử lại, hoặc nhắn Zalo để được hỗ trợ.", "bad");
+    }).then(function () { nut.disabled = false; });
+  });
+  $("chepMa").addEventListener("click", function () {
+    var nut = this;
+    navigator.clipboard.writeText(maMoi).then(function () { nut.textContent = "Đã sao chép"; })
+      .catch(function () { nut.textContent = "Bạn bôi đen mã để chép"; });
+  });
+  $("dungNgay").addEventListener("click", function () { $("ma").value = maMoi; $("formMa").requestSubmit(); $("nhap-ma").scrollIntoView(); });
 
   $("themeBtn").addEventListener("click", function () {
     var moi = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";

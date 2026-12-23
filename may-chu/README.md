@@ -1,0 +1,25 @@
+# Phần máy chủ của gói trọn bộ
+
+Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Functions, không cần cài thêm thư viện.
+
+## Cài đặt
+1. Chạy `001_ma_truy_cap.sql` rồi `002_don_hang.sql` trong SQL Editor của Supabase.
+2. Tạo bucket **private** tên `tram-goi`. Đưa file vào theo đường dẫn `skills/<slug>.zip` và `tram-tron-bo.zip`.
+3. Đặt biến môi trường trên Vercel, không ghi vào repo vì repo công khai:
+   - `SUPABASE_URL`
+   - `SUPABASE_SERVICE_ROLE_KEY`
+   - `TRAM_KHOA_BAM`: chuỗi ngẫu nhiên dài. Đổi giá trị này là mọi mã đã cấp mất hiệu lực.
+   - `TRAM_NGAN_HANG`, `TRAM_SO_TAI_KHOAN`, `TRAM_CHU_TAI_KHOAN`: tài khoản nhận tiền. Tên ngân hàng theo https://vietqr.app/banks.json, ví dụ `TPBank`.
+   - `TRAM_SEPAY_API_KEY`: chuỗi ngẫu nhiên dài, trùng với khóa đặt trên SePay.
+4. Trên SePay, thêm webhook tới `https://<tên miền>/api/sepay`, sự kiện tiền vào, xác thực kiểu API Key.
+5. Điền tên, giá, thời hạn trong `assets/goi-cau-hinh.js`. Giá còn `null` thì trang chưa nhận đơn.
+
+## Quy tắc
+- Mã có dạng `TRAM-XXXX-XXXX-XXXX`, chỉ lưu bản băm. Khách mất mã: xem lại bằng `ma-cua-don.js`.
+- Mỗi mã dùng tối đa 3 máy (cột `so_may_toi_da`). Bấm "Thoát mã" sẽ trả lại một lượt.
+- Khóa mã: đặt `khoa = true`, có hiệu lực ngay ở lần tải tiếp theo.
+- Nhập sai 10 lần trong 15 phút thì địa chỉ mạng đó phải chờ.
+- Link tải sống 120 giây.
+
+- Khách chuyển thiếu thì trang báo số còn thiếu, chuyển bù được cộng dồn. SePay gửi trùng chỉ tính một lần.
+- Khách sửa hoặc xóa nội dung chuyển khoản thì đơn không tự khớp, cần xử lý tay.
