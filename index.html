@@ -2996,7 +2996,7 @@ html[data-theme="dark"] #viewClaude{--cl-teal:#5ec2ae;--cl-teal-soft:#17332d;--c
 <script src="assets/three.min.js"></script>
 <script src="assets/obf-data.js"></script>
 <script src="assets/experts-data.js"></script>
-<script src="assets/reviews-data.js"></script>
+<script src="assets/reviews-index.js"></script>
 <script src="assets/claude-data.js"></script>
 <script src="assets/kho.js"></script>
 <script>
@@ -3024,7 +3024,16 @@ function slugOf(r){
 var bySlug = {}; REPOS.forEach(function(r){ bySlug[slugOf(r)] = r; });
 var REVIEW_SLUG = "codecrafters-io-build-your-own-x";
 var REVIEWS = window.REVIEWS || {};
-function hasReview(r){ return slugOf(r) === REVIEW_SLUG || !!REVIEWS[slugOf(r)]; }
+var reviewSlugs = {}; (window.REVIEW_SLUGS || []).forEach(function(s){ reviewSlugs[s] = true; });
+function hasReview(r){ return slugOf(r) === REVIEW_SLUG || !!reviewSlugs[slugOf(r)]; }
+/* Bài review nằm ở assets/reviews/<slug>.js và chỉ tải khi mở trang chi tiết.
+   Dùng thẻ script thay cho fetch để trang vẫn chạy khi mở thẳng file index.html. */
+function loadReview(slug, cb){
+  var el = document.createElement("script");
+  el.src = "assets/reviews/" + slug + ".js";
+  el.onload = el.onerror = function(){ el.remove(); cb(!!REVIEWS[slug]); };
+  document.head.appendChild(el);
+}
 function ownerOf(r){ return r.name.split("/")[0]; }
 function repoNameOf(r){ return r.name.split("/").slice(1).join("/"); }
 function ghUrl(r){ return "https://github.com/" + r.name; }
@@ -3502,6 +3511,7 @@ function featRow(r, i){
 
 /* ---------- detail ---------- */
 function showList(){
+  detailSlug = null;
   document.getElementById("detailView").hidden = true;
   document.getElementById("listView").hidden = false;
   document.getElementById("heroSec").hidden = false;
@@ -3728,7 +3738,34 @@ function buildReviewData(r, cat, rv){
     + (related.length ? '<div class="related-head"><p class="sec-eyebrow" style="margin-bottom:0">Repo cùng chủ đề · ' + esc(cat ? cat.label : "") + '</p><a href="#/" data-cat-link="' + esc(r.category) + '">Xem tất cả</a></div>'
       + '<div class="grid" style="margin-top:18px">' + related.map(cardHTML).join("") + '</div>' : '');
 }
+var detailSlug = null;
 function openDetail(r){
+  var slug = slugOf(r);
+  detailSlug = slug;
+  if (!reviewSlugs[slug] || REVIEWS[slug]){ renderDetail(r); }
+  else {
+    renderDetailLoading(r);
+    loadReview(slug, function(ok){
+      if (detailSlug !== slug) return;
+      renderDetail(r, !ok);
+    });
+  }
+  window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+}
+function goBackToList(){ showRepoView(); showList(); window.scrollTo(0, 0); syncHash("#/"); }
+function renderDetailLoading(r){
+  document.getElementById("listView").hidden = true;
+  document.getElementById("heroSec").hidden = true;
+  var dv = document.getElementById("detailView");
+  dv.hidden = false;
+  dv.innerHTML = '<div class="crumb-row"><span class="crumb"><a href="#/" id="crumbHome">Git Library</a> / <b>' + esc(repoNameOf(r)) + '</b></span>'
+    + '<button type="button" class="back-btn" id="backBtn">← Quay lại danh sách</button></div>'
+    + '<h2 class="rv-title">' + esc(r.name) + '</h2>'
+    + '<p class="rv-lead" role="status" style="min-height:70vh">Đang tải bài review…</p>';
+  document.getElementById("backBtn").addEventListener("click", goBackToList);
+  document.getElementById("crumbHome").addEventListener("click", function(e){ e.preventDefault(); goBackToList(); });
+}
+function renderDetail(r, reviewFailed){
   var cat = CATS[r.category];
   var slug = slugOf(r);
   document.getElementById("listView").hidden = true;
@@ -3798,10 +3835,15 @@ function openDetail(r){
 
   if (slug === REVIEW_SLUG) dv.innerHTML = buildReview(r, cat);
   else if (REVIEWS[slug]) dv.innerHTML = buildReviewData(r, cat, REVIEWS[slug]);
+  if (reviewFailed){
+    dv.querySelector(".crumb-row").insertAdjacentHTML("afterend",
+      '<p class="rv-note" role="alert"><span>Chưa tải được bài review, có thể do mạng.</span> <button type="button" class="back-btn" id="reviewRetry">Thử lại</button></p>');
+    document.getElementById("reviewRetry").addEventListener("click", function(){ openDetail(r); });
+  }
 
-  document.getElementById("backBtn").addEventListener("click", function(){ showRepoView(); showList(); window.scrollTo(0, 0); syncHash("#/"); });
+  document.getElementById("backBtn").addEventListener("click", goBackToList);
   var crumbHome = document.getElementById("crumbHome");
-  if (crumbHome) crumbHome.addEventListener("click", function(e){ e.preventDefault(); showRepoView(); showList(); window.scrollTo(0, 0); syncHash("#/"); });
+  if (crumbHome) crumbHome.addEventListener("click", function(e){ e.preventDefault(); goBackToList(); });
   document.getElementById("cloneCopy").addEventListener("click", function(){
     copyText("git clone https://github.com/" + r.name + ".git", "Đã sao chép lệnh git clone");
   });
@@ -3824,7 +3866,6 @@ function openDetail(r){
     card.addEventListener("click", function(e){ if (e.target.closest(".gh-link")) return; go(); });
     card.addEventListener("keydown", function(e){ if (e.key === "Enter") go(); });
   });
-  window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
 
   /* GitHub API extras */
   fetch("https://api.github.com/repos/" + r.name).then(function(res){
