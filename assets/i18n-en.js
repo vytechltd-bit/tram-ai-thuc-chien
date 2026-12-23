@@ -1,5 +1,6 @@
 /* Từ điển dịch tiếng Anh cho Git Library. Khóa là chuỗi tiếng Việt đã chuẩn hóa khoảng trắng. */
 window.GL_I18N_EN = {
+"Mã ủng hộ đang tạm ẩn. Cảm ơn bạn đã có lòng!": "The donation code is hidden for now. Thank you for the kind thought!",
 "Git Library · Trạm AI Thực Chiến - SPART AI": "Git Library · Hands-on AI Station - SPART AI",
 "Trạm AI Thực Chiến · SPART AI": "Hands-on AI Station · SPART AI",
 "Trạm AI Thực Chiến - SPART AI": "Hands-on AI Station - SPART AI",
@@ -833,7 +834,7 @@ window.GL_I18N_ATTR = {
 "Chân dung Phạm Đình An": "Portrait of Phạm Đình An",
 "Chân dung Hàn Trác Quân": "Portrait of Hàn Trác Quân",
 "Chân dung Nguyễn Huy Thái": "Portrait of Nguyễn Huy Thái",
-"Mã VietQR TPBank, tài khoản xxxxxxxxxxx, chủ tài khoản NGUYEN THANH TUNG, nội dung MOI TRA DA": "VietQR TPBank code, account xxxxxxxxxxx, account holder NGUYEN THANH TUNG, transfer note MOI TRA DA",
+"Mã VietQR TPBank, chủ tài khoản NGUYEN THANH TUNG, nội dung MOI TRA DA": "VietQR TPBank code, account holder NGUYEN THANH TUNG, transfer note MOI TRA DA",
 "Ảnh thật các ly trà đá vàng óng đầy đá trên khay inox ở quán vỉa hè": "Real photo of glasses of golden iced tea full of ice on a stainless steel tray at a sidewalk cafe",
 "Nhân vật AI dạo phố cổ Hội An": "AI character strolling through the old town of Hoi An",
 "Nhân vật AI ôm hoa trước cửa nhà": "AI character holding flowers in front of a house",

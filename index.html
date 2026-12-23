@@ -8,8 +8,23 @@
 /* Mặc định lần mở đầu tiên là chế độ Dark và tiếng Việt; nếu đã có lựa chọn đã lưu thì dùng lựa chọn đó */
 try{var savedTheme=localStorage.getItem("gl-theme");document.documentElement.setAttribute("data-theme",(savedTheme==="dark"||savedTheme==="light")?savedTheme:"dark");var savedLang=localStorage.getItem("gl-lang");var useLang=(savedLang==="en"||savedLang==="vi")?savedLang:"vi";document.documentElement.setAttribute("lang",useLang);document.documentElement.setAttribute("data-lang",useLang);}catch(e){document.documentElement.setAttribute("data-theme","dark");document.documentElement.setAttribute("lang","vi");document.documentElement.setAttribute("data-lang","vi");}
 </script>
-<link rel="icon" href="data:," />
+<link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192" />
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <title>Git Library · Trạm AI Thực Chiến - SPART AI</title>
+<meta name="description" content="Hơn 1.100 repo GitHub chọn lọc kèm bài review tiếng Việt, thư viện Claude theo ngành nghề, skill edit video và giáo trình YouTube. Miễn phí, từ SPART AI." />
+<link rel="canonical" href="https://tramaithucchien.vercel.app/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Trạm AI Thực Chiến" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:url" content="https://tramaithucchien.vercel.app/" />
+<meta property="og:title" content="Git Library · Trạm AI Thực Chiến - SPART AI" />
+<meta property="og:description" content="Hơn 1.100 repo GitHub chọn lọc kèm bài review tiếng Việt, thư viện Claude theo ngành nghề, skill edit video và giáo trình YouTube. Miễn phí, từ SPART AI." />
+<meta property="og:image" content="https://tramaithucchien.vercel.app/assets/og-cover.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Trạm AI Thực Chiến, kho tri thức AI, repo và kỹ năng thực chiến" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -349,7 +364,7 @@ main{padding-top:30px}
 .browse-head h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;letter-spacing:-.015em;margin:0 0 6px}
 .cat-blurb{font-size:14.5px;color:var(--muted);margin:0 0 20px;line-height:1.55;min-height:0}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
-.search{flex:1 1 300px;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line2);border-radius:9px;padding:0 10px 0 14px;min-height:48px}
+.search{flex:1 1 300px;min-width:0;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line2);border-radius:9px;padding:0 10px 0 14px;min-height:48px}
 .search svg{width:17px;height:17px;color:var(--faint);flex:none}
 .search input{flex:1;border:none;outline:none;background:transparent;font-size:14.5px;color:var(--ink);min-width:0;min-height:2.25rem}
 .search input::placeholder{color:var(--faint)}
@@ -724,6 +739,9 @@ a.sv-card{text-decoration:none}
 .qr-copy{flex:none;background:var(--card2);border:1px solid var(--line);color:var(--accent);border-radius:7px;font-size:12.5px;font-weight:700;padding:6px 12px;min-height:34px;cursor:pointer}
 .qr-thanks{font-size:13.5px;color:var(--muted);margin:0 0 16px;line-height:1.55}
 .qr-close{width:100%}
+.qr-off{display:none}
+.no-qr .qr-off{display:block}
+.no-qr .qr-on,.no-qr .qr-img,.no-qr .qr-rows{display:none}
 .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(16px);background:var(--ink);color:var(--bg);border:1px solid var(--ink);font-size:13.5px;font-weight:600;padding:12px 20px;border-radius:9px;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;max-width:calc(100vw - 32px);text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
@@ -866,7 +884,7 @@ a.obf-link:hover{border-color:var(--accent)}
   .obf-fw-grid{grid-template-columns:1fr}
   .obf-ch-count{display:none}
   .obf-res-row{flex-wrap:wrap}
-  .obf-res-meta{text-align:left}
+  .obf-res-meta{flex:1 1 100%;min-width:0;text-align:left}
   .obf-res-meta .b{max-width:none}
   .obf-lesson{padding:13px 14px}
 }
@@ -2477,7 +2495,7 @@ html[data-theme="dark"] #viewClaude{--cl-teal:#5ec2ae;--cl-teal-soft:#17332d;--c
         <span class="intro-step"><b>Bước 3</b>Chạy thật</span>
       </div>
       <div class="intro-btn-row">
-        <a class="intro-btn" href="https://zalo.me/g/xxxxxxxxxxxxxxxxxxxx" target="_blank" rel="noopener">Trao đổi về Văn phòng AI</a>
+        <a class="intro-btn" href="https://zalo.me/g/vphjkxguynvnyyhactvn" target="_blank" rel="noopener">Trao đổi về Văn phòng AI</a>
       </div>
     </section>
 
@@ -2622,7 +2640,7 @@ html[data-theme="dark"] #viewClaude{--cl-teal:#5ec2ae;--cl-teal-soft:#17332d;--c
       <h3 id="introCtaH">Bắt đầu từ vấn đề của bạn</h3>
       <p>Vấn đề của bạn được xử lý dứt điểm khi có hệ thống đúng và người đồng hành thật. Nhắn cho SPART AI vấn đề bạn đang gặp, học AI, xây kênh hay vận hành doanh nghiệp, đội ngũ sẽ tư vấn đúng tuyến giải pháp cho bạn. Hoặc vào nhóm Zalo để trao đổi cùng cộng đồng trước.</p>
       <div class="intro-btn-row">
-        <a class="intro-btn" href="https://zalo.me/g/xxxxxxxxxxxxxxxxxxxx" target="_blank" rel="noopener">Vào nhóm Zalo</a>
+        <a class="intro-btn" href="https://zalo.me/g/vphjkxguynvnyyhactvn" target="_blank" rel="noopener">Vào nhóm Zalo</a>
         <a class="intro-btn ghost" href="https://spartai.net/" target="_blank" rel="noopener">Xem trang SPART AI</a>
       </div>
     </section>
@@ -2951,15 +2969,16 @@ html[data-theme="dark"] #viewClaude{--cl-teal:#5ec2ae;--cl-teal-soft:#17332d;--c
   <div class="qr-modal">
     <div class="qr-body">
       <h3 class="qr-title" id="qrTitle">Mời mình ly trà đá</h3>
-      <p class="qr-hint">Quét mã bằng app ngân hàng rồi nhập số tiền tùy ý.</p>
-      <img class="qr-img" src="assets/vietqr-tra-da.png" alt="Mã VietQR TPBank, tài khoản xxxxxxxxxxx, chủ tài khoản NGUYEN THANH TUNG, nội dung MOI TRA DA" width="1080" height="1280">
+      <p class="qr-hint qr-off">Mã ủng hộ đang tạm ẩn. Cảm ơn bạn đã có lòng!</p>
+      <p class="qr-hint qr-on">Quét mã bằng app ngân hàng rồi nhập số tiền tùy ý.</p>
+      <!-- Ảnh VietQR không nằm trong repo công khai; thiếu ảnh thì ẩn luôn khung ảnh và thông tin chuyển khoản -->
+      <img class="qr-img" onerror="document.getElementById('qrOverlay').classList.add('no-qr')" src="assets/vietqr-tra-da.png" alt="Mã VietQR TPBank, chủ tài khoản NGUYEN THANH TUNG, nội dung MOI TRA DA" width="1080" height="1280">
       <div class="qr-rows">
         <div class="qr-row"><span class="lbl">Ngân hàng</span><span class="val">TPBank</span><button class="qr-copy" type="button" data-copy="TPBank">Sao chép</button></div>
-        <div class="qr-row"><span class="lbl">Số tài khoản</span><span class="val">xxxxxxxxxxx</span><button class="qr-copy" type="button" data-copy="xxxxxxxxxxx">Sao chép</button></div>
         <div class="qr-row"><span class="lbl">Chủ tài khoản</span><span class="val">NGUYEN THANH TUNG</span><button class="qr-copy" type="button" data-copy="NGUYEN THANH TUNG">Sao chép</button></div>
         <div class="qr-row"><span class="lbl">Nội dung</span><span class="val">MOI TRA DA</span><button class="qr-copy" type="button" data-copy="MOI TRA DA">Sao chép</button></div>
       </div>
-      <p class="qr-thanks">Cảm ơn bạn nhiều! Mỗi ly trà đá là một lời động viên để mình tiếp tục chăm chút thư viện này.</p>
+      <p class="qr-thanks qr-on">Cảm ơn bạn nhiều! Mỗi ly trà đá là một lời động viên để mình tiếp tục chăm chút thư viện này.</p>
       <button class="btn-close qr-close" id="qrCloseBtn" type="button">Đóng</button>
     </div>
   </div>
@@ -5898,6 +5917,6 @@ if (window.SpartOrbitalSphere) window.SpartOrbitalSphere.init({ heroId: "heroSec
 <script src="assets/i18n-en.js"></script>
 <script src="assets/i18n-data-en.js"></script>
 <script src="assets/i18n.js"></script>
-<a class="zalo-float" href="https://zalo.me/xxxxxxxxxx" target="_blank" rel="noopener" title="Chat Zalo: xxxxxxxxxx" aria-label="Chat Zalo: xxxxxxxxxx">Zalo</a>
+<a class="zalo-float" href="https://zalo.me/0968126922" target="_blank" rel="noopener" title="Chat Zalo: 0968126922" aria-label="Chat Zalo: 0968126922">Zalo</a>
 </body>
 </html>
