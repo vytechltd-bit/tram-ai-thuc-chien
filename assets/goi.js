@@ -249,7 +249,7 @@
     goi("/api/don", "GET").then(hienDon).catch(function () { hen = setTimeout(xemDon, 15000); });
   }
   $("nutMua").addEventListener("click", function () {
-    if (!GOI.gia) { bao($("thongBaoMua"), "Gói chưa mở bán. Bạn nhắn Zalo để được báo khi có.", "bad"); return; }
+    if (!GOI.gia || !GOI.thoiHan) { bao($("thongBaoMua"), "Gói chưa mở bán. Bạn nhắn Zalo để được báo khi có.", "bad"); return; }
     var nut = this;
     nut.disabled = true;
     goi("/api/don", "GET").then(hienDon).catch(function () { hienBuoc("buocLienHe"); $("lienHe").focus({ preventScroll: true }); })
@@ -270,6 +270,10 @@
       .catch(function () { nut.textContent = "Bạn bôi đen mã để chép"; });
   });
   $("dungNgay").addEventListener("click", function () { $("ma").value = maMoi; $("formMa").requestSubmit(); $("nhap-ma").scrollIntoView(); });
+
+  var tabs = document.querySelector(".tabs");
+  // Tab đang mở nằm cuối, điện thoại phải cuộn mới thấy. Cuộn sau khi có phông vì phông đổi bề rộng tab.
+  document.fonts.ready.then(function () { tabs.scrollLeft = tabs.scrollWidth; });
 
   $("themeBtn").addEventListener("click", function () {
     var moi = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";

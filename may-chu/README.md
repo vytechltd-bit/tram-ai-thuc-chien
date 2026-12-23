@@ -13,7 +13,7 @@ Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Fu
    - `TRAM_NGAN_HANG`, `TRAM_SO_TAI_KHOAN`, `TRAM_CHU_TAI_KHOAN`: tài khoản nhận tiền. Tên ngân hàng theo https://vietqr.app/banks.json, ví dụ `TPBank`.
    - `TRAM_SEPAY_API_KEY`: chuỗi ngẫu nhiên dài, trùng với khóa đặt trên SePay.
 4. Trên SePay, thêm webhook tới `https://<tên miền>/api/sepay`, sự kiện tiền vào, xác thực kiểu API Key.
-5. Điền tên, giá, thời hạn trong `assets/goi-cau-hinh.js`. Giá còn `null` thì trang chưa nhận đơn.
+5. Điền tên, giá, thời hạn trong `assets/goi-cau-hinh.js`. Giá hoặc thời hạn còn `null` thì trang chưa nhận đơn.
 
 ## Quy tắc
 - Lâu không có truy cập thì cơ sở dữ liệu tự ngủ. Lần gọi đầu sau đó chậm hơn, đo được khoảng 8 giây.

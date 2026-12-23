@@ -170,11 +170,18 @@ section#daMo:not([hidden]) + #thu-vien{padding-top:36px}
 footer{position:relative;margin-top:72px;padding:28px 0 46px;border-top:2px solid #F4C655;color:var(--muted);font-size:14.5px}
 footer b{color:var(--ink)}
 
-@media (max-width:1023px){
+/* Tám tab cần khoảng 1240px mới nằm chung hàng với logo */
+@media (max-width:1239px){
   .header-in{flex-wrap:wrap;padding-top:10px;padding-bottom:4px;row-gap:4px}
   .brand{flex:1}
   .tabs{order:3;flex-basis:100%}
   html{scroll-padding-top:128px}
+}
+@media (min-width:1240px){
+  .tabs{gap:0}
+  .tabs a{padding:10px 6px 7px;font-size:13.5px}
+}
+@media (max-width:1023px){
   .hero,.plan,.unlock{grid-template-columns:minmax(0,1fr)}
   .plan-buy{border-left:0;border-top:1px solid var(--line2)}
   .wall{height:360px}

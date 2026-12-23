@@ -19,7 +19,7 @@ module.exports = api({
     tra(res, 200, thongTinDon(d.id, d.soTien, d.daNhan));
   },
   POST: async function (req, res) {
-    if (!Number.isInteger(GOI.gia) || GOI.gia <= 0) return tra(res, 503);
+    if (!Number.isInteger(GOI.gia) || GOI.gia <= 0 || !GOI.thoiHan) return tra(res, 503);
     const lienHe = String((req.body && req.body.lienHe) || "").trim();
     if (lienHe.length < 6 || lienHe.length > 100) return tra(res, 400);
     const id = chuNgauNhien(8), phien = crypto.randomBytes(32).toString("hex");
