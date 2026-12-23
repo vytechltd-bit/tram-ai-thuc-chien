@@ -4,7 +4,8 @@ Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Fu
 
 ## Cài đặt
 1. Chạy `001_ma_truy_cap.sql` rồi `002_don_hang.sql` trong SQL Editor của Supabase.
-2. Tạo bucket **private** tên `tram-goi`. Đưa file vào theo đường dẫn `skills/<slug>.zip` và `tram-tron-bo.zip`.
+   Đã chạy ngày 2026-12-23 trên dự án `kol-ai-skill-world`, dùng chung với agentskillsvn.
+2. Bucket **private** tên `tram-goi` đã tạo. Đưa file vào theo đường dẫn `skills/<slug>.zip` và `tram-tron-bo.zip`.
 3. Đặt biến môi trường trên Vercel, không ghi vào repo vì repo công khai:
    - `SUPABASE_URL`
    - `SUPABASE_SERVICE_ROLE_KEY`
@@ -15,6 +16,7 @@ Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Fu
 5. Điền tên, giá, thời hạn trong `assets/goi-cau-hinh.js`. Giá còn `null` thì trang chưa nhận đơn.
 
 ## Quy tắc
+- Lâu không có truy cập thì cơ sở dữ liệu tự ngủ. Lần gọi đầu sau đó chậm hơn, đo được khoảng 8 giây.
 - Mã có dạng `TRAM-XXXX-XXXX-XXXX`, chỉ lưu bản băm. Khách mất mã: xem lại bằng `ma-cua-don.js`.
 - Mỗi mã dùng tối đa 3 máy (cột `so_may_toi_da`). Bấm "Thoát mã" sẽ trả lại một lượt.
 - Khóa mã: đặt `khoa = true`, có hiệu lực ngay ở lần tải tiếp theo.
