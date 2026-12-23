@@ -12,7 +12,14 @@ Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Fu
    - `TRAM_KHOA_BAM`: chuỗi ngẫu nhiên dài. Đổi giá trị này là mọi mã đã cấp mất hiệu lực.
    - `TRAM_NGAN_HANG`, `TRAM_SO_TAI_KHOAN`, `TRAM_CHU_TAI_KHOAN`: tài khoản nhận tiền. Tên ngân hàng theo https://vietqr.app/banks.json, ví dụ `TPBank`.
    - `TRAM_SEPAY_API_KEY`: chuỗi ngẫu nhiên dài, trùng với khóa đặt trên SePay.
-4. Trên SePay, thêm webhook tới `https://<tên miền>/api/sepay`, sự kiện tiền vào, xác thực kiểu API Key.
+4. Sau khi `/api/sepay` đã chạy trên live, vào SePay thêm một webhook **mới**, không sửa webhook của agentskillsvn:
+   - URL `https://<tên miền>/api/sepay`, sự kiện tiền vào, đúng tài khoản ở `TRAM_SO_TAI_KHOAN`.
+   - Xác thực kiểu API Key, dùng khóa riêng ở `TRAM_SEPAY_API_KEY`.
+   - Tắt mục bỏ qua giao dịch không có mã thanh toán, vì nội dung của đơn ở đây bắt đầu bằng `TRAM`, khác tiền tố của agentskillsvn.
+   - Bấm gửi thử, phải thấy 200. Trả 401 là sai khóa, 500 là thiếu biến môi trường.
+   - Thử thật: tạo một đơn trên trang rồi chuyển số tiền nhỏ, trang phải báo đã nhận số tiền đó.
+   Hai webhook chạy song song được: bên này chỉ nhận nội dung `TRAM...`, agentskillsvn chỉ nhận `DH...`.
+   agentskillsvn trả `success: false` cho giao dịch lạ nên SePay có thể ghi lỗi ở webhook cũ. Tắt webhook cũ khi trang đó ngừng bán.
 5. Điền tên, giá, thời hạn trong `assets/goi-cau-hinh.js`. Giá hoặc thời hạn còn `null` thì trang chưa nhận đơn.
 
 ## Quy tắc
