@@ -77,6 +77,8 @@
     [/^(\d+) mục$/, function (m) { return m[1] + " sections"; }],
     [/^([\d.]+) từ$/, function (m) { return enCount(m[1]) + " words"; }],
     [/^(\d+) ảnh$/, function (m) { return m[1] + " images"; }],
+    [/^(\d+) skill và (\d+) agent nằm chung trong một gói\. Mua một lần, nhận một mã, nhập mã là mở khóa tất cả\.$/, function (m) { return m[1] + " skills and " + m[2] + " agents in a single bundle. Buy once, get one code, enter it and everything unlocks."; }],
+    [/^Sản phẩm này nằm trong gói trọn bộ (\d+) skill và agent, không bán lẻ\.$/, function (m) { return "This product is part of the bundle of " + m[1] + " skills and agents. It is not sold separately."; }],
     [/^(\d+) ([^0-9].+)$/, function (m) { var t = lookup(m[2]); return t ? m[1] + " " + t : null; }],
     [/^(.+) · ([\d:]+) · Chuyên đề (\d+)\/(\d+)$/, function (m) { var t = lookup(m[1]); return (t || m[1]) + " · " + m[2] + " · Topic " + m[3] + "/" + m[4]; }],
     [/^(.+) · ([\d.]+) repo$/, function (m) { var t = lookup(m[1]); return t ? t + " · " + m[2] + " repos" : null; }]

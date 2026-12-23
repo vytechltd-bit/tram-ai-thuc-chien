@@ -11,6 +11,8 @@ Trang live: https://tramaithucchien.vercel.app
 - **Thư Viện Claude**: thư viện Claude cơ bản theo ngành nghề, prompt và skill.
 - **Skill Edit Video**: thư viện 101+ phong cách video và repo edit video mã nguồn mở.
 - **Thư Viện YouTube**: giáo trình làm YouTube (Skool OBF) và giáo trình viết kịch bản chuyên gia.
+- **Skill & Agent**: danh mục skill và agent trong gói trọn bộ, chỉ có phần giới thiệu.
+- **Blog**: bài hướng dẫn, đánh giá công cụ và quy trình dùng AI.
 - **Giới Thiệu**: giới thiệu SPART AI, Văn phòng AI và đội ngũ sáng lập.
 
 ## Chạy local
@@ -48,6 +50,9 @@ assets/
   obf-data.js               Dữ liệu giáo trình YouTube Skool OBF
   i18n.js / i18n-en.js      Engine và từ điển dịch VI/EN
   i18n-data-en.js           Từ điển dịch cho dữ liệu (repo, bài học, skill)
+  kho.js / kho.css          Giao diện tab Skill & Agent và tab Blog
+  skills-data.js, skills/   Danh mục và ảnh bìa skill, agent
+  blog-data.js, blog/       Danh sách bài viết và nội dung từng bài (.md), chỉ tải khi mở
   orbital-sphere.js         Quả cầu hạt hero (WebGL / canvas 2D dự phòng)
   three.min.js              Thư viện three.js (vendor local, không dùng CDN)
   covers/                   Ảnh bìa repo (1200x600)
@@ -68,6 +73,18 @@ assets/
 Dữ liệu repo và review lấy từ GitHub API và README thật, chấm điểm theo khung mẫu 8 tiêu chí.
 Số liệu tổng (tổng repo, tổng sao, số chủ đề) được tính trực tiếp từ dữ liệu lúc hiển thị,
 không ghi cứng.
+
+## Cập nhật skill và bài blog
+
+Dữ liệu lấy từ repo `agentskills-vn-baseline`. Khi bên đó có skill hoặc bài mới, chạy:
+
+```bash
+pip install pillow
+python3 tools/import_agentskills.py ../agentskills-vn-baseline
+```
+
+Lệnh này ghi đè `skills-data.js`, `blog-data.js` và các file `blog/*.md`. Nội dung skill, link tải
+và giá bán không được chép sang vì repo này công khai.
 
 ## Lưu ý về dữ liệu nhạy cảm
 
