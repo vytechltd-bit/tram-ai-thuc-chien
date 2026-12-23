@@ -13,6 +13,7 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/goi.css">
+<link rel="stylesheet" href="assets/header.css">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -20,23 +21,24 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
 <header class="site-header">
   <div class="wrap header-in">
     <a class="brand" href="index.html#/" aria-label="Git Library, về trang chính">
-      <img src="assets/spart-ai-mark.jpg" alt="" width="46" height="46">
-      <span><b>Git Library</b><small>Trạm AI Thực Chiến · SPART AI</small></span>
+      <img class="brand-logo" src="assets/spart-ai-mark.jpg" alt="" width="46" height="46">
+      <span class="brand-text"><span class="bn">Git Library</span><span class="bs">Trạm AI Thực Chiến · SPART AI</span></span>
     </a>
     <nav class="tabs" aria-label="Danh mục trang">
-      <a href="index.html#/">Thư Viện Git</a>
-      <a href="index.html#/thu-vien-claude-co-ban">Thư Viện Claude</a>
-      <a href="index.html#/phong-cach">Skill Edit Video</a>
-      <a href="index.html#/giao-trinh">Thư Viện YouTube</a>
-      <a href="index.html#/skill-agent">Skill &amp; Agent</a>
-      <a href="index.html#/blog">Blog</a>
-      <a href="index.html#/gioi-thieu">Giới Thiệu</a>
-      <a href="goi.html" class="active" aria-current="page">Gói Trọn Bộ</a>
+      <a class="tab" href="index.html#/">Thư Viện Git</a>
+      <a class="tab" href="index.html#/thu-vien-claude-co-ban">Thư Viện Claude</a>
+      <a class="tab" href="index.html#/phong-cach">Skill Edit Video</a>
+      <a class="tab" href="index.html#/giao-trinh">Thư Viện YouTube</a>
+      <a class="tab" href="index.html#/skill-agent">Skill &amp; Agent</a>
+      <a class="tab" href="index.html#/blog">Blog</a>
+      <a class="tab" href="index.html#/gioi-thieu">Giới Thiệu</a>
     </nav>
+    <a class="pack-btn" href="goi.html" aria-current="page">Gói Trọn Bộ</a>
     <button type="button" class="theme-btn" id="themeBtn" aria-label="Chuyển chế độ sáng hoặc tối">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
     </button>
-    <a class="code-btn" href="#nhap-ma" id="headerCode">Nhập mã</a>
+    <button type="button" class="lang-btn" id="langToggle" aria-label="Chuyển ngôn ngữ, switch language"><span class="lang-opt active" data-lang-opt="vi">VI</span><span class="lang-sep" aria-hidden="true">/</span><span class="lang-opt" data-lang-opt="en">EN</span></button>
   </div>
 </header>
 

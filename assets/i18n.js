@@ -83,6 +83,8 @@
     [/^(.+) · ([\d:]+) · Chuyên đề (\d+)\/(\d+)$/, function (m) { var t = lookup(m[1]); return (t || m[1]) + " · " + m[2] + " · Topic " + m[3] + "/" + m[4]; }],
     [/^(.+) · ([\d.]+) repo$/, function (m) { var t = lookup(m[1]); return t ? t + " · " + m[2] + " repos" : null; }]
   ];
+  if (window.GL_I18N_RULES) RULES = RULES.concat(window.GL_I18N_RULES); /* luật riêng của từng trang */
+
   var ATTR_RULES = [
     [/^Xem phong cách (.+)$/, function (m) { var t = lookup(m[1]); return "View the style " + (t || m[1]); }],
     [/^(.+ sao): ([\d.]+) repo$/, function (m) { var t = lookup(m[1]); return t ? t + ": " + enCount(m[2]) + " repos" : null; }],
