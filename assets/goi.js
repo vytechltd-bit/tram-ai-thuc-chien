@@ -178,7 +178,6 @@
     daMo = true;
     $("banHang").hidden = true;
     $("daMo").hidden = false;
-    $("headerCode").hidden = true;
     $("tieuDeKho").textContent = "Tải từng sản phẩm";
     var ngay = d.hetHan ? "Mã dùng đến " + new Date(d.hetHan).toLocaleDateString("vi-VN") + ". " : "";
     $("thongTinMa").textContent = (d.khach ? "Chào " + d.khach + ". " : "") + ngay + "Bạn tải được cả " + tong + " sản phẩm. Lần sau vào lại trên máy này không cần nhập mã.";
@@ -188,13 +187,12 @@
     daMo = false;
     $("banHang").hidden = false;
     $("daMo").hidden = true;
-    $("headerCode").hidden = false;
     $("tieuDeKho").textContent = "Tất cả sản phẩm trong gói";
     veLuoi();
   }
 
   function tai(nut, than, ten) {
-    var chu = nut.textContent, tb = $("thongBaoTai");
+    var chu = than.tatCa ? "Tải cả kho trong một file" : "Tải về", tb = $("thongBaoTai");
     nut.disabled = true; nut.textContent = "Đang lấy file";
     goi("/api/tai", "POST", than).then(function (d) {
       bao(tb, "Đang tải: " + ten + ".", "ok");
@@ -271,9 +269,26 @@
   });
   $("dungNgay").addEventListener("click", function () { $("ma").value = maMoi; $("formMa").requestSubmit(); $("nhap-ma").scrollIntoView(); });
 
-  var tabs = document.querySelector(".tabs");
-  // Tab đang mở nằm cuối, điện thoại phải cuộn mới thấy. Cuộn sau khi có phông vì phông đổi bề rộng tab.
-  document.fonts.ready.then(function () { tabs.scrollLeft = tabs.scrollWidth; });
+  /* Tiếng Anh: chỉ tải từ điển khi khách chọn EN. Lựa chọn dùng chung với index.html. */
+  function taiTiengAnh() {
+    ["assets/i18n-en.js", "assets/goi-en.js", "assets/i18n.js"].forEach(function (src) {
+      var s = document.createElement("script");
+      s.src = src; s.async = false;
+      if (src === "assets/i18n.js") s.onload = function () { window.GL_setLang("en"); };
+      document.body.appendChild(s);
+    });
+  }
+  var dangTai = false;
+  try { dangTai = localStorage.getItem("gl-lang") === "en"; } catch (e) {}
+  if (dangTai) taiTiengAnh();
+  $("langToggle").setAttribute("data-gl-early", "1");
+  $("langToggle").addEventListener("click", function () {
+    if (window.GL_setLang) { window.GL_setLang(window.GL_lang() === "en" ? "vi" : "en", true); return; }
+    if (dangTai) return;
+    dangTai = true;
+    try { localStorage.setItem("gl-lang", "en"); } catch (e) {}
+    taiTiengAnh();
+  });
 
   $("themeBtn").addEventListener("click", function () {
     var moi = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";

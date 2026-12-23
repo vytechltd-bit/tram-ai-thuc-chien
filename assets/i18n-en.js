@@ -837,6 +837,7 @@ window.GL_I18N_EN = {
 "Một gói, mở toàn bộ kho": "One bundle unlocks the whole library",
 "Mở khóa trọn bộ": "Unlock everything",
 "Nhập mã": "Enter code",
+"Gói Trọn Bộ": "Full Bundle",
 "Blog AI,": "AI Blog,",
 "đọc xong làm được ngay.": "read it, then do it.",
 "Hướng dẫn, đánh giá công cụ và quy trình dùng AI vào công việc, viết bằng tiếng Việt.": "Guides, tool reviews and workflows for using AI at work, written in Vietnamese.",

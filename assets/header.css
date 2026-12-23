@@ -1,0 +1,41 @@
+/* Đầu trang dùng chung cho index.html và goi.html. Sửa ở đây thì cả hai trang cùng đổi.
+   Hai trang phải giữ cùng các mục menu theo cùng thứ tự. */
+.site-header{position:sticky;top:0;z-index:60;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:2px solid #F4C655}
+/* Light: đầu trang dùng nền xanh băng mờ để liền mạch với nền hero, bỏ viền vàng đậm ngăn cách */
+html[data-theme="light"] .site-header{background:rgba(230,238,251,.88);border-bottom:1px solid rgba(197,150,63,.35)}
+.header-in{display:flex;align-items:center;gap:12px;min-height:66px;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+.brand-logo{width:46px;height:46px;flex:none;display:block;object-fit:contain}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text .bn{font-family:var(--sans);font-weight:800;font-size:19px;letter-spacing:-.01em}
+.brand-text .bs{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.tabs{display:flex;gap:0;flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:none;border-bottom:3px solid transparent;background:transparent;color:var(--muted);font-family:inherit;font-size:13.5px;line-height:1.5;font-weight:600;padding:10px 5.5px 7px;min-height:42px;border-radius:0;cursor:pointer;white-space:nowrap;text-decoration:none}
+.tab:hover{color:var(--ink)}
+.tab.active{border-bottom-color:var(--accent);color:var(--ink)}
+.theme-btn{flex:none;width:40px;height:40px;min-height:40px;border-radius:8px;border:1px solid var(--line2);background:var(--card);color:var(--ink2);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .sun{display:none}
+html[data-theme="light"] .theme-btn .moon{display:none}
+html[data-theme="light"] .theme-btn .sun{display:block}
+.lang-btn{flex:none;height:40px;min-height:40px;border-radius:8px;border:1px solid var(--line2);background:var(--card);color:var(--muted);cursor:pointer;display:flex;align-items:center;gap:5px;padding:0 9px;font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.03em;touch-action:manipulation;position:relative;z-index:5}
+.lang-btn .lang-opt{padding:2px 1px;pointer-events:none}
+.lang-btn .lang-opt.active{color:var(--accent);font-weight:700}
+.lang-btn .lang-sep{color:var(--line2);pointer-events:none}
+/* Nút gói luôn hiện, nằm ngoài dải tab cuộn ngang */
+.pack-btn{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid rgba(217,155,0,.4);background:linear-gradient(180deg,#FFE88A 0%,#FFD24A 55%,#F0B519 100%);color:#211806;font-size:13.5px;font-weight:700;white-space:nowrap;text-decoration:none}
+.pack-btn:hover,.pack-btn[aria-current]{box-shadow:0 0 0 3px var(--accent-soft),0 6px 16px rgba(217,155,0,.35)}
+/* Khung hẹp: dải tab xuống hàng riêng, giữ một dòng và cuộn ngang */
+@media (max-width:1239px){
+  .header-in{flex-wrap:wrap;padding-top:10px;padding-bottom:6px;row-gap:6px}
+  .brand{flex:1}
+  .tabs{order:3;flex-basis:100%}
+  .tab{font-size:14px;padding:10px 9px 7px}
+}
+/* Điện thoại: nút gói đứng đầu hàng thứ hai, dải tab cuộn bên cạnh */
+@media (max-width:700px){
+  .brand-text .bs{display:none}
+  .pack-btn{order:3}
+  .tabs{order:4;flex-basis:0}
+}
