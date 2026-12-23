@@ -44,7 +44,9 @@ Mở trình duyệt tại `http://localhost:8000`.
 ```
 index.html                  Trang chính (SPA, toàn bộ giao diện và dữ liệu repo)
 assets/
-  reviews-data.js           Dữ liệu bài review (1.115 repo, chấm điểm 8 tiêu chí)
+  reviews-data.js           File nguồn của bài review (1.115 repo, chấm điểm 8 tiêu chí), trang không tải file này
+  reviews-index.js          Danh sách repo có bài review, sinh từ reviews-data.js
+  reviews/                  Từng bài review, sinh từ reviews-data.js, chỉ tải khi mở trang chi tiết
   claude-data.js            Dữ liệu Thư Viện Claude (ngành nghề, prompt, skill)
   experts-data.js           Dữ liệu giáo trình viết kịch bản chuyên gia
   obf-data.js               Dữ liệu giáo trình YouTube Skool OBF
@@ -69,6 +71,9 @@ assets/
   favicon-32.png, favicon-192.png, apple-touch-icon.png   Icon của trang
   og-cover.jpg              Ảnh xem trước khi chia sẻ link (1200x630)
 ```
+
+Sau khi sửa `assets/reviews-data.js`, chạy `node tools/split-reviews.js` để sinh lại
+`reviews-index.js` và thư mục `reviews/`, rồi commit cả các file được sinh ra.
 
 Dữ liệu repo và review lấy từ GitHub API và README thật, chấm điểm theo khung mẫu 8 tiêu chí.
 Số liệu tổng (tổng repo, tổng sao, số chủ đề) được tính trực tiếp từ dữ liệu lúc hiển thị,
