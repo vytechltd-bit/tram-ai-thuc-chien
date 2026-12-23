@@ -61,7 +61,8 @@ assets/
   tra-da.jpg                Ảnh trà đá (mục Mời trà đá)
   vietqr-tra-da.png         Mã VietQR ủng hộ (mục Mời trà đá)
   van-phong-ai-poster.jpg   Poster video Văn phòng AI
-icon.webp                   Favicon / icon của trang
+  favicon.svg, favicon-32.png, apple-touch-icon.png   Icon của trang
+  og-cover.jpg              Ảnh xem trước khi chia sẻ link (1200x630)
 ```
 
 Dữ liệu repo và review lấy từ GitHub API và README thật, chấm điểm theo khung mẫu 8 tiêu chí.
@@ -73,7 +74,7 @@ không ghi cứng.
 Repo này là bản công khai phục vụ truy cập, nghiên cứu và kiểm định mã nguồn.
 Một số thông tin cá nhân trong bản gốc đã được thay bằng placeholder `x`:
 
-- Số tài khoản ngân hàng trong mục Mời trà đá (alt text ảnh VietQR và bản dịch EN).
+- Số tài khoản ngân hàng trong mục Mời trà đá: đã bỏ hẳn khỏi trang, không còn placeholder.
 - Số điện thoại Zalo trong nút Zalo nổi và chân trang.
 - Mã mời nhóm Zalo trong tab Giới thiệu.
 

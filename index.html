@@ -8,8 +8,23 @@
 /* Mặc định lần mở đầu tiên là chế độ Dark và tiếng Việt; nếu đã có lựa chọn đã lưu thì dùng lựa chọn đó */
 try{var savedTheme=localStorage.getItem("gl-theme");document.documentElement.setAttribute("data-theme",(savedTheme==="dark"||savedTheme==="light")?savedTheme:"dark");var savedLang=localStorage.getItem("gl-lang");var useLang=(savedLang==="en"||savedLang==="vi")?savedLang:"vi";document.documentElement.setAttribute("lang",useLang);document.documentElement.setAttribute("data-lang",useLang);}catch(e){document.documentElement.setAttribute("data-theme","dark");document.documentElement.setAttribute("lang","vi");document.documentElement.setAttribute("data-lang","vi");}
 </script>
-<link rel="icon" href="data:," />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <title>Git Library · Trạm AI Thực Chiến - SPART AI</title>
+<meta name="description" content="Hơn 1.100 repo GitHub chọn lọc kèm bài review tiếng Việt, thư viện Claude theo ngành nghề, skill edit video và giáo trình YouTube. Miễn phí, từ SPART AI." />
+<link rel="canonical" href="https://tramaithucchien.vercel.app/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Trạm AI Thực Chiến" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:url" content="https://tramaithucchien.vercel.app/" />
+<meta property="og:title" content="Git Library · Trạm AI Thực Chiến - SPART AI" />
+<meta property="og:description" content="Hơn 1.100 repo GitHub chọn lọc kèm bài review tiếng Việt, thư viện Claude theo ngành nghề, skill edit video và giáo trình YouTube. Miễn phí, từ SPART AI." />
+<meta property="og:image" content="https://tramaithucchien.vercel.app/assets/og-cover.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Trạm AI Thực Chiến, kho tri thức AI, repo và kỹ năng thực chiến" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -349,7 +364,7 @@ main{padding-top:30px}
 .browse-head h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;letter-spacing:-.015em;margin:0 0 6px}
 .cat-blurb{font-size:14.5px;color:var(--muted);margin:0 0 20px;line-height:1.55;min-height:0}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
-.search{flex:1 1 300px;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line2);border-radius:9px;padding:0 10px 0 14px;min-height:48px}
+.search{flex:1 1 300px;min-width:0;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line2);border-radius:9px;padding:0 10px 0 14px;min-height:48px}
 .search svg{width:17px;height:17px;color:var(--faint);flex:none}
 .search input{flex:1;border:none;outline:none;background:transparent;font-size:14.5px;color:var(--ink);min-width:0;min-height:2.25rem}
 .search input::placeholder{color:var(--faint)}
@@ -866,7 +881,7 @@ a.obf-link:hover{border-color:var(--accent)}
   .obf-fw-grid{grid-template-columns:1fr}
   .obf-ch-count{display:none}
   .obf-res-row{flex-wrap:wrap}
-  .obf-res-meta{text-align:left}
+  .obf-res-meta{flex:1 1 100%;min-width:0;text-align:left}
   .obf-res-meta .b{max-width:none}
   .obf-lesson{padding:13px 14px}
 }
@@ -2952,10 +2967,9 @@ html[data-theme="dark"] #viewClaude{--cl-teal:#5ec2ae;--cl-teal-soft:#17332d;--c
     <div class="qr-body">
       <h3 class="qr-title" id="qrTitle">Mời mình ly trà đá</h3>
       <p class="qr-hint">Quét mã bằng app ngân hàng rồi nhập số tiền tùy ý.</p>
-      <img class="qr-img" src="assets/vietqr-tra-da.png" alt="Mã VietQR TPBank, tài khoản xxxxxxxxxxx, chủ tài khoản NGUYEN THANH TUNG, nội dung MOI TRA DA" width="1080" height="1280">
+      <img class="qr-img" src="assets/vietqr-tra-da.png" alt="Mã VietQR TPBank, chủ tài khoản NGUYEN THANH TUNG, nội dung MOI TRA DA" width="1080" height="1280">
       <div class="qr-rows">
         <div class="qr-row"><span class="lbl">Ngân hàng</span><span class="val">TPBank</span><button class="qr-copy" type="button" data-copy="TPBank">Sao chép</button></div>
-        <div class="qr-row"><span class="lbl">Số tài khoản</span><span class="val">xxxxxxxxxxx</span><button class="qr-copy" type="button" data-copy="xxxxxxxxxxx">Sao chép</button></div>
         <div class="qr-row"><span class="lbl">Chủ tài khoản</span><span class="val">NGUYEN THANH TUNG</span><button class="qr-copy" type="button" data-copy="NGUYEN THANH TUNG">Sao chép</button></div>
         <div class="qr-row"><span class="lbl">Nội dung</span><span class="val">MOI TRA DA</span><button class="qr-copy" type="button" data-copy="MOI TRA DA">Sao chép</button></div>
       </div>
