@@ -1,0 +1,111 @@
+{
+ "slug": "thu-vien-bieu-cam",
+ "name": "thu-vien-bieu-cam",
+ "title": "Thư Viện Biểu Cảm Nhân Vật AI",
+ "kind": "skill",
+ "groups": [
+  "image"
+ ],
+ "short": "Tả cảnh hoặc đưa ảnh nhân vật, nhận prompt chỉ đạo nét mặt, ánh mắt, dáng người mà vẫn giữ đúng khuôn mặt.",
+ "intro": [
+  "Nhân vật AI của bạn hay bị mắt đờ, cười cứng, hoặc cứ đổi biểu cảm là thành người khác. Skill đọc xem cảnh đang có chuyện gì, chọn một cảm xúc hợp nhất rồi tả bằng mí mắt, lông mày, miệng, góc đầu và vai.",
+  "Thư viện có 100 biểu cảm, mỗi biểu cảm chia 5 mức từ thoáng qua tới cường điệu. Kèm theo là 10 tư thế đầu, 17 phản ứng cơ thể và bộ từ vựng riêng về ánh mắt. Khóa nhận diện luôn được ưu tiên trước cảm xúc."
+ ],
+ "input": [
+  "Mô tả cảnh hoặc chủ đề thumbnail",
+  "Ảnh nhân vật cần giữ khuôn mặt",
+  "Ảnh mẫu biểu cảm, nếu muốn chép nét mặt từ ảnh khác"
+ ],
+ "output": [
+  "Prompt tạo hoặc sửa ảnh viết thành câu, dùng cho GPT Image hoặc Google Flow",
+  "Ảnh đã đổi biểu cảm nếu công cụ AI của bạn tạo được ảnh",
+  "Bảng phân tích biểu cảm, mức độ, hướng nhìn khi bạn yêu cầu"
+ ],
+ "features": [
+  {
+   "t": "Chọn biểu cảm theo tình huống",
+   "d": "Đọc chuyện vừa xảy ra và nhân vật đang phản ứng với cái gì, rồi chọn một trong 100 biểu cảm có sẵn."
+  },
+  {
+   "t": "Chỉnh cường độ 5 mức",
+   "d": "Chân dung điện ảnh dùng mức nhẹ, thumbnail dùng mức 3 hoặc 4, mức 5 dành cho meme và hoạt hình."
+  },
+  {
+   "t": "Khóa khuôn mặt gốc",
+   "d": "Giữ khung xương, dáng mắt, màu mắt, mũi, tóc, tuổi, màu da và kính, chỉ thay đổi cơ mặt và ánh nhìn."
+  },
+  {
+   "t": "Chép biểu cảm sang người khác",
+   "d": "Lấy cảm xúc từ ảnh A đặt lên người trong ảnh B, người trong ảnh B không bị giống sang ảnh A."
+  },
+  {
+   "t": "Pha hai lớp cảm xúc",
+   "d": "Ghép một cảm xúc chính với một sắc thái phụ, ví dụ tiếc nuối thoáng chút hy vọng, thể hiện bằng khóe miệng và chân mày."
+  },
+  {
+   "t": "Chặn mắt to, da trắng tự động",
+   "d": "Prompt dặn rõ không phóng mắt, không gọt mặt, không thêm trang điểm hay làm nhân vật trẻ đi."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Tả cảnh hoặc gửi ảnh",
+   "d": "Nói nhân vật đang gặp chuyện gì, gửi kèm ảnh nếu cần giữ đúng một khuôn mặt."
+  },
+  {
+   "t": "Nói rõ ảnh nào làm gì",
+   "d": "Khi chép biểu cảm, ghi “ảnh A lấy biểu cảm, ảnh B giữ khuôn mặt” để AI không nhầm vai."
+  },
+  {
+   "t": "Nhận prompt hoặc ảnh",
+   "d": "AI chọn biểu cảm, mức độ và hướng nhìn, rồi viết prompt hoặc tạo ảnh luôn nếu công cụ hỗ trợ."
+  },
+  {
+   "t": "Chỉnh mức độ",
+   "d": "Thấy quá tay hoặc quá nhạt thì bảo giảm hay tăng một mức, ví dụ từ mức 4 về mức 3."
+  }
+ ],
+ "need": [
+  {
+   "t": "Không cần cài phần mềm",
+   "d": "Skill chỉ gồm các file hướng dẫn, dùng được ngay trên công cụ AI của bạn."
+  },
+  {
+   "t": "Công cụ tạo ảnh để ra ảnh",
+   "d": "Dùng Codex, Antigravity, hoặc dán prompt vào Google Flow. Lượt tạo ảnh tính theo gói của bạn."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude chỉ viết prompt, còn Codex và Antigravity viết prompt rồi tạo hoặc sửa ảnh luôn.",
+ "prompts": [
+  "Đổi biểu cảm người trong ảnh này sang ngạc nhiên mức 4 để làm thumbnail YouTube, giữ đúng khuôn mặt và kính.",
+  "Ảnh A lấy biểu cảm, ảnh B giữ khuôn mặt. Chép nét mặt hoảng hốt từ ảnh A sang người trong ảnh B.",
+  "Viết prompt cho cảnh cô gái đọc lại thư cũ bên cửa sổ, buồn nhẹ nhưng còn chút hy vọng, khung hình cận mặt."
+ ],
+ "limits": [
+  "Prompt giảm việc trôi khuôn mặt, kết quả còn phụ thuộc mô hình tạo ảnh và độ rõ của ảnh gốc.",
+  "Thư viện nghiêng nhiều về buồn, giận, căng thẳng, khinh miệt. Nhóm vui có ít lựa chọn hơn.",
+  "Cảnh toàn thân từ xa hầu như không thấy chi tiết mắt, lúc đó skill dựa vào dáng người và góc đầu.",
+  "Tên biểu cảm và mẫu prompt viết bằng tiếng Anh, có kèm nghĩa tiếng Việt cho 100 biểu cảm."
+ ],
+ "audience": [
+  "Người làm thumbnail YouTube",
+  "Người xây nhân vật AI cố định",
+  "Người làm truyện tranh, phim ngắn AI",
+  "Designer làm ảnh quảng cáo có người"
+ ],
+ "tags": [
+  "biểu cảm nhân vật",
+  "ánh mắt",
+  "thumbnail",
+  "giữ khuôn mặt",
+  "prompt ảnh",
+  "nhân vật AI"
+ ]
+}

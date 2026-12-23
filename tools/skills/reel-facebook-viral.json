@@ -1,0 +1,118 @@
+{
+ "slug": "reel-facebook-viral",
+ "name": "reel-facebook-viral",
+ "title": "Xây Kênh Facebook Reels Từ Kho Video",
+ "kind": "skill",
+ "groups": [
+  "sales",
+  "video-edit",
+  "agent"
+ ],
+ "short": "Biến kho video của bạn thành Reel 9:16 có chữ và nhạc, soạn caption, đặt lịch lên fanpage sau khi duyệt.",
+ "intro": [
+  "Trong máy bạn có hàng chục video quay sản phẩm, quán xá, hậu trường mà chưa đăng. Bỏ chúng vào kho cùng nhạc và nội dung chữ, mỗi lần nói “làm Reel tiếp theo” là skill lấy một video chưa dùng để dựng bài mới.",
+  "Toàn bộ hướng dẫn bằng tiếng Việt nằm trong một file, bạn đọc và sửa quy tắc cho thương hiệu mình được. Lần đầu AI tự ghi 5 file công cụ ra máy. Muốn có sẵn script để chạy ngay thì chọn “Làm Reel Facebook, Có Sẵn Bộ Script”."
+ ],
+ "input": [
+  "Video gốc, nhạc nền, logo nếu có",
+  "Nội dung chữ đã duyệt, hoặc nhờ AI viết nháp",
+  "Link kênh muốn học theo và link fanpage của bạn"
+ ],
+ "output": [
+  "Reel MP4 1080x1920, 30 fps, mặc định 20 giây",
+  "Ba ảnh xem trước tại 25%, 50% và 75% thời lượng",
+  "Caption cho từng Reel",
+  "Lịch đăng, mặc định tối đa 2 bài mỗi ngày"
+ ],
+ "features": [
+  {
+   "t": "Xoay vòng kho video",
+   "d": "Dùng hết video chưa đăng rồi mới lặp lại, file bạn đánh dấu chặn thì không lấy."
+  },
+  {
+   "t": "Giữ nguyên chữ đã duyệt",
+   "d": "Chế độ giữ nguyên chỉ đổi chỗ xuống dòng. AI chỉ viết lại khi bạn cho phép."
+  },
+  {
+   "t": "Dựng Reel chữ cố định",
+   "d": "Video chạy chậm một nửa, nền tối nhẹ, tiêu đề lớn, từ khóa màu vàng chanh, nhạc nhỏ dần ở giây cuối."
+  },
+  {
+   "t": "Học từ kênh mẫu",
+   "d": "Xếp hạng bài của kênh theo lượt thích, bình luận, chia sẻ, lượt xem để rút ra chủ đề và cách mở bài."
+  },
+  {
+   "t": "Đặt lịch đăng bài",
+   "d": "Tìm giờ trống gần nhất, không xếp hai bài cùng một giờ, quảng cáo và tùy chọn trả phí luôn tắt."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Thiết lập lần đầu",
+   "d": "Đưa link kênh mẫu và fanpage, AI tạo thư mục làm việc cùng file cấu hình thương hiệu."
+  },
+  {
+   "t": "Bỏ tư liệu vào kho",
+   "d": "Chép video, nhạc và logo vào ba thư mục đầu tiên."
+  },
+  {
+   "t": "Gọi làm Reel",
+   "d": "Nói “làm Reel tiếp theo”, kèm nội dung chữ nếu bạn đã có."
+  },
+  {
+   "t": "Xem và duyệt",
+   "d": "Xem video, caption, giờ đăng. Bạn gõ “Lên lịch” thì AI mới bấm nút."
+  }
+ ],
+ "need": [
+  {
+   "t": "FFmpeg và FFprobe",
+   "d": "Bộ phần mềm miễn phí để dựng video, cài một lần."
+  },
+  {
+   "t": "Python 3.10 trở lên",
+   "d": "Miễn phí, dùng để chạy các script của skill."
+  },
+  {
+   "t": "Kho video và nhạc của bạn",
+   "d": "Cần ít nhất một video và một file nhạc. Logo thì có cũng được."
+  },
+  {
+   "t": "Fanpage và trình duyệt cho AI điều khiển",
+   "d": "Chỉ cần khi muốn AI tải bài lên. Bạn tự đăng nhập Facebook, không gửi mật khẩu vào chat."
+  }
+ ],
+ "setup": [
+  "Nói với AI: “Chuẩn bị công cụ cho skill Reel”. AI cài FFmpeg, Python nếu thiếu và ghi 5 file công cụ vào thư mục reel-tools.",
+  "Muốn đăng bài: kết nối trình duyệt với AI rồi tự đăng nhập Facebook trong trình duyệt đó."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Dựng video chạy được trên cả ba. Phần đăng bài cần nền tảng đang có quyền điều khiển trình duyệt.",
+ "prompts": [
+  "Thiết lập kênh Reel Facebook cho quán cà phê của tôi, kênh mẫu [dán link], fanpage [dán link].",
+  "Dựng 5 Reel từ kho video, mỗi Reel một nội dung trong file noi-dung.txt, chưa đăng vội.",
+  "Làm Reel tiếp theo và lên lịch 20 giờ tối mai, cho tôi xem trước khi đăng."
+ ],
+ "limits": [
+  "Skill không tự tìm đoạn hay trong livestream dài. Nó lấy từ đầu video, nên hãy cắt sẵn clip ngắn vào kho.",
+  "Chữ hiện cố định, không có phụ đề chạy theo lời nói, tiếng gốc bị thay bằng nhạc.",
+  "Nhạc bạn phải tự cung cấp và có quyền sử dụng.",
+  "Hai skill làm Reel Facebook cho ra cùng kiểu video, chỉ cần cài một."
+ ],
+ "audience": [
+  "Chủ quán, chủ shop có nhiều video chưa đăng",
+  "Người chạy fanpage một mình",
+  "Đội nội dung muốn tự sửa quy tắc dựng Reel"
+ ],
+ "tags": [
+  "facebook reels",
+  "kho video",
+  "làm reel hàng loạt",
+  "lên lịch reel",
+  "xây kênh facebook"
+ ]
+}

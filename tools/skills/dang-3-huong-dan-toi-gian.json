@@ -1,0 +1,114 @@
+{
+ "slug": "dang-3-huong-dan-toi-gian",
+ "name": "dang-3-huong-dan-toi-gian",
+ "title": "Edit Video Hướng Dẫn Tối Giản",
+ "kind": "skill",
+ "groups": [
+  "video-edit",
+  "edu"
+ ],
+ "short": "Dựng clip hướng dẫn thành video khung sạch: tiêu đề trắng lớn, từng ý chính hiện dần, nhạc nền và zoom rất nhẹ.",
+ "intro": [
+  "Bạn dạy yoga, tập gym hay tư vấn nghề, và muốn người xem chú ý vào bài hướng dẫn. Skill cắt gọn clip, đặt một tiêu đề trắng lớn phía trên khung, cho từng ý chính hiện theo lời nói và chèn câu mời nhắn tin ở chỗ hợp lý.",
+  "Clip có lời thì nhạc tự hạ nhỏ để nghe rõ giọng, clip không lời thì nhạc mở to để dẫn cảm xúc. Chọn Dạng 3 khi muốn ít chuyển động. Cần phụ đề chạy theo lời thì Dạng 1, nhiều hiệu ứng thì Dạng 2, có sơ đồ và số liệu thì Dạng 4."
+ ],
+ "input": [
+  "Một video hướng dẫn, có lời hoặc không lời",
+  "Câu mời hành động bạn hay dùng nếu có",
+  "File nhạc riêng nếu có"
+ ],
+ "output": [
+  "Một file MP4 đã ghép chữ và nhạc",
+  "Tiêu đề trắng lớn hiện suốt video hoặc vài giây đầu",
+  "Chữ tóm tắt từng bước hoặc từng ý",
+  "Dòng mời hành động dưới tiêu đề hoặc ở cuối video"
+ ],
+ "features": [
+  {
+   "t": "Viết tiêu đề bám khung",
+   "d": "Rút câu đáng chú ý nhất thành tiêu đề khoảng 2 dòng, mặc định hiện suốt video, bạn có thể cho ẩn sau vài giây."
+  },
+  {
+   "t": "Chia ý theo lời nói",
+   "d": "Tự tách nội dung thành các bước hoặc các ý, mỗi ý một câu ngắn. Video không theo trình tự thì không đánh số."
+  },
+  {
+   "t": "Tự chỉnh âm lượng nhạc",
+   "d": "Nhận biết clip có lời hay không để chọn mức nhạc, giọng nói luôn nổi hơn nhạc nền."
+  },
+  {
+   "t": "Chèn lời mời nhẹ",
+   "d": "Đặt câu mời nhắn tin thành dòng nhỏ dưới tiêu đề hoặc lời khuyên cuối video, dùng câu của bạn nếu bạn đưa."
+  },
+  {
+   "t": "Zoom tại chỗ chuyển ý",
+   "d": "Khung hình chỉ nhích nhẹ khi sang ý mới, không zoom giữa câu đang nói."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa video",
+   "d": "Chép clip vào thư mục input, gửi kèm câu mời hành động và file nhạc nếu bạn đã có."
+  },
+  {
+   "t": "Gọi Dạng 3",
+   "d": "Nói “edit Dạng 3 cho video này”, chọn tiêu đề hiện suốt video hay chỉ vài giây đầu."
+  },
+  {
+   "t": "Đợi dựng",
+   "d": "AI tìm nhạc không lời miễn phí nếu bạn chưa đưa, cắt gọn, chia ý, viết chữ và xuất file."
+  },
+  {
+   "t": "Đọc lại câu mời",
+   "d": "Mở file trong thư mục output, xem tiêu đề và câu mời có đúng dịch vụ của bạn không rồi mới đăng."
+  }
+ ],
+ "need": [
+  {
+   "t": "Claude Code, Codex hoặc Antigravity",
+   "d": "Cài trên máy tính Windows, macOS hoặc Linux. AI cần quyền đọc file và chạy lệnh trong thư mục dự án."
+  },
+  {
+   "t": "Node.js 22.19 trở lên và bộ hyperframes",
+   "d": "Đều miễn phí. hyperframes dựng chữ động và đồ họa, phải cài riêng vì không nằm trong file ZIP."
+  },
+  {
+   "t": "Python 3.10 trở lên và ffmpeg",
+   "d": "Miễn phí. Dùng để nghe lời nói thành chữ, cắt và xuất video ngay trên máy. Không bắt buộc card đồ họa rời."
+  }
+ ],
+ "setup": [
+  "Cài Node.js 22.19 trở lên tại nodejs.org và Python 3.10 trở lên tại python.org.",
+  "Mở Terminal, chạy lệnh `npx skills add heygen-com/hyperframes` rồi chọn nhóm Core Skills.",
+  "Mở thư mục dự án trong ứng dụng AI và nói: “Cài môi trường cho skill Dạng 3”. AI dò máy, cài ffmpeg, Whisper và các thư viện còn thiếu, gặp bước cần quyền hệ thống thì hỏi bạn."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude bản web không chạy được phần mềm dựng video trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Edit Dạng 3 cho video input/bai-tap-lung.mp4, câu mời là “Nhắn mình để nhận lịch tập 7 ngày”.",
+  "Làm video hướng dẫn tối giản từ clip không lời này, tìm nhạc nhẹ, tiêu đề hiện suốt video.",
+  "Edit Dạng 3 cho clip coach này, tiêu đề chỉ hiện 5 giây đầu, dùng nhạc trong assets/music/nen.mp3."
+ ],
+ "limits": [
+  "Không có phụ đề chạy từng từ theo lời, trên hình chỉ có tiêu đề và chữ tóm tắt ý.",
+  "Không có hiệu ứng tiếng, hình minh họa, cảnh so sánh hay thẻ thumbnail mở đầu.",
+  "Clip không lời thì AI thiếu căn cứ để chia ý, bạn nên gửi kèm nội dung từng bước.",
+  "Không tự tải nhạc trend có bản quyền, bạn phải đưa file nhạc mình có quyền dùng."
+ ],
+ "audience": [
+  "Coach, huấn luyện viên thể hình, giáo viên yoga",
+  "Chuyên gia tư vấn làm video chia sẻ nghề",
+  "Giảng viên cắt bài dạy thành clip ngắn"
+ ],
+ "tags": [
+  "video hướng dẫn",
+  "video coach",
+  "edit tối giản",
+  "chèn nhạc nền",
+  "tiêu đề video"
+ ]
+}

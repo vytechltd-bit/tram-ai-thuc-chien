@@ -1,0 +1,116 @@
+{
+ "slug": "cap-do-2-postcard-2-nguoi",
+ "name": "cap-do-2-postcard-2-nguoi",
+ "title": "Cắt Podcast 2 Người Thành Short",
+ "kind": "skill",
+ "groups": [
+  "youtube",
+  "video-edit"
+ ],
+ "short": "Cắt podcast hai người thành nhiều short dọc, tự đổi giữa một khung lớn và hai ô trên dưới theo người đang nói.",
+ "intro": [
+  "Podcast hai người quay ngang, đưa sang khung dọc thì thường mất một người. Skill chọn những đoạn hay trong buổi nói chuyện, xác định ai đang nói rồi dựng short có hai ô xếp trên dưới, mỗi ô bám một khuôn mặt.",
+  "Một người nói dài thì khung lớn dành cho người đó, hai người hỏi đáp nhanh thì hiện cả hai ô để thấy phản ứng. Cấp độ 2 chỉ dành cho video hai người. Video một người nói thì dùng Cấp độ 1."
+ ],
+ "input": [
+  "Một video dài có hai người nói chuyện, quay chung khung hoặc hai camera",
+  "Mô tả đoạn muốn ưu tiên nếu có"
+ ],
+ "output": [
+  "Nhiều file MP4 dọc 9:16, đánh số thứ tự",
+  "Bố cục đổi giữa một khung và hai ô theo cuộc trò chuyện",
+  "Mỗi short có thẻ tiêu đề mở đầu và phụ đề động"
+ ],
+ "features": [
+  {
+   "t": "Chọn đoạn đáng cắt",
+   "d": "Chấm điểm theo ý hay, câu chốt và độ đủ ý, hoặc tìm đúng đoạn bạn tả như “đoạn tranh luận về giá”."
+  },
+  {
+   "t": "Nhận ra người đang nói",
+   "d": "So âm lượng với chuyển động môi của từng khuôn mặt, chạy ngay trên máy mà không cần thêm tài khoản."
+  },
+  {
+   "t": "Đổi một khung, hai ô",
+   "d": "Chuyển bố cục ở chỗ hết câu, có hiệu ứng mờ chồng ngắn hoặc phóng nhẹ để hình không giật."
+  },
+  {
+   "t": "Bám mặt trong từng ô",
+   "d": "Mỗi ô tự dời theo khuôn mặt của một người, giữ đủ phần đầu khi họ nghiêng hoặc nhích ghế."
+  },
+  {
+   "t": "Đặt phụ đề giữa hai ô",
+   "d": "Khi hiện cả hai người, phụ đề nằm ở vùng giữa để không che mặt ai."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa podcast",
+   "d": "Chép video vào thư mục input. Quay hai camera thì đưa cả hai file và nói rõ file nào là của ai."
+  },
+  {
+   "t": "Nêu yêu cầu",
+   "d": "Nói “cắt video podcast này thành short, Cấp độ 2”, thêm số lượng, độ dài hoặc chủ đề muốn lấy."
+  },
+  {
+   "t": "Đợi dựng",
+   "d": "AI nghe toàn bộ, chọn đoạn, gán người nói cho từng câu rồi dựng khung và phụ đề."
+  },
+  {
+   "t": "Xem chỗ đổi khung",
+   "d": "Mở thư mục output, xem khung có theo đúng người nói không, đoạn nào nhầm thì nhắn AI sửa."
+  }
+ ],
+ "need": [
+  {
+   "t": "Claude Code, Codex hoặc Antigravity",
+   "d": "Cài trên máy tính Windows, macOS hoặc Linux. AI cần quyền đọc file và chạy lệnh trong thư mục dự án."
+  },
+  {
+   "t": "Node.js 22.19 trở lên và bộ hyperframes",
+   "d": "Đều miễn phí. hyperframes dựng chữ động và đồ họa, phải cài riêng vì không nằm trong file ZIP."
+  },
+  {
+   "t": "Python 3.10 trở lên và ffmpeg",
+   "d": "Miễn phí. Dùng để nghe lời nói thành chữ, cắt và xuất video ngay trên máy. Không bắt buộc card đồ họa rời."
+  },
+  {
+   "t": "Tài khoản Hugging Face (tùy chọn)",
+   "d": "Miễn phí. Chỉ cần khi muốn dùng mô hình pyannote để tách người nói chính xác hơn, bạn phải tự chấp nhận điều khoản của mô hình."
+  }
+ ],
+ "setup": [
+  "Cài Node.js 22.19 trở lên tại nodejs.org và Python 3.10 trở lên tại python.org.",
+  "Mở Terminal, chạy lệnh `npx skills add heygen-com/hyperframes` rồi chọn nhóm Core Skills.",
+  "Mở thư mục dự án trong ứng dụng AI và nói: “Cài môi trường cho skill Cấp độ 2”. AI dò máy, cài ffmpeg, Whisper và các thư viện còn thiếu, gặp bước cần quyền hệ thống thì hỏi bạn."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude bản web không chạy được phần mềm dựng video trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Cắt podcast 2 người input/tap-12.mp4 thành short, Cấp độ 2, lấy 5 đoạn dưới 60 giây.",
+  "Dùng khung postcard cho podcast này, ưu tiên đoạn hai người tranh luận về giá.",
+  "Cắt buổi phỏng vấn này thành short theo Cấp độ 2, câu trả lời dài thì cho khách mời chiếm cả khung."
+ ],
+ "limits": [
+  "Chỉ thiết kế cho hai người, podcast từ ba người trở lên không hợp.",
+  "Cách nhận người nói mặc định cần hai người ngồi cố định, camera thấy rõ mặt. Che miệng bằng micro dễ bị nhầm.",
+  "Hai người nói chồng lên nhau thì phụ đề và khung hình có thể gán sai người.",
+  "Không có sóng âm thanh hay thanh tiến trình trên hình."
+ ],
+ "audience": [
+  "Người làm podcast phỏng vấn",
+  "Kênh talkshow có khách mời",
+  "Editor cắt podcast thuê"
+ ],
+ "tags": [
+  "cắt podcast",
+  "podcast 2 người",
+  "youtube shorts",
+  "khung postcard",
+  "chia đôi màn hình"
+ ]
+}

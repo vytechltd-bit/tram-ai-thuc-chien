@@ -1,0 +1,123 @@
+{
+ "slug": "dang-bai-tu-dong-da-kenh",
+ "name": "dang-bai-tu-dong-da-kenh",
+ "title": "Viết & Đăng Bài Facebook Đúng Giọng Kênh",
+ "kind": "skill",
+ "groups": [
+  "sales",
+  "agent"
+ ],
+ "short": "Đưa link kênh Facebook và ý tưởng, nhận bài viết đúng giọng kênh kèm nội dung ảnh hoặc kịch bản Reel.",
+ "intro": [
+  "Bài nhờ AI viết thường đọc là biết máy viết, đăng lên lạc hẳn với những bài cũ của bạn. Skill này đọc khoảng 10 bài gần nhất trên chính kênh bạn để học cách mở bài, độ dài, nhịp câu, xưng hô và lời kêu gọi, rồi mới viết.",
+  "Bạn chỉ đưa ý tưởng, skill tự chọn bài chữ, ảnh đơn, carousel hay Reel và nói ngắn gọn lý do. Bài duyệt xong, nó mở Facebook hoặc Meta Business Suite, điền sẵn nội dung và dừng trước nút Đăng. Bạn xác nhận thì nó mới bấm."
+ ],
+ "input": [
+  "Link kênh Facebook của bạn",
+  "Ý tưởng, chủ đề hoặc thông tin sản phẩm",
+  "Ảnh, video thật được phép đăng",
+  "Ngày giờ và múi giờ nếu muốn hẹn lịch"
+ ],
+ "output": [
+  "Bài Facebook hoàn chỉnh theo giọng kênh",
+  "Chữ trên từng ảnh, từng trang carousel hoặc kịch bản Reel",
+  "Lời kêu gọi và hashtag nếu kênh bạn vẫn dùng",
+  "Bài đã đăng hoặc đã lên lịch sau khi bạn xác nhận"
+ ],
+ "features": [
+  {
+   "t": "Học giọng từ kênh bạn",
+   "d": "Đọc khoảng 10 bài gần nhất, tách bài tự viết khỏi bài chia sẻ, ghi nhận hook, xưng hô và cách xuống dòng."
+  },
+  {
+   "t": "Tự chọn định dạng",
+   "d": "Chọn bài chữ, ảnh đơn, carousel, infographic hoặc Reel dựa trên ý tưởng và mục tiêu, kèm lý do ngắn."
+  },
+  {
+   "t": "Viết cả phần hình",
+   "d": "Soạn chữ cho từng ảnh hoặc kịch bản video đi cùng, bạn chuyển thẳng cho người thiết kế hay người quay."
+  },
+  {
+   "t": "Giữ đúng sự thật",
+   "d": "Thiếu số liệu hay trải nghiệm thì hỏi bạn, không tự thêm kết quả hoặc câu chuyện chưa từng xảy ra."
+  },
+  {
+   "t": "Đăng và hẹn lịch",
+   "d": "Điền bài cùng ảnh, video vào Facebook hoặc Meta Business Suite, cho bạn xem trước rồi chờ xác nhận mới bấm."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Khai báo kênh",
+   "d": "Lần đầu bạn gửi link Facebook, mục tiêu của kênh và ảnh nào được dùng công khai."
+  },
+  {
+   "t": "Đưa ý tưởng",
+   "d": "Gửi chủ đề hoặc thông tin sản phẩm. Skill viết bài, chọn định dạng và soạn phần hình."
+  },
+  {
+   "t": "Duyệt bản cuối",
+   "d": "Bạn đọc, yêu cầu sửa câu chữ hoặc đổi định dạng cho tới khi ưng."
+  },
+  {
+   "t": "Chọn giờ đăng",
+   "d": "Nói đăng ngay hay hẹn giờ, trên trang nào. Bạn tự nhập mật khẩu và mã OTP nếu Facebook hỏi."
+  },
+  {
+   "t": "Xác nhận lần cuối",
+   "d": "Skill nhắc lại trang, câu mở đầu và giờ đăng. Bạn đồng ý thì nó bấm nút và báo kết quả."
+  }
+ ],
+ "need": [
+  {
+   "t": "Trang hoặc hồ sơ Facebook",
+   "d": "Nên để công khai và có sẵn khoảng 10 bài để học giọng. Kênh mới thì dán vài bài mẫu bạn tự viết."
+  },
+  {
+   "t": "Công cụ điều khiển trình duyệt",
+   "d": "Chỉ cần cho phần đăng và hẹn lịch. Với Claude Code thì dùng tiện ích Claude in Chrome, cần gói Claude trả phí."
+  },
+  {
+   "t": "Ảnh hoặc video của bạn",
+   "d": "Skill viết nội dung cho hình, bạn chuẩn bị file ảnh hoặc video để đăng kèm."
+  }
+ ],
+ "setup": [
+  "Chỉ cần viết bài thì bỏ qua các bước dưới.",
+  "Cài tiện ích Claude in Chrome từ Chrome Web Store rồi đăng nhập cùng tài khoản Claude đang dùng.",
+  "Trong Claude Code gõ `/chrome` để nối với trình duyệt, chọn cho phép khi được hỏi.",
+  "Đăng nhập Facebook hoặc Meta Business Suite trên Chrome."
+ ],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude trên web viết được bài nhưng không đăng hộ, phần đăng và hẹn lịch cần Claude Code, Codex hoặc Antigravity có bật công cụ trình duyệt.",
+ "prompts": [
+  "Đây là link trang Facebook của tôi: [dán link]. Hãy đọc các bài gần đây rồi viết bài giới thiệu lớp yoga buổi sáng, mục tiêu kéo inbox.",
+  "Viết bài Facebook về 5 lỗi hay gặp khi bảo quản cà phê rang, tự chọn định dạng phù hợp và viết luôn chữ trên từng ảnh.",
+  "Lên lịch bài vừa duyệt lên trang của tôi lúc 20 giờ tối thứ Sáu, giờ Việt Nam. Cho tôi xem trước khi bấm."
+ ],
+ "limits": [
+  "Skill chỉ làm cho Facebook, chưa đăng sang TikTok, Instagram hay Zalo.",
+  "Skill viết chữ cho ảnh và kịch bản video, không tạo ảnh hay dựng video.",
+  "Mỗi lần đăng đều phải có bạn xác nhận, không chạy ngầm tự đăng hằng ngày.",
+  "Kênh để riêng tư hoặc có quá ít bài thì khó học giọng, bạn cần dán bài mẫu vào."
+ ],
+ "audience": [
+  "Chủ shop tự viết bài cho Fanpage",
+  "Người làm thương hiệu cá nhân trên Facebook",
+  "Nhân viên content quản lý nhiều trang",
+  "Coach, giảng viên cần đăng bài đều"
+ ],
+ "tags": [
+  "viết bài Facebook",
+  "đăng bài Facebook",
+  "lên lịch bài đăng",
+  "caption",
+  "carousel",
+  "content Fanpage"
+ ]
+}

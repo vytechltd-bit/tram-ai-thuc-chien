@@ -1,0 +1,114 @@
+{
+ "slug": "village-girls-giant-tech-story",
+ "name": "village-girls-giant-tech-story",
+ "title": "Truyện 5 Cô Gái Làng Và Cỗ Máy Khổng Lồ",
+ "kind": "skill",
+ "groups": [
+  "youtube"
+ ],
+ "short": "Chọn 1 trong 30 tiêu đề, nhận storyboard JSON 8 đến 10 phút với 60 đến 75 cảnh có lời đọc và prompt ảnh.",
+ "intro": [
+  "Bạn muốn làm video truyện viễn tưởng dài trên YouTube mà nhân vật không đổi áo, đổi mặt giữa các cảnh. Skill lo phần chữ cho một ngách cụ thể: năm cô gái làng Nam Á tìm thấy robot, xe tăng, rồng máy hoặc tàu vũ trụ khổng lồ.",
+  "Năm nhân vật có tên, tuổi, vai trò và màu áo cố định, được tả lại đủ trong mọi prompt ảnh. Storyboard có 60 đến 75 cảnh nối giờ liền nhau, mỗi cảnh tối đa 8 giây. Cảnh thiếu nhân vật, lệch giờ hay sai cấu trúc đều được sửa trước khi giao."
+ ],
+ "input": [
+  "Một số trong 30 tiêu đề được gợi ý",
+  "Hoặc tiêu đề của riêng bạn",
+  "Ngôn ngữ lời đọc, mặc định tiếng Anh"
+ ],
+ "output": [
+  "30 tiêu đề để chọn, mặc định tiếng Anh",
+  "Một storyboard JSON dài 8 đến 10 phút",
+  "60 đến 75 cảnh, mỗi cảnh có mốc giờ, lời đọc và prompt ảnh 16:9"
+ ],
+ "features": [
+  {
+   "t": "Gợi ý 30 tiêu đề",
+   "d": "Đổi cỗ máy, địa điểm, mối nguy và cái kết giữa các tiêu đề, bạn chọn số hoặc tự viết tiêu đề khác."
+  },
+  {
+   "t": "Cố định năm nhân vật",
+   "d": "Trưởng nhóm, kỹ sư, thợ máy, trinh sát và người lập kế hoạch, mỗi người một màu áo và một phần việc trong truyện."
+  },
+  {
+   "t": "Dựng cốt truyện có nhân quả",
+   "d": "Truyện đi từ phát hiện, bí mật cổ xưa, sửa máy, mối đe dọa cả làng đến trận cuối và cái kết."
+  },
+  {
+   "t": "Viết prompt đứng một mình",
+   "d": "Mỗi prompt có đủ năm nhân vật, cảnh đang diễn ra, góc máy và ánh sáng, nên chép riêng vẫn dùng được."
+  },
+  {
+   "t": "Xuất JSON đúng cấu trúc",
+   "d": "Mỗi cảnh một dòng gồm bốn trường, tiện đưa vào bảng tính hoặc công cụ tạo ảnh hàng loạt."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Lấy danh sách tiêu đề",
+   "d": "Yêu cầu gợi ý tiêu đề, skill trả 30 dòng rồi chờ bạn chọn."
+  },
+  {
+   "t": "Chọn hoặc tự đặt",
+   "d": "Trả lời bằng số, hoặc gõ tiêu đề riêng kèm ngôn ngữ lời đọc."
+  },
+  {
+   "t": "Nhận storyboard",
+   "d": "Skill trả nguyên khối JSON. Muốn nhận file thì nói “lưu thành file JSON”."
+  },
+  {
+   "t": "Sửa nếu cần",
+   "d": "Nêu đoạn muốn đổi, skill giữ tiêu đề và nhân vật rồi xuất lại cả storyboard."
+  },
+  {
+   "t": "Tạo hình và dựng",
+   "d": "Bạn tạo ảnh từ từng prompt, làm chuyển động, thu giọng đọc và ghép video."
+  }
+ ],
+ "need": [
+  {
+   "t": "Công cụ tạo ảnh AI",
+   "d": "Mỗi video cần 60 đến 75 ảnh, nên xem trước hạn mức gói của bạn."
+  },
+  {
+   "t": "Công cụ làm video, giọng đọc và dựng",
+   "d": "Skill không tạo clip hay âm thanh, bạn chọn công cụ mình quen."
+  },
+  {
+   "t": "Python 3 trên máy",
+   "d": "Dùng để dò lỗi storyboard khi chạy trên máy bạn. Tải miễn phí tại python.org."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Trên Codex và Antigravity, bạn có thể nhờ AI vẽ ảnh từ prompt; trên Claude, bạn mang prompt sang công cụ tạo ảnh khác.",
+ "prompts": [
+  "Gợi ý cho tôi 30 tiêu đề về năm cô gái làng và công nghệ khổng lồ.",
+  "Tôi chọn số 7, lời đọc tiếng Việt, lưu storyboard thành file JSON.",
+  "Dùng tiêu đề của tôi: 5 Village Girls Repair A Giant Mech Dragon In The Cave And Save The Village"
+ ],
+ "limits": [
+  "Skill chỉ xuất tiêu đề và storyboard. Ảnh, clip, giọng đọc và video cuối là phần bạn làm bằng công cụ khác.",
+  "Chỉ viết đúng một ngách với năm nhân vật cố định, không đổi sang nhóm nhân vật khác.",
+  "Không có prompt chuyển động, thumbnail, mô tả hay thẻ tag.",
+  "Mặt nhân vật vẫn có thể lệch giữa các ảnh, nên dùng công cụ nhận ảnh tham chiếu."
+ ],
+ "audience": [
+  "Người làm kênh truyện AI cho khán giả quốc tế",
+  "Người dựng phim AI cần storyboard dài",
+  "Nhóm sản xuất tạo ảnh hàng loạt từ JSON"
+ ],
+ "tags": [
+  "truyện AI",
+  "storyboard JSON",
+  "robot khổng lồ",
+  "video viễn tưởng",
+  "kịch bản YouTube",
+  "village girls"
+ ]
+}

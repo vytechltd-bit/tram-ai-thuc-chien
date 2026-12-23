@@ -1,0 +1,122 @@
+{
+ "slug": "dang-4-infographic-trang",
+ "name": "dang-4-infographic-trang",
+ "title": "Video Nói Chuyện Xen Infographic Trắng",
+ "kind": "skill",
+ "groups": [
+  "video-edit",
+  "edu"
+ ],
+ "short": "Xen vào clip nói chuyện các bảng infographic nền trắng toàn màn hình: thẻ so sánh, sơ đồ bước, danh sách, số liệu.",
+ "intro": [
+  "Bạn giải thích một việc có nhiều bước hay so sánh hai cách làm, người xem nghe mà khó hình dung. Skill đọc lời nói, chọn đoạn đáng minh họa rồi xen vào đó một bảng infographic nền trắng toàn màn hình, có icon, mũi tên và chữ hiện dần.",
+  "Có 6 loại bảng để AI chọn theo nội dung, mỗi bảng trong cùng video có bố cục khác nhau. Chọn Dạng 4 khi nội dung nhiều sơ đồ, số liệu. Muốn hình chèn cùng khung với mặt thì Dạng 2, chỉ cần phụ đề thì Dạng 1, tối giản có nhạc thì Dạng 3."
+ ],
+ "input": [
+  "Một video một người nói trước camera",
+  "Hai màu thương hiệu nếu có, không có thì dùng đỏ và xanh navy",
+  "Ảnh hoặc clip minh họa riêng nếu có"
+ ],
+ "output": [
+  "Một file MP4 xen kẽ người nói và infographic",
+  "Thẻ tiêu đề mở đầu và phụ đề động",
+  "Hiệu ứng tiếng khi bảng bật lên và khi chữ chạy",
+  "Màu hình đã chỉnh sáng, nét và bớt nhiễu"
+ ],
+ "features": [
+  {
+   "t": "Tự thiết kế infographic",
+   "d": "Chọn giữa tiêu đề lớn, thẻ VS, sơ đồ bước, danh sách, số liệu và trích dẫn cho hợp đoạn đang nói."
+  },
+  {
+   "t": "Đổi bố cục từng bảng",
+   "d": "Bố cục, icon, màu nhấn và thứ tự hiện chữ thay đổi giữa các bảng, tránh lặp một mẫu trong video."
+  },
+  {
+   "t": "Zoom theo cảm xúc",
+   "d": "Đoạn có mặt người được đẩy khung rõ hơn ở lúc cao trào, nhịp nhanh hơn kiểu tối giản của Dạng 3."
+  },
+  {
+   "t": "Chỉnh màu và làm nét",
+   "d": "Áp sẵn một bộ màu: sáng nhẹ, tăng tương phản, làm dịu da, giảm nhiễu. Bạn không phải chọn thông số."
+  },
+  {
+   "t": "Cắt gọn trước khi dựng",
+   "d": "Bỏ khoảng lặng, từ đệm, câu vấp trước, sau đó mới canh thời điểm từng bảng theo bản đã cắt."
+  },
+  {
+   "t": "Chèn cảnh minh họa",
+   "d": "Chỗ nào bảng cần thêm hình thì ghép ảnh hoặc clip liên quan, dùng file của bạn hoặc ảnh miễn phí."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa video",
+   "d": "Chép clip vào thư mục input, gửi kèm hai màu thương hiệu và số liệu cần hiện đúng."
+  },
+  {
+   "t": "Gọi Dạng 4",
+   "d": "Nói “edit Dạng 4 cho video này”, chỉ ra đoạn muốn có sơ đồ hoặc bảng so sánh nếu bạn đã có ý."
+  },
+  {
+   "t": "Đợi dựng",
+   "d": "AI tải icon, font, tiếng còn thiếu, cắt gọn, thiết kế từng bảng, ghép vào video và chỉnh màu."
+  },
+  {
+   "t": "Xem từng bảng",
+   "d": "Mở file trong thư mục output, đọc lại chữ và số trên infographic, sai chỗ nào nhắn AI sửa chỗ đó."
+  }
+ ],
+ "need": [
+  {
+   "t": "Claude Code, Codex hoặc Antigravity",
+   "d": "Cài trên máy tính Windows, macOS hoặc Linux. AI cần quyền đọc file và chạy lệnh trong thư mục dự án."
+  },
+  {
+   "t": "Node.js 22.19 trở lên và bộ hyperframes",
+   "d": "Đều miễn phí. hyperframes dựng chữ động và đồ họa, phải cài riêng vì không nằm trong file ZIP."
+  },
+  {
+   "t": "Python 3.10 trở lên và ffmpeg",
+   "d": "Miễn phí. Dùng để nghe lời nói thành chữ, cắt và xuất video ngay trên máy. Không bắt buộc card đồ họa rời."
+  },
+  {
+   "t": "Khóa API Pexels hoặc Unsplash (tùy chọn)",
+   "d": "Tài khoản miễn phí, cần khi bạn muốn AI tự tìm ảnh minh họa. Có sẵn ảnh riêng thì bỏ qua."
+  }
+ ],
+ "setup": [
+  "Cài Node.js 22.19 trở lên tại nodejs.org và Python 3.10 trở lên tại python.org.",
+  "Mở Terminal, chạy lệnh `npx skills add heygen-com/hyperframes` rồi chọn nhóm Core Skills.",
+  "Mở thư mục dự án trong ứng dụng AI và nói: “Cài môi trường cho skill Dạng 4”. AI dò máy, cài ffmpeg, Whisper và các thư viện còn thiếu, gặp bước cần quyền hệ thống thì hỏi bạn."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude bản web không chạy được phần mềm dựng video trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Edit Dạng 4 cho video input/quy-trinh-lam-video.mp4, hai màu xanh lá và đen.",
+  "Làm video có lớp phủ infographic trắng từ clip này, đoạn so sánh thủ công với dùng AI thì làm thẻ VS.",
+  "Edit Dạng 4 cho clip này, ba bước đăng ký thì làm sơ đồ có icon, số liệu thì lên bảng riêng."
+ ],
+ "limits": [
+  "Khi infographic hiện, bảng che kín khuôn mặt người nói.",
+  "Số liệu lấy từ lời bạn nói, nói nhầm hoặc nghe sai thì bảng cũng sai.",
+  "Bộ màu giúp hình 1080p nhìn nét hơn, không biến thành 4K.",
+  "Clip kể chuyện, ít ý để vẽ thành bảng thì nên dùng Dạng 1 hoặc Dạng 3."
+ ],
+ "audience": [
+  "Người làm kênh tài chính, công nghệ, kiến thức",
+  "Giảng viên giải thích nội dung nhiều bước",
+  "Doanh nghiệp làm video giới thiệu dịch vụ"
+ ],
+ "tags": [
+  "infographic video",
+  "talking head",
+  "video nền trắng",
+  "sơ đồ bước",
+  "video so sánh"
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "seo-video-youtube",
+ "name": "seo-video-youtube",
+ "title": "SEO Video YouTube Ngay Trong Studio",
+ "kind": "agent",
+ "groups": [
+  "youtube",
+  "sales",
+  "agent"
+ ],
+ "short": "Đưa link video, AI điền tiêu đề, mô tả, chương, từ khóa, thẻ và màn hình kết thúc vào YouTube Studio.",
+ "intro": [
+  "Video vừa tải lên còn trống mô tả, chưa có chương, chưa gắn thẻ, và bạn phải mở từng mục trong YouTube Studio để điền. Bạn đưa link video, skill mở Studio trên trình duyệt, làm lần lượt 7 phần rồi bấm Lưu.",
+  "Mốc chương lấy từ công cụ Hỏi Studio của YouTube, dựa trên nội dung thật của video. Tiêu đề được so với những video nhiều lượt xem nhất trên kênh bạn và chỉ sửa khi lệch kiểu. Từ khóa trộn cụm ngắn với cụm 4 đến 6 từ, dùng gần hết 500 ký tự YouTube cho phép."
+ ],
+ "input": [
+  "Link video hoặc trang video đang mở trong YouTube Studio",
+  "Đoạn giới thiệu cố định cuối mô tả của kênh, nếu có",
+  "Danh sách video cũ cần thay đoạn cố định, nếu làm hàng loạt"
+ ],
+ "output": [
+  "Mô tả đủ đoạn mở đầu, thông tin kênh, chương có mốc giờ và hashtag",
+  "Ô từ khóa gần đầy 500 ký tự",
+  "2 thẻ video liên quan và màn hình kết thúc 2 video",
+  "Tiêu đề chỉnh theo kiểu các video nhiều lượt xem của kênh",
+  "Tất cả đã lưu trong YouTube Studio"
+ ],
+ "features": [
+  {
+   "t": "Lấy chương từ video thật",
+   "d": "Nhờ Hỏi Studio phân tích nội dung, lấy danh sách chương kèm mốc thời gian rồi đưa vào gần cuối mô tả."
+  },
+  {
+   "t": "Gắn thẻ và màn hình kết thúc",
+   "d": "Thêm 2 video cùng chủ đề vào thẻ, đặt mẫu 2 video ở khoảng 20 giây cuối."
+  },
+  {
+   "t": "Điền từ khóa từng cụm",
+   "d": "Gõ từng cụm một để YouTube tách đúng, cụm nào bị dính vào nhau thì sửa lại ngay."
+  },
+  {
+   "t": "Chỉnh tiêu đề theo kênh",
+   "d": "Xem các tiêu đề nhiều lượt xem nhất của kênh, tìm điểm chung và chỉ sửa tiêu đề đang lệch."
+  },
+  {
+   "t": "Dựng mô tả theo thứ tự",
+   "d": "Đoạn mở đầu nằm trên cùng, tiếp theo là thông tin kênh, chương video, cuối cùng là hashtag."
+  },
+  {
+   "t": "Cập nhật hàng loạt video cũ",
+   "d": "Thay đoạn giới thiệu cố định theo từng đợt tối đa 30 video, giữ nguyên phần riêng của mỗi video."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Mở YouTube Studio",
+   "d": "Đăng nhập đúng kênh trên trình duyệt và để giao diện tiếng Việt."
+  },
+  {
+   "t": "Đưa link video",
+   "d": "Nói “SEO đầy đủ cho video này”. Lần đầu bạn gửi thêm đoạn giới thiệu cố định của kênh."
+  },
+  {
+   "t": "Để AI làm từng mục",
+   "d": "AI lấy chương, gắn thẻ, đặt màn hình kết thúc, điền từ khóa, chỉnh tiêu đề và mô tả."
+  },
+  {
+   "t": "Xem lại trong Studio",
+   "d": "AI lưu xong sẽ báo. Bạn đọc lại tiêu đề, mô tả rồi tự chuyển video sang công khai."
+  },
+  {
+   "t": "Duyệt từng đợt",
+   "d": "Khi làm nhiều video cũ, AI báo số đã xong sau mỗi đợt và chờ bạn nói tiếp tục."
+  }
+ ],
+ "need": [
+  {
+   "t": "Công cụ điều khiển trình duyệt",
+   "d": "Bắt buộc để điền và lưu vào Studio. Với Claude Code thì dùng tiện ích Claude in Chrome, cần gói Claude trả phí."
+  },
+  {
+   "t": "Quyền sửa video trên kênh",
+   "d": "Tài khoản Google đang đăng nhập phải là chủ kênh hoặc có quyền chỉnh sửa trong YouTube Studio."
+  },
+  {
+   "t": "Kênh có nút Hỏi Studio",
+   "d": "Skill lấy mốc chương từ đây. Kênh chưa có nút này thì bạn đưa bản lời thoại kèm mốc giờ."
+  }
+ ],
+ "setup": [
+  "Cài tiện ích Claude in Chrome từ Chrome Web Store rồi đăng nhập cùng tài khoản Claude đang dùng.",
+  "Trong Claude Code gõ `/chrome` để nối với trình duyệt, chọn cho phép khi được hỏi.",
+  "Mở studio.youtube.com, đăng nhập kênh và chuyển ngôn ngữ sang tiếng Việt."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Codex và Antigravity cần bật công cụ trình duyệt; Claude trên web chỉ viết được tiêu đề, mô tả, từ khóa để bạn tự dán.",
+ "prompts": [
+  "SEO đầy đủ cho video này: [dán link video]. Đoạn giới thiệu cố định của kênh tôi ở bên dưới.",
+  "Video mới trên kênh tôi chưa được SEO. Thêm chương, từ khóa, thẻ và màn hình kết thúc, giữ nguyên tiêu đề.",
+  "Thay đoạn giới thiệu cố định mới cho 10 video nhiều lượt xem nhất của kênh, làm xong thì dừng lại báo tôi."
+ ],
+ "limits": [
+  "Skill không tra lượng tìm kiếm của từ khóa và không cam kết thứ hạng hay lượt xem.",
+  "Skill không làm thumbnail và không tự chuyển video sang công khai.",
+  "Thao tác dựa vào tên nút tiếng Việt của Studio, giao diện tiếng Anh hoặc khi YouTube đổi nút có thể bị vướng.",
+  "Kênh mới ít video thì thiếu tiêu đề để so và thiếu video liên quan để gắn thẻ."
+ ],
+ "audience": [
+  "YouTuber tự đăng và tự làm SEO",
+  "Người quản lý nhiều kênh YouTube",
+  "Doanh nghiệp có kênh video sản phẩm",
+  "Giảng viên đăng bài giảng lên YouTube"
+ ],
+ "tags": [
+  "SEO YouTube",
+  "từ khóa YouTube",
+  "mô tả video",
+  "tiêu đề video",
+  "chương video",
+  "YouTube Studio"
+ ]
+}

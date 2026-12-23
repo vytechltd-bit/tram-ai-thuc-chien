@@ -1,0 +1,104 @@
+{
+ "slug": "poster-san-pham",
+ "name": "poster-san-pham",
+ "title": "Poster Sản Phẩm",
+ "kind": "skill",
+ "groups": [
+  "image",
+  "sales"
+ ],
+ "short": "Từ một ảnh sản phẩm rõ nét, tạo 10 poster quảng cáo khổ 4:5 khác bố cục, giữ nguyên nhãn và bao bì.",
+ "intro": [
+  "Bạn có một tấm ảnh chụp sản phẩm và cần đủ ảnh chạy quảng cáo cho cả đợt bán. Gửi ảnh lên, skill lên kế hoạch rồi tạo 10 poster riêng, từ ảnh studio, cảnh dùng thật, cận chi tiết đến ảnh bìa gian hàng.",
+  "Cả bộ chung bảng màu và ánh sáng nhưng mỗi poster có vai trò, góc máy và bố cục riêng, ý tưởng trùng nhau bị thay trước khi tạo. Logo, chữ trên nhãn, màu và tỷ lệ sản phẩm được khóa. Skill không tự thêm giá, khẩu hiệu hay công dụng."
+ ],
+ "input": [
+  "Ảnh sản phẩm rõ nét, thấy đủ nhãn",
+  "Ảnh phong cách muốn học theo, nếu có",
+  "Câu chữ chính xác muốn đặt lên poster, nếu có"
+ ],
+ "output": [
+  "10 poster thành 10 file ảnh riêng",
+  "Khổ 4:5, đổi được khi bạn yêu cầu",
+  "Tên ý tưởng ngắn cho từng poster"
+ ],
+ "features": [
+  {
+   "t": "Lên bộ 10 ý tưởng",
+   "d": "Mỗi poster một việc: ảnh chủ đạo, chất liệu, cảnh dùng thật, chuyển động, cận chi tiết, bìa gian hàng và các vai khác."
+  },
+  {
+   "t": "Khóa nhãn và bao bì",
+   "d": "Giữ hình dáng, màu, logo, chữ và số lượng như ảnh gốc. Poster làm méo sản phẩm hoặc sai nhãn sẽ được tạo lại."
+  },
+  {
+   "t": "Học theo ảnh phong cách",
+   "d": "Lấy cách bố cục, ánh sáng và khoảng trống từ ảnh bạn gửi, không chép logo, người mẫu hay chữ của họ."
+  },
+  {
+   "t": "Đặt chữ đã duyệt",
+   "d": "Bạn đưa câu chữ thì giữ đúng từng ký tự. Nhờ AI viết thì bạn duyệt câu chữ trước khi lên ảnh."
+  },
+  {
+   "t": "Chừa chỗ để chèn chữ",
+   "d": "Có poster chừa sẵn khoảng trống, bạn mở bằng Canva hoặc Photoshop để đặt giá và ưu đãi."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Gửi ảnh sản phẩm",
+   "d": "Chụp thẳng hoặc hơi nghiêng, đủ sáng, đọc được nhãn. Kèm ảnh phong cách nếu bạn có."
+  },
+  {
+   "t": "Nói bối cảnh bán",
+   "d": "Cho biết nơi đăng, khách mua và dịp bán. Thiếu thông tin thì AI tự suy từ sản phẩm."
+  },
+  {
+   "t": "Duyệt câu chữ",
+   "d": "Bước này chỉ có khi bạn muốn đặt chữ lên poster."
+  },
+  {
+   "t": "Nhận theo từng lô",
+   "d": "Poster được tạo thành từng nhóm nhỏ. Bạn chỉ ra tấm nào cần làm lại."
+  }
+ ],
+ "need": [
+  {
+   "t": "Nền tảng tạo được ảnh",
+   "d": "Dùng Codex, ChatGPT trên máy tính hoặc Antigravity, tài khoản còn đủ lượt cho ít nhất 10 ảnh."
+  },
+  {
+   "t": "Ảnh sản phẩm của bạn",
+   "d": "Một ảnh rõ là đủ bắt đầu. Skill chỉ dựng những góc suy ra an toàn từ ảnh đó."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Trên Claude, skill chỉ viết được 10 prompt để bạn dán sang công cụ tạo ảnh.",
+ "prompts": [
+  "Tạo bộ 10 poster quảng cáo từ ảnh hũ mật ong này, không chèn chữ.",
+  "Làm 10 poster cho chai serum này theo phong cách ảnh tham khảo tôi gửi kèm, dùng để chạy quảng cáo Facebook.",
+  "Viết giúp tôi câu chữ cho đợt bán Tết của hộp trà này, tôi duyệt xong thì làm bộ 10 poster."
+ ],
+ "limits": [
+  "Chữ nhỏ trên nhãn vẫn có thể sai nét, cần phóng to xem trước khi đăng hoặc in.",
+  "Không dựng mặt sau, mặt bên hay phần bên trong nếu ảnh gốc không thấy.",
+  "Bộ 10 poster tốn ít nhất 10 lượt tạo ảnh, chưa tính ảnh phải làm lại."
+ ],
+ "audience": [
+  "Chủ shop online bán hàng đóng gói",
+  "Người chạy quảng cáo cần nhiều mẫu ảnh",
+  "Agency nhỏ làm ảnh cho khách",
+  "Nhãn hàng mới chưa có ảnh studio"
+ ],
+ "tags": [
+  "poster sản phẩm",
+  "ảnh quảng cáo",
+  "ảnh sản phẩm AI",
+  "ảnh chạy ads",
+  "poster bán hàng"
+ ]
+}

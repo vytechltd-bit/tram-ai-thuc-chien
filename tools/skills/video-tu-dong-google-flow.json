@@ -1,0 +1,113 @@
+{
+ "slug": "video-tu-dong-google-flow",
+ "name": "video-tu-dong-google-flow",
+ "title": "Tạo TVC 10 Giây Với Google Flow",
+ "kind": "skill",
+ "groups": [
+  "agent",
+  "video-edit",
+  "sales"
+ ],
+ "short": "AI tự mở Google Flow trên trình duyệt, gắn nhân vật và bối cảnh của bạn, tạo một clip TVC dọc 10 giây.",
+ "intro": [
+  "Bạn cần một clip quảng cáo ngắn từ avatar và ảnh bối cảnh có sẵn, nhưng ngại mò giao diện Google Flow và viết prompt tiếng Anh. Bạn gửi một câu ý tưởng, AI chọn cài đặt, viết prompt, bấm tạo rồi phát video cho bạn xem.",
+  "Đây là bản gọn: một file hướng dẫn, mỗi lần làm một clip 10 giây không thoại. Bạn cần khóa trang phục, lưu cấu hình riêng hoặc kể chuyện 30 giây bằng 3 clip nối nhau thì chọn Đạo Diễn TVC Google Flow Nhiều Clip."
+ ],
+ "input": [
+  "Một câu ý tưởng video",
+  "Nhân vật hoặc avatar đã lưu trong Google Flow",
+  "Ảnh bối cảnh muốn dùng"
+ ],
+ "output": [
+  "Một video dọc 9:16 dài 10 giây, không thoại",
+  "Độ phân giải cao nhất Flow đang cho chọn",
+  "File MP4 trên máy khi bạn yêu cầu tải"
+ ],
+ "features": [
+  {
+   "t": "Bấm tạo thay bạn",
+   "d": "Chọn chế độ Video, Thành phần, model Omni 1.1 Flash, tỷ lệ 9:16, 10 giây và một bản duy nhất."
+  },
+  {
+   "t": "Viết prompt từ một câu",
+   "d": "Biến ý tưởng thành hành động có mở đầu, cao trào và kết, chia 2 cảnh, nhiều nhất 3 cảnh."
+  },
+  {
+   "t": "Dùng đúng tài sản đã chọn",
+   "d": "Không thấy nhân vật hay bối cảnh bạn gọi tên thì hỏi lại, không lấy thứ gần giống để thay."
+  },
+  {
+   "t": "Soi video ở ba đoạn",
+   "d": "Xem đầu, giữa và cuối clip, mặt méo hoặc sai bối cảnh thì viết lại prompt và tạo lại một lần."
+  },
+  {
+   "t": "Tránh prompt bị chặn nhầm",
+   "d": "Bỏ tên riêng và các từ dễ dính bộ lọc người nổi tiếng, vẫn bị chặn thì dừng và đề nghị đổi nhân vật."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đăng nhập và chọn project",
+   "d": "Lần đầu, bạn tự đăng nhập Google Flow, chọn hoặc tạo project và cho AI biết tên nhân vật muốn dùng."
+  },
+  {
+   "t": "Gửi ý tưởng",
+   "d": "Nói một câu gồm nhân vật, hành động và bối cảnh, thêm chữ “tạo” để AI được phép bấm tạo."
+  },
+  {
+   "t": "Chờ AI chạy",
+   "d": "AI thao tác trên trình duyệt và đợi Flow xuất video, bạn đừng đóng cửa sổ đó."
+  },
+  {
+   "t": "Xem rồi tải",
+   "d": "AI phát video trong Flow, bạn ưng thì bảo tải MP4 về máy."
+  }
+ ],
+ "need": [
+  {
+   "t": "Tài khoản Google Flow có credit",
+   "d": "Mỗi lần tạo đều trừ credit của bạn, xem mức giá hiện tại ngay trong Flow."
+  },
+  {
+   "t": "AI điều khiển được trình duyệt",
+   "d": "Claude Code kèm Claude in Chrome, hoặc Codex, Antigravity có trình duyệt."
+  },
+  {
+   "t": "Nhân vật và ảnh bối cảnh",
+   "d": "Tạo nhân vật hoặc avatar trong Flow trước, bối cảnh thì tải ảnh lên project."
+  }
+ ],
+ "setup": [
+  "Bật quyền điều khiển trình duyệt cho công cụ AI, tự đăng nhập Google Flow trong trình duyệt đó.",
+  "Chọn hoặc tạo project, rồi cho AI biết tên nhân vật đúng như đang hiện trong Flow."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude Code cần cài thêm Claude in Chrome, bản Claude trên web không chạy được skill này.",
+ "prompts": [
+  "Mở Flow, tạo TVC 10 giây avatar của tôi ngồi làm việc trong văn phòng ở ảnh bối cảnh này.",
+  "Tạo video bằng avatar của tôi đi dạo trên bãi biển lúc bình minh, xong tải MP4 về máy.",
+  "Làm TVC nhân vật chính cầm ly cà phê bên cửa sổ quán, ánh mắt nhìn về máy quay ở cuối clip."
+ ],
+ "limits": [
+  "Mỗi lượt ra một clip 10 giây, không có thoại hay giọng đọc.",
+  "Không có file cấu hình riêng, bạn nên giữ sẵn link project và tên nhân vật để nhắc AI ở lần sau.",
+  "Lần AI tự tạo lại do lỗi cũng tốn credit như lần đầu.",
+  "Flow đổi giao diện hoặc đổi model thì AI có thể thao tác chậm hoặc phải hỏi bạn."
+ ],
+ "audience": [
+  "Chủ shop cần clip quảng cáo ngắn",
+  "Người mới dùng Google Flow",
+  "Người có avatar muốn làm video nhanh"
+ ],
+ "tags": [
+  "google flow",
+  "video tự động",
+  "tvc 10 giây",
+  "video avatar",
+  "video dọc"
+ ]
+}

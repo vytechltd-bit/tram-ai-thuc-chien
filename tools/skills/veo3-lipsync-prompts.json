@@ -1,0 +1,111 @@
+{
+ "slug": "veo3-lipsync-prompts",
+ "name": "veo3-lipsync-prompts",
+ "title": "Prompt Veo 3 Khớp Môi Tiếng Việt",
+ "kind": "skill",
+ "groups": [
+  "video-edit"
+ ],
+ "short": "Đưa ảnh nhân vật và lời thoại tiếng Việt, nhận đủ bộ prompt Veo 3 cho từng clip 6 đến 8 giây.",
+ "intro": [
+  "Bạn có ảnh nhân vật và một đoạn lời thoại, nhưng dán cả đoạn vào Veo 3 thì clip nuốt chữ hoặc nói chưa hết câu đã cắt. Skill chia lời thoại thành từng đoạn vừa một clip rồi viết prompt riêng cho mỗi đoạn.",
+  "Mỗi clip thường chứa 15 đến 18 chữ, câu có tiếng Anh, con số hay tên riêng thì rút còn 14 đến 17. Lời thoại được giữ đúng từng chữ, đúng thứ tự. Toàn bộ prompt trả về trong một lần, dù lời thoại dài phải chia nhiều clip."
+ ],
+ "input": [
+  "Một ảnh nhân vật rõ mặt",
+  "Lời thoại tiếng Việt đầy đủ",
+  "Một ảnh sản phẩm, nếu nhân vật giới thiệu hàng"
+ ],
+ "output": [
+  "Bảng tổng: số clip, số chữ và thời gian nói ước tính của từng clip",
+  "Mỗi clip một prompt gồm hai khối JSON: thiết lập và cảnh quay",
+  "Lời thoại nằm sẵn trong prompt, chép sang Google Flow là dùng"
+ ],
+ "features": [
+  {
+   "t": "Chia thoại theo nhịp nói",
+   "d": "Tính theo tốc độ khoảng 160 chữ mỗi phút, cắt ở chỗ ngắt câu tự nhiên, không clip nào vượt 8 giây nói."
+  },
+  {
+   "t": "Giữ nguyên lời bạn viết",
+   "d": "Chỉ sửa dấu câu và chữ hoa, không thêm từ đệm, không rút gọn, ghép các đoạn lại vẫn đủ lời gốc."
+  },
+  {
+   "t": "Khóa nhân vật trong từng prompt",
+   "d": "Lặp lại đầy đủ mô tả mặt, tóc, kính, trang phục ở mọi prompt để mỗi clip chạy độc lập vẫn ra cùng người."
+  },
+  {
+   "t": "Thêm sản phẩm khi có ảnh",
+   "d": "Khóa hình dáng, màu, bao bì và nhãn nhìn thấy trong ảnh. Không gửi ảnh thì prompt bỏ hẳn phần sản phẩm."
+  },
+  {
+   "t": "Giữ khung hình ổn định",
+   "d": "Đặt máy tĩnh, cỡ trung cận, mỗi clip một cử chỉ nhỏ để miệng nhân vật khớp lời rõ hơn."
+  },
+  {
+   "t": "Chặn âm thanh thừa",
+   "d": "Prompt yêu cầu lời thoại sạch, không nhạc nền, tiếng vang, tiếng cười hay câu nói thêm sau chữ cuối."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Gửi ảnh và lời thoại",
+   "d": "Đính kèm ảnh nhân vật trước, ảnh sản phẩm sau nếu có, rồi dán toàn bộ lời thoại."
+  },
+  {
+   "t": "Xem bảng chia clip",
+   "d": "Đọc số clip và số chữ mỗi clip để ước lượng credit cần dùng trong Flow."
+  },
+  {
+   "t": "Tạo từng clip",
+   "d": "Mở Google Flow, chọn chế độ Thành phần, gắn đúng thứ tự ảnh rồi dán từng prompt."
+  },
+  {
+   "t": "Ghép video",
+   "d": "Tải các clip về và ghép theo số thứ tự bằng phần mềm dựng bạn hay dùng."
+  }
+ ],
+ "need": [
+  {
+   "t": "Tài khoản Google Flow",
+   "d": "Cần quyền dùng Veo 3 và đủ credit, mỗi prompt là một lần tạo video."
+  },
+  {
+   "t": "Ảnh nhân vật rõ mặt",
+   "d": "Ảnh thấy rõ mặt, tóc và trang phục để prompt có chi tiết mà khóa."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "",
+ "prompts": [
+  "Viết bộ prompt Veo 3 khớp môi cho nhân vật trong ảnh này với lời thoại sau: [dán lời thoại].",
+  "Ảnh 1 là người dẫn, ảnh 2 là hộp kem chống nắng. Chia lời giới thiệu dưới đây thành các prompt Veo 3: [dán lời thoại].",
+  "Lời thoại này có nhiều từ tiếng Anh và con số, chia clip ngắn lại rồi viết prompt nhân vật nói cho Google Flow: [dán lời thoại]."
+ ],
+ "limits": [
+  "Skill chỉ viết prompt, bạn tự tạo clip trong Google Flow và tự ghép.",
+  "Prompt không khóa được chất giọng, nên giọng giữa các clip có thể lệch nhau.",
+  "Veo vẫn có lúc đọc sai hoặc lệch môi, clip hỏng phải tạo lại và tốn thêm credit.",
+  "Chỉ hợp video nhân vật nói trước máy, không dùng cho video chỉ có giọng đọc phủ hình."
+ ],
+ "audience": [
+  "Người làm video nhân vật AI nói",
+  "Shop cần người giới thiệu sản phẩm bằng AI",
+  "Người bán khóa học, làm video chia sẻ",
+  "Người làm video ngắn không muốn lộ mặt"
+ ],
+ "tags": [
+  "veo 3",
+  "khớp môi",
+  "lip sync",
+  "google flow",
+  "prompt video",
+  "nhân vật nói"
+ ]
+}

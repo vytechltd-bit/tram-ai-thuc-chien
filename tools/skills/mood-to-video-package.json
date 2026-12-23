@@ -1,0 +1,112 @@
+{
+ "slug": "mood-to-video-package",
+ "name": "mood-to-video-package",
+ "title": "Trọn Gói Reel Hoài Niệm 25-35 Giây",
+ "kind": "skill",
+ "groups": [
+  "youtube"
+ ],
+ "short": "Chọn tâm trạng và ngôn ngữ, nhận lời đọc, 7 đến 10 prompt ảnh hoài niệm, prompt thumbnail và caption.",
+ "intro": [
+  "Bạn làm trang về cha mẹ, tình cảm, chữa lành và cần đều đặn những reel ngắn có lời đọc chậm, hình vẽ hoài niệm. Skill hỏi ngôn ngữ và tâm trạng, đưa 10 chủ đề, bạn chọn một rồi nhận cả gói để sản xuất.",
+  "Mọi ảnh dùng chung nét vẽ tay kiểu phim hoạt hình đời thường Nhật cuối thế kỷ 20: màu trầm, hạt giấy, nhiều khoảng trống. Lời đọc có hai bản, một bản sạch và một bản gắn chỉ dẫn cảm xúc cho ElevenLabs, đọc ra cùng một lời."
+ ],
+ "input": [
+  "Ngôn ngữ của video, mặc định tiếng Anh",
+  "Một trong 5 nhóm tâm trạng",
+  "Số thứ tự chủ đề, hoặc chủ đề của riêng bạn"
+ ],
+ "output": [
+  "Lời đọc 65 đến 95 từ, kèm bản có chỉ dẫn giọng cho ElevenLabs",
+  "Bảng cảnh ghi câu đọc nào đi với hình nào",
+  "7 đến 10 prompt ảnh dọc 9:16, mỗi prompt một dòng",
+  "Một prompt thumbnail có sẵn 1 đến 2 từ viết tay",
+  "Caption 2 đến 5 câu và 8 đến 15 hashtag"
+ ],
+ "features": [
+  {
+   "t": "Chọn từ 5 nhóm tâm trạng",
+   "d": "Cha mẹ, bạn bè và tình yêu, cô đơn và bình yên, triết lý, bài học sống. Mỗi nhóm có tông kể và bối cảnh riêng."
+  },
+  {
+   "t": "Gợi ý 10 chủ đề",
+   "d": "Mỗi chủ đề kèm một câu gợi cảm xúc, viết bằng đúng ngôn ngữ bạn chọn cho người xem."
+  },
+  {
+   "t": "Viết lời đọc có cú chốt",
+   "d": "Lời đi từ câu mở, tình huống quen thuộc, đến một cách nhìn khác và dừng ở câu cuối đáng nhớ."
+  },
+  {
+   "t": "Giữ một phong cách vẽ",
+   "d": "Mỗi prompt ảnh đều ghi lại đủ nét vẽ, bảng màu và không khí, nên tạo riêng từng ảnh vẫn cùng một kiểu."
+  },
+  {
+   "t": "Thiết kế thumbnail tối giản",
+   "d": "Một biểu tượng, một người nhỏ trong khung rộng và một từ viết tay, chừa nhiều khoảng trống cho dễ nhìn trên điện thoại."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Chọn ngôn ngữ và tâm trạng",
+   "d": "Trả lời gọn, ví dụ “tiếng Việt, 1” cho nhóm cha mẹ."
+  },
+  {
+   "t": "Chọn chủ đề",
+   "d": "Chọn một số từ 1 đến 10, hoặc gõ thẳng chủ đề của bạn."
+  },
+  {
+   "t": "Nhận gói sản xuất",
+   "d": "Skill trả đủ 10 phần trong một lượt, prompt ảnh và prompt thumbnail nằm trong khối riêng để chép."
+  },
+  {
+   "t": "Tạo ảnh, giọng và dựng",
+   "d": "Bạn tạo ảnh từ prompt, tạo giọng đọc, chọn nhạc rồi ghép theo bảng cảnh."
+  }
+ ],
+ "need": [
+  {
+   "t": "Công cụ tạo ảnh AI",
+   "d": "Mỗi video cần 7 đến 10 ảnh dọc và một thumbnail."
+  },
+  {
+   "t": "ElevenLabs hoặc giọng thu tay",
+   "d": "Bản lời có chỉ dẫn viết cho ElevenLabs. Tự thu giọng thì dùng bản sạch."
+  },
+  {
+   "t": "Phần mềm dựng video",
+   "d": "Dùng để ghép ảnh, giọng đọc, nhạc và thêm chuyển động nhẹ."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Trên Codex và Antigravity, bạn có thể nhờ AI vẽ ảnh từ prompt; trên Claude, bạn mang prompt sang công cụ tạo ảnh khác.",
+ "prompts": [
+  "Bắt đầu làm video tâm trạng, ngôn ngữ tiếng Việt.",
+  "Tiếng Việt, nhóm cha mẹ, chủ đề: chiếc ghế trống trong bữa cơm tối.",
+  "Làm gói video tiếng Anh về việc buông một người bạn cũ, dài khoảng 30 giây."
+ ],
+ "limits": [
+  "Skill xuất lời và prompt. Ảnh, giọng đọc và video cuối là phần bạn làm bằng công cụ khác.",
+  "Không gợi ý nhạc nền và không có prompt chuyển động cho ảnh.",
+  "Chỉ làm đúng 5 nhóm tâm trạng. Đề tài kinh doanh, hài, thể thao, công nghệ nằm ngoài phạm vi.",
+  "Công cụ tạo ảnh có thể viết sai dấu tiếng Việt trên thumbnail, khi đó nên tự chèn chữ."
+ ],
+ "audience": [
+  "Chủ trang cảm xúc, chữa lành trên Facebook, TikTok",
+  "Người làm reel không lộ mặt",
+  "Người làm kênh podcast tâm sự"
+ ],
+ "tags": [
+  "reel tâm trạng",
+  "video hoài niệm",
+  "video cảm xúc",
+  "chữa lành",
+  "kịch bản reel",
+  "ElevenLabs"
+ ]
+}

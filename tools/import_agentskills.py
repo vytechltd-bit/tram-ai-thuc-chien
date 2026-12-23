@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
-"""Chép phần giới thiệu skill, agent và bài blog từ repo agentskills-vn-baseline sang web này.
+"""Chép bài blog từ repo agentskills-vn-baseline sang web này.
 
     python3 tools/import_agentskills.py ../agentskills-vn-baseline
 
-Repo này công khai: chỉ các trường ghi rõ trong skill_item() được chép. Nội dung skill
-(systemPrompt, skillMdContent), link Google Drive và giá bán không bao giờ được chép sang.
+Trang sản phẩm của skill và agent không lấy từ repo đó: sửa ở tools/skills/ rồi chạy
+tools/build_skills.py.
 
 Kết quả:
-    assets/skills-data.js        danh mục skill và agent (trang gói goi.html cũng đọc file này)
-    assets/skills/<slug>.webp    ảnh bìa skill
     assets/blog-data.js          danh sách bài viết
     assets/blog/<slug>.md        nội dung từng bài, chỉ tải khi người đọc mở bài
     assets/blog/media/           ảnh trong bài
@@ -32,14 +30,6 @@ ASSETS = ROOT / "assets"
 BRAND = "Trạm AI Thực Chiến"
 ZALO = "https://zalo.me/0968126922"
 
-SKILL_GROUPS = [
-    ("video-edit", "Edit video"),
-    ("youtube", "YouTube"),
-    ("image", "Tạo và chỉnh sửa ảnh"),
-    ("sales", "Marketing và bán hàng"),
-    ("agent", "Tự động hóa"),
-    ("edu", "Giáo dục và đào tạo"),
-]
 BLOG_GROUPS = [
     ("agent-ai", "AI Agent"),
     ("tutorials", "Hướng dẫn thực hành"),
@@ -65,46 +55,6 @@ def write_js(path, name, value):
     path.write_text(
         f"/* Tạo bởi tools/import_agentskills.py */\nwindow.{name} = {body};\n", encoding="utf-8"
     )
-
-
-# ---------- Skill và agent ----------
-
-def skill_item(raw):
-    kind, _, title = raw["title"].partition(" · ")
-    known = {gid for gid, _ in SKILL_GROUPS}
-    usage = raw["quickUsage"].replace("Tải file ZIP từ Google Drive", "Tải file ZIP")
-    return {
-        "slug": raw["slug"],
-        "title": rebrand(title),
-        "kind": "agent" if kind == "AI Agent" else "skill",
-        "groups": [g for g in raw["categories"] if g in known],
-        "short": rebrand(raw["shortDescription"]),
-        "desc": rebrand(raw["description"]),
-        "features": [rebrand(f) for f in raw["features"]],
-        "audience": raw["targetAudience"],
-        "usage": rebrand(usage),
-        "tags": raw["tags"],
-        "compat": raw["compat"],
-        "image": f"assets/skills/{raw['slug']}.webp",
-    }
-
-
-def import_skills(source):
-    raw_skills = json.loads((source / "src/data/skills.json").read_text(encoding="utf-8"))
-    out = ASSETS / "skills"
-    out.mkdir(exist_ok=True)
-    items = []
-    for raw in raw_skills:
-        item = skill_item(raw)
-        if not item["groups"]:
-            sys.exit(f"Skill {raw['slug']} chưa thuộc nhóm nào trong SKILL_GROUPS")
-        image = Image.open(source / "public" / raw["image"].lstrip("/")).convert("RGB")
-        image.thumbnail((900, 900))
-        image.save(ROOT / item["image"], quality=80, method=6)
-        items.append(item)
-    groups = [{"id": gid, "name": name} for gid, name in SKILL_GROUPS]
-    write_js(ASSETS / "skills-data.js", "TRAM_SKILLS", {"groups": groups, "items": items})
-    return {item["slug"] for item in items}
 
 
 # ---------- Blog ----------
@@ -210,9 +160,9 @@ def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     source = Path(sys.argv[1])
-    skills = import_skills(source)
+    skills = {p.stem for p in (ROOT / "tools/skills").glob("*.json") if not p.stem.startswith("_")}
     posts = import_blog(source, skills)
-    print(f"Đã chép {len(skills)} skill và agent, {posts} bài viết.")
+    print(f"Đã chép {posts} bài viết.")
 
 
 if __name__ == "__main__":

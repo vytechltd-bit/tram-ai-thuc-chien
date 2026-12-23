@@ -1,0 +1,48 @@
+{
+ "slug": "xoa-nen-anh",
+ "name": "xoa-nen-anh",
+ "title": "Xóa Nền Ảnh",
+ "kind": "skill",
+ "groups": ["image"],
+ "short": "Tách nền ảnh người, sản phẩm, tranh vẽ ngay trên máy bạn, xuất PNG trong suốt hoặc JPG nền trắng.",
+ "intro": [
+  "Bạn có vài trăm ảnh sản phẩm cần nền trắng để đăng sàn, hoặc một tấm chân dung cần cắt ra ghép thumbnail. Đưa ảnh hay cả thư mục cho AI, skill gọi phần mềm rembg cài trên máy bạn để tách nền.",
+  "Ảnh được xử lý tại máy nên không tính tiền theo tấm và không giới hạn số lượng. Skill chọn một trong 5 mô hình tách nền theo loại ảnh: ảnh chụp cần viền nét, ảnh trên 3000 px, tranh anime, hoặc lô lớn chạy trên máy yếu."
+ ],
+ "input": ["Một ảnh hoặc đường dẫn cả thư mục ảnh"],
+ "output": ["Ảnh PNG nền trong suốt", "Ảnh JPG nền trắng nếu bạn cần đăng sàn", "File mới nằm riêng, ảnh gốc giữ nguyên"],
+ "features": [
+  {"t": "Giữ viền tóc và lông", "d": "Bật chế độ xử lý viền mềm ngay từ lần đầu, viền còn rỗ thì tăng mức xử lý hoặc đổi mô hình khác."},
+  {"t": "Tách nền cả thư mục", "d": "Làm trước một tấm cho bạn xem viền, bạn ưng rồi mới chạy hết phần còn lại."},
+  {"t": "Đổi sang nền trắng", "d": "Ghép chủ thể đã tách lên nền trắng và lưu JPG, hợp với ảnh sản phẩm đăng sàn."},
+  {"t": "Giữ nguyên điểm ảnh gốc", "d": "Chỉ cắt nền, không vẽ lại chủ thể bằng AI, nên chữ trên bao bì và chất vải không bị biến dạng."}
+ ],
+ "steps": [
+  {"t": "Đưa ảnh", "d": "Kéo ảnh vào khung chat hoặc dán đường dẫn thư mục, nói rõ bạn cần nền trong suốt hay nền trắng."},
+  {"t": "Xem tấm mẫu", "d": "Với lô nhiều ảnh, skill làm một tấm trước để bạn duyệt chất lượng viền."},
+  {"t": "Nhận ảnh", "d": "Skill lưu file mới và báo đường dẫn để bạn mở."}
+ ],
+ "need": [
+  {"t": "Python 3.12 trở lên", "d": "Tải miễn phí tại python.org. Skill dùng nó để cài rembg."},
+  {"t": "Máy tính Windows, macOS hoặc Linux", "d": "Không bắt buộc card đồ họa rời. Máy yếu có mô hình nhẹ riêng."},
+  {"t": "Mạng ở lần chạy đầu", "d": "Mỗi mô hình tải về một lần, dung lượng khá lớn, những lần sau dùng lại."}
+ ],
+ "setup": [
+  "Cài Python 3.12 nếu máy chưa có.",
+  "Nói với AI: “Cài rembg cho skill xóa nền”. AI hỏi bạn rồi tự chạy lệnh cài vào một thư mục riêng, không đụng tới Python sẵn có."
+ ],
+ "platforms": ["claude-code", "codex", "antigravity"],
+ "platformNote": "Bản Claude trên web không chạm được vào máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Tách nền ảnh D:\\anh\\chan-dung.jpg, giữ kỹ phần tóc, xuất PNG trong suốt.",
+  "Xóa nền toàn bộ ảnh trong thư mục D:\\shop\\ao-thun rồi đổi sang nền trắng để đăng sàn.",
+  "Tách nhân vật anime trong ảnh này ra khỏi nền."
+ ],
+ "limits": [
+  "Ảnh quá nhỏ hoặc nền gần trùng màu chủ thể sẽ khó có viền đẹp.",
+  "Thủy tinh, voan mỏng và vật trong mờ cần xem lại từng tấm, có ca phải sửa tay.",
+  "JPG không lưu được nền trong suốt, nên ảnh tách nền luôn xuất PNG."
+ ],
+ "audience": ["Shop online làm ảnh sản phẩm số lượng lớn", "Người làm thumbnail và banner", "Designer cần tách chủ thể nhanh"],
+ "tags": ["xóa nền", "tách nền", "nền trong suốt", "ảnh sản phẩm", "nền trắng"]
+}

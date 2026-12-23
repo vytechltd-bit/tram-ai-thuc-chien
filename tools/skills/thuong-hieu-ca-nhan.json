@@ -1,0 +1,109 @@
+{
+ "slug": "thuong-hieu-ca-nhan",
+ "name": "thuong-hieu-ca-nhan",
+ "title": "Chèn Chữ, Badge Thương Hiệu Lên Ảnh",
+ "kind": "skill",
+ "groups": [
+  "image",
+  "sales"
+ ],
+ "short": "Đặt tiêu đề và badge thương hiệu lên ảnh, xuất khổ 1080×1350 cho Facebook, Instagram, đủ dấu tiếng Việt.",
+ "intro": [
+  "Bạn có ảnh và một bài viết dài, cần tấm hình có tiêu đề để đăng Facebook. Skill rút ra câu 6 đến 9 từ, đặt chữ trắng đậm ở đáy ảnh, tô màu một cụm từ khóa và gắn tên thương hiệu ở góc phải.",
+  "Phần chèn chữ chạy bằng một script Python nhỏ nên máy yếu vẫn dùng được và không tốn lượt tạo ảnh. Ai muốn dựng bộ ảnh chân dung cùng phong cách có thêm hướng dẫn cho ComfyUI, hoặc cách giữ khuôn mặt khi tạo ảnh trong ChatGPT."
+ ],
+ "input": [
+  "Ảnh nền của bạn",
+  "Tiêu đề, hoặc cả bài viết để AI rút câu",
+  "Tên miền hay tên thương hiệu và mã màu nhấn"
+ ],
+ "output": [
+  "Ảnh 1080×1350 (tỷ lệ 4:5) có tiêu đề và badge",
+  "Nhiều bản khác tiêu đề nếu bài dài và bạn có nhiều ảnh",
+  "Bản mô tả nhân vật dùng lại được khi dựng bộ ảnh chân dung"
+ ],
+ "features": [
+  {
+   "t": "Rút tiêu đề từ bài",
+   "d": "Ưu tiên câu có số liệu, rồi đến câu mở bài và bài học. AI báo đã chọn câu nào để bạn sửa."
+  },
+  {
+   "t": "Tô màu cụm từ khóa",
+   "d": "Một cụm trong tiêu đề mang màu nhấn của bạn, phần còn lại màu trắng trên lớp nền tối dần."
+  },
+  {
+   "t": "Tự chia dòng, chỉnh cỡ",
+   "d": "Tiêu đề khoảng 8 đến 9 từ được chia thành hai dòng cân nhau, chữ tự nhỏ lại khi câu dài hơn."
+  },
+  {
+   "t": "Gắn badge thương hiệu",
+   "d": "Tên miền hoặc tên thương hiệu nằm trong khung trắng bo tròn. Chưa có thương hiệu thì bỏ badge, chữ tự dồn xuống."
+  },
+  {
+   "t": "Dựng bộ ảnh chân dung",
+   "d": "Hướng dẫn cài ComfyUI, chọn mô hình ảnh người và giữ phong cách khi tạo hàng loạt trên máy bạn."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Gửi ảnh và nội dung",
+   "d": "Đưa đường dẫn ảnh kèm tiêu đề hoặc dán cả bài viết."
+  },
+  {
+   "t": "Chốt badge và màu",
+   "d": "AI hỏi một lần về tên thương hiệu và mã màu, sau đó dùng tiếp cho các ảnh cùng phiên."
+  },
+  {
+   "t": "Xem ảnh",
+   "d": "Đọc lại tiêu đề, xem cụm được tô màu. Muốn đổi thì nói câu mới."
+  },
+  {
+   "t": "Tự đăng bài",
+   "d": "Lấy file từ đường dẫn AI báo rồi đăng lên trang của bạn."
+  }
+ ],
+ "need": [
+  {
+   "t": "Python và thư viện Pillow",
+   "d": "Cả hai miễn phí, đủ để chèn chữ. Font chữ đậm có dấu tiếng Việt nằm sẵn trong bộ skill."
+  },
+  {
+   "t": "ComfyUI, nếu dựng bộ ảnh hàng loạt",
+   "d": "Miễn phí, nên có card NVIDIA từ 6 GB bộ nhớ. Bạn phải tự tải thêm mô hình ảnh."
+  }
+ ],
+ "setup": [
+  "Cài Python từ python.org nếu máy chưa có.",
+  "Nói với AI: “Cài Pillow cho skill thương hiệu cá nhân”.",
+  "Chỉ khi cần dựng ảnh hàng loạt: nhờ AI hướng dẫn cài ComfyUI và tải mô hình."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Cả ba đều chèn chữ được. Tạo ảnh chân dung mới thì dùng Codex hoặc Antigravity, còn Claude Code phải đi qua ComfyUI.",
+ "prompts": [
+  "Chèn chữ lên ảnh D:\\anh\\toi.jpg với tiêu đề “6 tháng bán hàng online một mình”, badge shopcuaban.com, màu nhấn #FF5C8A.",
+  "Đọc bài viết dưới đây, rút một tiêu đề rồi làm ảnh quote từ ảnh D:\\anh\\ban-lam-viec.jpg, không cần badge.",
+  "Viết bản mô tả cố định cho bộ ảnh thương hiệu cá nhân của tôi: nữ, vest be, nền studio sáng."
+ ],
+ "limits": [
+  "Script chèn chữ chỉ có một kiểu bố cục và khổ 4:5, ảnh ngang bị cắt hai bên.",
+  "Tiêu đề dài quá 9 từ làm chữ nhỏ lại hoặc tràn thêm dòng.",
+  "Nửa dưới ảnh quá sáng hoặc nhiều chi tiết thì chữ khó đọc.",
+  "Không tự đăng bài. Muốn ComfyUI ra đúng mặt bạn thì phải huấn luyện riêng từ 15 đến 20 ảnh."
+ ],
+ "audience": [
+  "Người bán hàng xây trang cá nhân",
+  "Chuyên gia, giảng viên đăng bài Facebook",
+  "Người quản lý fanpage làm ảnh quote"
+ ],
+ "tags": [
+  "thương hiệu cá nhân",
+  "chèn chữ lên ảnh",
+  "ảnh quote",
+  "ảnh Facebook",
+  "badge thương hiệu"
+ ]
+}

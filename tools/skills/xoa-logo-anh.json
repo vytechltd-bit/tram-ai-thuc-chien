@@ -1,0 +1,105 @@
+{
+ "slug": "xoa-logo-anh",
+ "name": "xoa-logo-anh",
+ "title": "Xóa Logo, Vật Thể",
+ "kind": "skill",
+ "groups": [
+  "image"
+ ],
+ "short": "Xóa logo, watermark, chữ thừa hoặc người lạ khỏi ảnh của bạn, vá lại nền và xuất file PNG mới.",
+ "intro": [
+  "Ảnh sản phẩm còn dính logo cũ, ảnh du lịch có người lạ đi ngang, ảnh tư liệu đóng ngày tháng ở góc. Bạn tô vùng cần xóa hoặc bấm vào vật thể, phần mềm IOPaint trên máy bạn sẽ xóa rồi vá nền theo phần xung quanh.",
+  "Phần ảnh nằm ngoài vùng tô được giữ lại, trong khi công cụ tạo ảnh AI thường vẽ lại cả tấm. IOPaint chạy tại máy, dùng CPU cũng được, nên không tính tiền theo ảnh. Logo nằm cố định một góc thì có thể xử lý cả lô."
+ ],
+ "input": [
+  "Ảnh gốc hoặc thư mục ảnh",
+  "Vùng cần xóa: tô tay, bấm chọn hoặc tả vị trí"
+ ],
+ "output": [
+  "Ảnh PNG đã xóa chi tiết thừa",
+  "File mới nằm riêng, ảnh gốc giữ nguyên"
+ ],
+ "features": [
+  {
+   "t": "Tô hoặc bấm để chọn",
+   "d": "Giao diện mở trong trình duyệt, bạn dùng cọ tô vùng cần xóa hoặc bấm vào vật thể để máy tự khoanh."
+  },
+  {
+   "t": "Xóa cả viền và bóng",
+   "d": "Vùng xóa được nới rộng hơn vật thể một chút, để mép chữ hoặc bóng đổ không sót lại trên nền."
+  },
+  {
+   "t": "Xóa logo cả lô ảnh",
+   "d": "Khi logo nằm cùng một chỗ, AI tạo vùng xóa theo tọa độ, làm một tấm mẫu rồi mới chạy phần còn lại."
+  },
+  {
+   "t": "Chia nhỏ vật thể lớn",
+   "d": "Vật thể chiếm nhiều diện tích được xóa thành nhiều lượt để giảm mảng nhòe và xám ở chỗ vá."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa ảnh",
+   "d": "Gửi đường dẫn ảnh và nói rõ cần xóa gì. Ảnh tải từ mạng thì AI hỏi bạn có quyền sử dụng không."
+  },
+  {
+   "t": "Chọn vùng xóa",
+   "d": "Tô trong giao diện IOPaint, hoặc để AI tạo vùng xóa khi vị trí logo đã rõ."
+  },
+  {
+   "t": "Xem chỗ vá",
+   "d": "Phóng ảnh lên 100% để xem. Còn vệt thì nới vùng xóa rồi chạy lại."
+  },
+  {
+   "t": "Nhận file",
+   "d": "AI báo đường dẫn ảnh mới. Với lô ảnh, bạn duyệt tấm mẫu trước."
+  }
+ ],
+ "need": [
+  {
+   "t": "Python 3.11",
+   "d": "Tải miễn phí tại python.org. Bản IOPaint mà skill dùng cần đúng phiên bản này."
+  },
+  {
+   "t": "Máy Windows, macOS hoặc Linux",
+   "d": "Chạy được bằng CPU. Card NVIDIA giúp xử lý nhanh hơn nhưng phải cài thêm bản PyTorch có CUDA."
+  },
+  {
+   "t": "Mạng khi cài và chạy lần đầu",
+   "d": "Gói cài khá nặng, lần chạy đầu còn tải thêm mô hình."
+  }
+ ],
+ "setup": [
+  "Cài Python 3.11 nếu máy chưa có.",
+  "Nói với AI: “Cài IOPaint cho skill xóa logo”. AI cài vào thư mục riêng tram-ai-tools trong thư mục người dùng của bạn."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Bản Claude trên web không chạy được phần mềm trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Mở giao diện để tôi tự tô xóa người đi ngang trong ảnh D:\\anh\\da-lat.jpg.",
+  "Xóa logo cũ ở góc dưới bên phải của tất cả ảnh trong thư mục D:\\shop\\anh-cu, đây là ảnh tôi tự chụp. Làm thử một tấm cho tôi xem trước.",
+  "Xóa dòng ngày tháng in trên ảnh D:\\anh\\gia-dinh.png và vá lại nền."
+ ],
+ "limits": [
+  "Nền hoa văn, chữ, mặt người hoặc họa tiết lặp dễ để lại vết vá.",
+  "Vật thể càng lớn thì phần nền phải đoán càng nhiều, ảnh dễ nhòe.",
+  "Skill từ chối xóa watermark trên ảnh bạn không có quyền sử dụng."
+ ],
+ "audience": [
+  "Shop online dọn ảnh sản phẩm cũ",
+  "Người làm nội dung dùng ảnh tự chụp",
+  "Designer cần xóa chi tiết thừa",
+  "Người chụp ảnh du lịch, gia đình"
+ ],
+ "tags": [
+  "xóa logo",
+  "xóa watermark",
+  "xóa vật thể",
+  "xóa người trong ảnh",
+  "xóa chữ trên ảnh"
+ ]
+}

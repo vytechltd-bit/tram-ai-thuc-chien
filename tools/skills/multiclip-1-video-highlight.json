@@ -1,0 +1,112 @@
+{
+ "slug": "multiclip-1-video-highlight",
+ "name": "multiclip-1-video-highlight",
+ "title": "Cắt Highlight Video Dài Theo Nhạc",
+ "kind": "skill",
+ "groups": [
+  "video-edit"
+ ],
+ "short": "Đưa một video quay dài và bài nhạc, nhận một video ngắn gồm các cảnh đẹp nhất, cắt khớp nhịp.",
+ "intro": [
+  "Bạn quay liền một mạch cảnh sản phẩm, hậu trường hoặc sự kiện và chưa cắt gì cả. Skill chia video đó thành từng đoạn theo điểm đổi cảnh, chọn những đoạn nét, đủ sáng, có chuyển động, rồi ghép lại theo nhạc thành video ngắn.",
+  "Khi chọn cảnh, skill tránh lấy nhiều đoạn trông giống nhau và để dành đoạn đẹp nhất cho cao trào bài hát. Chọn skill này khi bạn chỉ có một video dài. Nếu đã có sẵn nhiều clip rời, dùng “Ghép Nhiều Clip Theo Nhịp Nhạc”."
+ ],
+ "input": [
+  "Một video quay dài",
+  "File nhạc bạn có quyền dùng",
+  "Độ dài mong muốn: 15, 20, 30 giây hoặc trọn bài nhạc"
+ ],
+ "output": [
+  "Một video highlight MP4, lưu trong thư mục output",
+  "Khung dọc 9:16 nếu bạn yêu cầu, kể cả khi quay ngang",
+  "Nhạc làm nền chính, tiếng gốc tắt hoặc để rất nhỏ"
+ ],
+ "features": [
+  {
+   "t": "Tự chia cảnh",
+   "d": "Dò các điểm đổi cảnh trong video dài để tách thành những đoạn từ vài giây tới vài chục giây."
+  },
+  {
+   "t": "Chấm điểm từng đoạn",
+   "d": "Ưu tiên đoạn có chuyển động, hình nét, đủ sáng, và bỏ bớt những đoạn trùng góc quay."
+  },
+  {
+   "t": "Chọn độ dài thành phẩm",
+   "d": "Cố định 15, 20, 30 giây, dùng hết bài nhạc, hoặc để AI tự ước theo độ dài bài hát."
+  },
+  {
+   "t": "Cắt khớp nhịp nhạc",
+   "d": "Điểm chuyển cảnh rơi vào nhịp mạnh, kèm zoom giật khoảng 7% ở vài nhịp mạnh nhất."
+  },
+  {
+   "t": "Chỉnh màu và khung dọc",
+   "d": "Phủ một tông màu cho cả video, khung 9:16 chạy theo khuôn mặt khi cảnh có người."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa video và nhạc",
+   "d": "Bỏ video dài vào thư mục input, bỏ file nhạc vào assets/music trong thư mục dự án."
+  },
+  {
+   "t": "Chọn độ dài",
+   "d": "Nói số giây bạn cần. Không nói thì AI tự ước theo bài nhạc."
+  },
+  {
+   "t": "Skill chọn cảnh và dựng",
+   "d": "AI chia cảnh, chấm điểm, cắt theo nhịp, chỉnh màu và trộn âm thanh."
+  },
+  {
+   "t": "Xem và đổi cảnh",
+   "d": "Có cảnh chưa ưng thì nói mốc giây để AI thay bằng đoạn khác rồi xuất lại."
+  }
+ ],
+ "need": [
+  {
+   "t": "FFmpeg",
+   "d": "Phần mềm miễn phí để dò cảnh, cắt, ghép và xuất video."
+  },
+  {
+   "t": "Python 3.10 trở lên",
+   "d": "Miễn phí, dùng để dò nhịp nhạc và nhận diện khuôn mặt."
+  },
+  {
+   "t": "File nhạc của bạn",
+   "d": "Skill không tải hộ nhạc trend vì vướng bản quyền. Chưa có nhạc thì AI tìm bài miễn phí trên Pixabay."
+  }
+ ],
+ "setup": [
+  "Nói với AI: “Cài môi trường cho skill cắt highlight”. AI dò máy rồi cài FFmpeg, Python và các thư viện còn thiếu.",
+  "Bấm đồng ý khi máy hỏi quyền cài phần mềm.",
+  "Muốn thêm chữ hoặc tiêu đề động thì bảo AI cài thêm Node.js và skill hyperframes. Không cần chữ thì bỏ qua."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Bản Claude trên web không chạy được phần mềm dựng trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Cắt highlight từ video này ghép theo nhạc, dài 30 giây, khung dọc 9:16.",
+  "Làm video bán hàng từ đoạn quay dài D:\\quay\\tui-xach.mp4 theo nhạc trong assets/music, dài 15 giây.",
+  "AI tự cắt highlight từ video sự kiện của tôi, dùng trọn bài nhạc, tông màu Golden Hour."
+ ],
+ "limits": [
+  "Skill chọn cảnh theo hình ảnh, không theo lời nói. Podcast, phỏng vấn cần giữ câu nói thì không hợp.",
+  "Video chỉ có một góc máy đứng yên sẽ có ít cảnh để chọn, thành phẩm dễ bị lặp.",
+  "Nhạc trend bạn phải tự có file và tự chịu trách nhiệm bản quyền khi đăng.",
+  "AI có thể bỏ sót khoảnh khắc bạn thích. Nói trước mốc giây cần giữ thì chắc hơn."
+ ],
+ "audience": [
+  "Chủ shop quay sản phẩm một lần liên tục",
+  "Người quay sự kiện, hậu trường cần video tóm tắt",
+  "Người làm nội dung có nhiều video dài chưa dùng"
+ ],
+ "tags": [
+  "cắt highlight",
+  "video highlight",
+  "cắt video dài",
+  "video theo nhạc",
+  "video bán hàng"
+ ]
+}

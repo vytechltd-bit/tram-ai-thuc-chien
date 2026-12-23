@@ -1,0 +1,106 @@
+{
+ "slug": "hoan-doi-nhan-vat",
+ "name": "hoan-doi-nhan-vat-thuong-hieu",
+ "title": "Hoán Đổi Nhân Vật",
+ "kind": "skill",
+ "groups": [
+  "image"
+ ],
+ "short": "Đưa ảnh mẫu, nhận ảnh có bối cảnh và góc máy tương tự, người trong ảnh thay bằng nhân vật thương hiệu.",
+ "intro": [
+  "Bạn thấy một bộ ảnh có bối cảnh, góc máy và ánh sáng đúng ý, chỉ cần người trong ảnh là gương mặt của kênh mình. Gửi ảnh mẫu lên, skill tạo ảnh mới bám theo khung cảnh đó và thay người bằng nhân vật thương hiệu.",
+  "Nhân vật được khóa cả gương mặt lẫn trang phục, nên các ảnh dùng chung một nhận diện. Bộ skill có sẵn nhân vật mẫu là cô gái áo vàng. Muốn dùng nhân vật của bạn, thay ảnh gốc và phần tả trang phục một lần theo hướng dẫn cài."
+ ],
+ "input": [
+  "Một hoặc nhiều ảnh mẫu muốn làm theo",
+  "Ảnh nhân vật của bạn, nếu không dùng cô gái áo vàng có sẵn"
+ ],
+ "output": [
+  "Mỗi ảnh mẫu một ảnh mới, trả theo đúng thứ tự",
+  "Tỷ lệ khung giữ như ảnh mẫu, trừ khi bạn yêu cầu khác"
+ ],
+ "features": [
+  {
+   "t": "Khóa mặt và trang phục",
+   "d": "Mọi ảnh dùng cùng một ảnh gốc của nhân vật, nên gương mặt, quần áo và trang sức không lấy theo người trong ảnh mẫu."
+  },
+  {
+   "t": "Bám theo khung cảnh mẫu",
+   "d": "Giữ địa điểm, bố cục, góc máy, đạo cụ, ánh sáng và tông màu của từng ảnh bạn gửi lên."
+  },
+  {
+   "t": "Làm theo bộ ảnh",
+   "d": "Gửi 10 ảnh mẫu thì nhận 10 kết quả theo thứ tự. Từng ảnh được tạo riêng để không lẫn chi tiết."
+  },
+  {
+   "t": "Đổi dáng khi không hợp đồ",
+   "d": "Dáng trong ảnh mẫu không hợp với váy dài thì chuyển sang dáng tự nhiên hơn, vẫn giữ không gian và góc nhìn."
+  },
+  {
+   "t": "Không tự thêm chữ",
+   "d": "Ảnh mới không có thêm giá, logo hay câu quảng cáo. Chữ trong ảnh mẫu chỉ được làm lại khi bạn yêu cầu."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Chọn nhân vật",
+   "d": "Dùng cô gái áo vàng có sẵn hoặc thay bằng nhân vật của bạn trước lần dùng đầu."
+  },
+  {
+   "t": "Gửi ảnh mẫu",
+   "d": "Kéo một hay nhiều ảnh vào khung chat, xếp đúng thứ tự bạn muốn nhận."
+  },
+  {
+   "t": "Duyệt khuôn mặt",
+   "d": "AI đưa ảnh và hỏi nhân vật đã đủ giống để dùng chưa. Bạn là người quyết định."
+  },
+  {
+   "t": "Làm lại ảnh lệch",
+   "d": "Chỉ ra ảnh chưa đạt, AI tạo lại riêng ảnh đó."
+  }
+ ],
+ "need": [
+  {
+   "t": "Nền tảng tạo được ảnh",
+   "d": "Dùng Codex, ChatGPT trên máy tính hoặc Antigravity, tài khoản còn lượt tạo ảnh."
+  },
+  {
+   "t": "Ảnh rõ mặt của nhân vật",
+   "d": "Chỉ cần khi thay nhân vật mẫu. Ảnh nên thấy cả trang phục, và bạn phải có quyền dùng hình người đó."
+  }
+ ],
+ "setup": [
+  "Bỏ qua các bước dưới nếu bạn dùng nhân vật mẫu cô gái áo vàng.",
+  "Chép ảnh nhân vật của bạn vào thư mục assets của skill, đặt đúng tên co-gai-ao-vang-face-brand.jpg để thay ảnh cũ.",
+  "Nói với AI: “Sửa phần tả trang phục và tên nhân vật trong skill hoán đổi nhân vật cho khớp ảnh mới”."
+ ],
+ "platforms": [
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude không tạo được ảnh AI, chỉ soạn được câu lệnh cho từng ảnh mẫu để bạn dán sang nơi khác.",
+ "prompts": [
+  "Tạo cho cô gái áo vàng một hình ảnh tương tự hình ảnh tham chiếu.",
+  "Hoán đổi nhân vật trong 10 ảnh này, trả kết quả đúng thứ tự từ 1 đến 10.",
+  "Thay nhân vật trong ảnh quán cà phê này bằng mặt thương hiệu, đổi khung sang 9:16."
+ ],
+ "limits": [
+  "Nhân vật có sẵn mặc cố định áo quây vàng in chữ và váy trắng dài, muốn bộ khác phải sửa skill.",
+  "Ảnh được AI vẽ lại, nên bối cảnh giống ảnh mẫu nhưng không trùng từng chi tiết.",
+  "Mặt có thể lệch ở ảnh chụp xa hoặc góc nghiêng nhiều.",
+  "Mỗi lần cài chỉ khóa một nhân vật."
+ ],
+ "audience": [
+  "Kênh có nhân vật AI đại diện",
+  "Shop dùng một người mẫu cho mọi ảnh",
+  "Người làm bộ ảnh theo ảnh mẫu",
+  "Agency quản lý nhân vật thương hiệu"
+ ],
+ "tags": [
+  "hoán đổi nhân vật",
+  "ghép mặt",
+  "nhân vật thương hiệu",
+  "người mẫu AI",
+  "giữ khuôn mặt"
+ ]
+}

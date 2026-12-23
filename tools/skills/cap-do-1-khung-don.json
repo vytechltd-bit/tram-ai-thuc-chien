@@ -1,0 +1,114 @@
+{
+ "slug": "cap-do-1-khung-don",
+ "name": "cap-do-1-khung-don",
+ "title": "Cắt Video Dài Thành Nhiều Short",
+ "kind": "skill",
+ "groups": [
+  "youtube",
+  "video-edit"
+ ],
+ "short": "Đưa một video dài có một người nói, nhận nhiều short dọc 9:16 bám theo mặt, có thẻ mở đầu và phụ đề động.",
+ "intro": [
+  "Bạn có bài giảng hoặc buổi chia sẻ dài và muốn lấy short đăng dần. Skill nghe hết video, chấm điểm từng đoạn, chọn những đoạn có ý hay và đủ mở, thân, kết rồi cắt thành từng file dọc riêng.",
+  "Khung dọc di chuyển theo khuôn mặt nên người nói không bị trôi khỏi hình. Cấp độ 1 dành cho video một người nói. Podcast hai người trò chuyện thì dùng Cấp độ 2, còn clip ngắn chỉ cần edit thành một video thì chọn bộ Dạng 1 đến Dạng 4."
+ ],
+ "input": [
+  "Một video dài có một người nói",
+  "Số lượng và độ dài short mong muốn nếu có",
+  "Mô tả đoạn muốn ưu tiên nếu có"
+ ],
+ "output": [
+  "Nhiều file MP4 dọc 9:16, thường 5-8 short nếu bạn không nêu số lượng",
+  "Tên file đánh số theo điểm từ cao xuống thấp",
+  "Mỗi short có thẻ tiêu đề mở đầu và phụ đề động"
+ ],
+ "features": [
+  {
+   "t": "Chấm điểm từng đoạn",
+   "d": "So các đoạn theo lượng ý hay, câu chốt và độ đủ ý, rồi lấy những đoạn điểm cao không trùng nhau."
+  },
+  {
+   "t": "Tìm đoạn theo mô tả",
+   "d": "Bạn nói “đoạn nói về giá cả”, skill dò lời thoại theo nghĩa và ưu tiên đúng đoạn đó."
+  },
+  {
+   "t": "Khung dọc bám mặt",
+   "d": "Tính vị trí khuôn mặt suốt đoạn rồi dời khung cho mượt, giữ đủ đầu và mặt ở giữa hình."
+  },
+  {
+   "t": "Chọn độ dài short",
+   "d": "Có ba mức: dưới 30 giây, 30-60 giây, 60-90 giây, hoặc bạn tự đặt một con số khác."
+  },
+  {
+   "t": "Hoàn thiện từng short",
+   "d": "Mỗi đoạn được cắt khoảng lặng, bỏ câu vấp, viết tiêu đề 4-9 từ và gắn phụ đề khớp lời."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa video dài",
+   "d": "Chép file vào thư mục input của dự án, để nguyên bản ngang gốc cho khung còn chỗ di chuyển."
+  },
+  {
+   "t": "Nêu yêu cầu",
+   "d": "Nói “cắt video này thành short, Cấp độ 1”, thêm số lượng, độ dài hoặc chủ đề đoạn muốn lấy."
+  },
+  {
+   "t": "Đợi cắt",
+   "d": "AI nghe toàn bộ video, chọn đoạn, dời khung theo mặt rồi dựng lần lượt từng short."
+  },
+  {
+   "t": "Chọn bài đăng",
+   "d": "Mở thư mục output, xem từ file số 01 trở đi và giữ lại những short bạn muốn đăng."
+  }
+ ],
+ "need": [
+  {
+   "t": "Claude Code, Codex hoặc Antigravity",
+   "d": "Cài trên máy tính Windows, macOS hoặc Linux. AI cần quyền đọc file và chạy lệnh trong thư mục dự án."
+  },
+  {
+   "t": "Node.js 22.19 trở lên và bộ hyperframes",
+   "d": "Đều miễn phí. hyperframes dựng chữ động và đồ họa, phải cài riêng vì không nằm trong file ZIP."
+  },
+  {
+   "t": "Python 3.10 trở lên và ffmpeg",
+   "d": "Miễn phí. Dùng để nghe lời nói thành chữ, cắt và xuất video ngay trên máy. Không bắt buộc card đồ họa rời."
+  }
+ ],
+ "setup": [
+  "Cài Node.js 22.19 trở lên tại nodejs.org và Python 3.10 trở lên tại python.org.",
+  "Mở Terminal, chạy lệnh `npx skills add heygen-com/hyperframes` rồi chọn nhóm Core Skills.",
+  "Mở thư mục dự án trong ứng dụng AI và nói: “Cài môi trường cho skill Cấp độ 1”. AI dò máy, cài ffmpeg, Whisper và các thư viện còn thiếu, gặp bước cần quyền hệ thống thì hỏi bạn."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude bản web không chạy được phần mềm dựng video trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Cắt video dài input/bai-giang-marketing.mp4 thành short, Cấp độ 1, lấy 6 đoạn dài 30-60 giây.",
+  "Tìm đoạn hay nhất trong video dài này, ưu tiên đoạn nói về giá cả, xuất 3 short dưới 30 giây.",
+  "Cắt buổi chia sẻ này thành short theo Cấp độ 1, tiêu đề mở đầu kiểu series có số tập."
+ ],
+ "limits": [
+  "Điểm chấm dựa trên lời nói, không đoán được short nào sẽ nhiều lượt xem.",
+  "Video càng dài thì nghe và dựng càng lâu, nhất là máy không có card đồ họa rời.",
+  "Cắt dọc từ khung ngang làm giảm độ nét, nên dùng file gốc 1080p trở lên.",
+  "Video chủ yếu là màn hình, slide hoặc cảnh vật không hợp vì khung cần khuôn mặt để bám."
+ ],
+ "audience": [
+  "Giảng viên có sẵn kho bài giảng dài",
+  "Diễn giả muốn đăng lại buổi chia sẻ",
+  "Chủ kênh YouTube cần nguồn Shorts",
+  "Editor cắt short thuê cho khách"
+ ],
+ "tags": [
+  "cắt video dài thành short",
+  "youtube shorts",
+  "reels",
+  "khung dọc 9:16",
+  "cắt bài giảng"
+ ]
+}

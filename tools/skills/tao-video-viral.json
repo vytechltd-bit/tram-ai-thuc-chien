@@ -1,0 +1,124 @@
+{
+ "slug": "tao-video-viral",
+ "name": "tao-video-viral",
+ "title": "Dựng Video Tin Tức, Review, Giới Thiệu",
+ "kind": "skill",
+ "groups": [
+  "video-edit",
+  "youtube"
+ ],
+ "short": "Từ ý tưởng, bài viết hoặc link, dựng video dọc MP4 bằng hình thật, có giọng đọc và phụ đề karaoke.",
+ "intro": [
+  "Bạn có một link bài báo, một sản phẩm cần review hoặc vài dòng ý tưởng và muốn ra video dọc hoàn chỉnh. Skill đọc nguồn, viết kịch bản, gom ảnh và video thật, thêm giọng đọc rồi dựng thành MP4.",
+  "Ít nhất 70% thời lượng phải là ảnh hoặc video thật về đúng chủ đề. Thiếu tư liệu thì AI dừng lại báo phần còn thiếu, không vẽ hình thay thế. Bài review dựng từ tài liệu cũng không được nói như thể đã dùng thử."
+ ],
+ "input": [
+  "Ý tưởng, văn bản, link bài viết hoặc ảnh tham chiếu",
+  "Ảnh, video thật nếu bạn có sẵn",
+  "Dạng video: tin tức, review hoặc giới thiệu",
+  "File giọng đọc riêng nếu muốn"
+ ],
+ "output": [
+  "Video MP4 dọc 1080x1920, 30 fps, mặc định 45 giây",
+  "Bảng ảnh xem trước các cảnh để duyệt trước khi xuất",
+  "Danh sách nguồn ảnh, video đã dùng",
+  "Cảnh TVC 4-10 giây từ ảnh nhân vật nếu bạn cần"
+ ],
+ "features": [
+  {
+   "t": "Ba khung kịch bản",
+   "d": "Tin tức, review và giới thiệu có cách chia giây riêng, co giãn từ 15 đến 90 giây."
+  },
+  {
+   "t": "Hook trong 2 giây đầu",
+   "d": "Mở bằng câu hỏi, hệ quả hoặc lời nhận định, phần kết phải trả lời đúng điều đã mở."
+  },
+  {
+   "t": "Phụ đề chạy theo lời",
+   "d": "Mỗi lần hiện 2-5 từ, từ đang đọc đổi sang vàng, khớp với mốc thời gian của giọng đọc."
+  },
+  {
+   "t": "Tìm và ghi nguồn tư liệu",
+   "d": "Ưu tiên file của bạn, rồi tới trang chính thức và báo gốc, lưu lại link cùng cảnh sử dụng."
+  },
+  {
+   "t": "Giữ dấu tiếng Việt",
+   "d": "Font lỗi dấu, chữ tràn khung hoặc che mặt thì đổi font, dời chữ rồi mới cho bạn duyệt."
+  },
+  {
+   "t": "Làm cảnh TVC",
+   "d": "Dùng Google Flow biến ảnh nhân vật thành cảnh quay ngắn, giữ khuôn mặt, trang phục và đạo cụ."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa đề bài",
+   "d": "Dán link, ý tưởng hoặc ảnh, nói dạng video và số giây."
+  },
+  {
+   "t": "Bổ sung tư liệu",
+   "d": "AI tìm ảnh, video thật và báo nếu thiếu, bạn gửi thêm khi có."
+  },
+  {
+   "t": "Duyệt bảng cảnh",
+   "d": "Xem các khung hình, chữ và nhịp, nhắn phần muốn đổi."
+  },
+  {
+   "t": "Nói “xuất”",
+   "d": "AI chỉ xuất MP4 sau khi bạn đồng ý, rồi gửi file và danh sách nguồn."
+  }
+ ],
+ "need": [
+  {
+   "t": "Node.js 22.19 trở lên và bộ hyperframes",
+   "d": "Đều miễn phí. hyperframes dựng chữ động và cảnh, phải cài riêng vì không nằm trong file ZIP."
+  },
+  {
+   "t": "FFmpeg",
+   "d": "Miễn phí, dùng để xử lý và đọc thông số video xuất ra."
+  },
+  {
+   "t": "Giọng đọc tiếng Việt",
+   "d": "Dùng công cụ giọng đọc AI đang có trên máy, hoặc bạn gửi file tự thu."
+  },
+  {
+   "t": "Tài khoản Google Flow",
+   "d": "Chỉ cần khi làm cảnh TVC từ ảnh, mỗi cảnh tạo ra tính credit theo tài khoản của bạn."
+  }
+ ],
+ "setup": [
+  "Cài Node.js 22.19 trở lên tại nodejs.org. FFmpeg có thể nhờ AI cài.",
+  "Mở Terminal, chạy lệnh `npx skills add heygen-com/hyperframes` rồi chọn nhóm Core Skills.",
+  "Muốn làm cảnh TVC thì đăng nhập Google Flow trong trình duyệt của bạn."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Cần nền tảng chạy được lệnh trên máy. Làm cảnh TVC cần thêm quyền điều khiển trình duyệt để mở Google Flow.",
+ "prompts": [
+  "Làm video tin tức 45 giây từ bài báo này: [dán link].",
+  "Làm video review nồi chiên không dầu 60 giây từ ảnh và clip trong D:\\review, nêu cả nhược điểm.",
+  "Làm cảnh TVC 10 giây khung dọc từ ảnh người mẫu này, giữ nguyên khuôn mặt và trang phục."
+ ],
+ "limits": [
+  "Chủ đề ít ảnh, video thật thì skill dừng cho tới khi bạn bổ sung tư liệu.",
+  "Ảnh và video lấy từ nguồn khác vẫn có bản quyền, bạn cần xin phép hoặc cân nhắc trước khi đăng.",
+  "Giọng AI có thể đọc sai tên riêng, nên nghe hết video trước khi đăng.",
+  "Skill xuất file video, bạn tự đăng lên kênh."
+ ],
+ "audience": [
+  "Người làm kênh tin tức, review ngắn",
+  "Shop cần video giới thiệu sản phẩm",
+  "Người làm TikTok, Reels, Shorts không quay mặt"
+ ],
+ "tags": [
+  "video tin tức",
+  "video review",
+  "phụ đề karaoke",
+  "tiktok",
+  "shorts",
+  "tvc ngắn"
+ ]
+}

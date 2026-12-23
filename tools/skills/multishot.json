@@ -1,0 +1,105 @@
+{
+ "slug": "multishot",
+ "name": "multishot",
+ "title": "Multishot: Một Ảnh Ra Nhiều Góc Máy",
+ "kind": "skill",
+ "groups": [
+  "image"
+ ],
+ "short": "Từ một ảnh, tạo 9 ảnh dọc khác góc máy, hoặc một tờ storyboard đánh số kèm prompt video tổng hợp.",
+ "intro": [
+  "Bạn có một tấm ảnh nhân vật ưng ý nhưng cần thêm toàn cảnh, cận mặt, góc qua vai để dựng video. Gửi ảnh đó lên, skill tạo 9 ảnh dọc 9:16 của cùng khoảnh khắc, mỗi ảnh một góc máy.",
+  "Thêm chữ “Video” vào yêu cầu, bạn nhận một tờ storyboard có hành động và cảm xúc đi tiếp qua từng ô, kèm một prompt video. Ảnh gốc được dùng lại ở mọi lần tạo để giữ mặt, tóc và trang phục. Ảnh lệch được sửa thêm một lượt."
+ ],
+ "input": [
+  "Một ảnh nhân vật, sản phẩm hoặc bối cảnh rõ nét",
+  "Số góc hoặc số ô, mặc định là 9",
+  "Nội dung câu chuyện nếu làm storyboard"
+ ],
+ "output": [
+  "Chế độ Multishot: 9 ảnh dọc 9:16 riêng, không chữ, không số",
+  "Chế độ Video: một tờ storyboard dạng lưới, mỗi ô 9:16 có đánh số",
+  "Một prompt video tổng hợp bằng tiếng Anh đi kèm storyboard"
+ ],
+ "features": [
+  {
+   "t": "Đổi góc máy, giữ khoảnh khắc",
+   "d": "Chọn trong 12 kiểu góc như toàn cảnh, cận mặt, qua vai, từ trên xuống, để các ảnh trong bộ khác nhau rõ."
+  },
+  {
+   "t": "Giữ mặt và trang phục",
+   "d": "Khuôn mặt, tóc, quần áo, phụ kiện, logo và bối cảnh được nhắc lại trong từng lần tạo, luôn so với ảnh gốc."
+  },
+  {
+   "t": "Kể chuyện qua từng ô",
+   "d": "Mỗi ô storyboard là một hành động mới, có mở đầu, điểm nhấn và kết. Bạn chưa có kịch bản thì AI tự dựng từ ảnh."
+  },
+  {
+   "t": "Viết prompt video",
+   "d": "Một prompt chung cho cả chuỗi ô, chỉnh riêng cho Omni hoặc Seedance khi bạn ghi tên nền tảng."
+  },
+  {
+   "t": "Nhận lệnh ngắn",
+   "d": "Gửi ảnh kèm số 6 là ra 6 góc máy. Ghi “Video 6 Seedance” là ra storyboard 6 ô cùng prompt cho Seedance."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Gửi ảnh gốc",
+   "d": "Chọn ảnh thấy rõ mặt và trang phục. Có nhiều ảnh thì để ảnh nhân vật ở vị trí đầu."
+  },
+  {
+   "t": "Chọn chế độ",
+   "d": "Để trống hoặc ghi số để lấy ảnh góc máy riêng, ghi thêm “Video” để lấy storyboard."
+  },
+  {
+   "t": "Nhận bộ ảnh",
+   "d": "AI tạo ngay mà không hỏi lại. Bạn chỉ ra tấm nào lệch để sửa."
+  },
+  {
+   "t": "Dựng video",
+   "d": "Mang ảnh hoặc storyboard cùng prompt sang công cụ tạo video bạn đang dùng."
+  }
+ ],
+ "need": [
+  {
+   "t": "Nền tảng tạo được ảnh",
+   "d": "Dùng Codex, ChatGPT trên máy tính hoặc Antigravity, tài khoản còn lượt tạo ảnh."
+  },
+  {
+   "t": "Công cụ tạo video, nếu cần",
+   "d": "Skill dừng ở ảnh và prompt. Muốn ra video thì bạn cần tài khoản Omni, Seedance hoặc công cụ khác."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude không tạo được ảnh AI nên không làm ra bộ góc máy hay tờ storyboard.",
+ "prompts": [
+  "Tạo 6 góc quay khác nhau từ ảnh này, giữ nguyên mặt và trang phục.",
+  "Video 6 Seedance cô gái mở hộp sản phẩm rồi dùng thử lần đầu.",
+  "Video 9, dựng storyboard chàng trai chờ người yêu dưới mưa từ ảnh này."
+ ],
+ "limits": [
+  "Mặt và chi tiết nhỏ vẫn có thể lệch giữa các ảnh, nhất là khi ảnh gốc mờ hoặc mặt bị che.",
+  "Góc sau lưng hoặc phần bị khuất do AI đoán thêm.",
+  "Không xuất ra video, chỉ có ảnh và prompt.",
+  "Bộ nhiều ảnh tốn nhiều lượt tạo và có thể phải chia thành từng đợt."
+ ],
+ "audience": [
+  "Người làm video AI cần ảnh khung đầu",
+  "Người làm TVC, phim ngắn",
+  "Shop cần nhiều góc từ một ảnh mẫu",
+  "Người viết kịch bản cần storyboard"
+ ],
+ "tags": [
+  "nhiều góc máy",
+  "storyboard",
+  "ảnh nhất quán nhân vật",
+  "prompt video",
+  "Seedance",
+  "multishot"
+ ]
+}
