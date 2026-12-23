@@ -4,7 +4,7 @@
   var GOI = {
     ten: null,       // ví dụ "Gói Trạm AI Trọn Bộ"
     gia: 999000,     // số tiền đồng
-    thoiHan: null,   // chữ hiển thị, ví dụ "Dùng trọn đời" hoặc "Dùng trong 1 năm"
+    thoiHan: "Dùng vĩnh viễn", // chữ hiển thị
     soNgay: null,    // số ngày mã còn hạn, ví dụ 365; null là không hết hạn
     zalo: "https://zalo.me/0968126922"
   };
