@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark light" />
+<!-- Bỏ dòng noindex này khi mở bán -->
+<meta name="robots" content="noindex" />
+<script>
+try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}
+</script>
+<title>Trọn bộ skill và agent · Trạm AI Thực Chiến</title>
+<meta name="description" content="Một gói gồm toàn bộ skill và agent của Trạm AI Thực Chiến. Nhập mã một lần để mở khóa và tải về cả kho." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/goi.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html#/" aria-label="Git Library, về trang chính">
+      <img src="assets/spart-ai-mark.jpg" alt="" width="46" height="46">
+      <span><b>Git Library</b><small>Trạm AI Thực Chiến · SPART AI</small></span>
+    </a>
+    <nav class="tabs" aria-label="Danh mục trang">
+      <a href="index.html#/">Thư Viện Git</a>
+      <a href="index.html#/thu-vien-claude-co-ban">Thư Viện Claude</a>
+      <a href="index.html#/skill-agent">Skill &amp; Agent</a>
+      <a href="goi.html" class="active" aria-current="page">Gói Trọn Bộ</a>
+    </nav>
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="Chuyển chế độ sáng hoặc tối">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <a class="code-btn" href="#nhap-ma" id="headerCode">Nhập mã</a>
+  </div>
+</header>
+
+<main>
+  <!-- ===== TRƯỚC KHI MỞ KHÓA ===== -->
+  <div id="banHang">
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">Gói trọn bộ skill và agent</p>
+        <h1>Một mã, mở khóa <span class="accent">toàn bộ kho</span></h1>
+        <p class="lead">Không cần chọn mua từng món. Bạn nhận một mã riêng, nhập một lần trên trang này là tải được <b data-tong></b> sản phẩm trong kho.</p>
+        <div class="row">
+          <a class="btn-gold" href="#goi">Xem gói trọn bộ</a>
+          <a class="btn-ghost" href="#nhap-ma">Tôi đã có mã</a>
+        </div>
+      </div>
+      <div class="wall" aria-hidden="true">
+        <div class="wall-grid" id="wall"></div>
+        <div class="key-card">
+          <span class="key-top"><img src="assets/spart-ai-mark.jpg" alt="" width="34" height="34">Mã truy cập</span>
+          <span class="key-code">TRAM-••••-••••-••••</span>
+          <span class="key-foot">Mở <b data-tong></b> sản phẩm</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="goi">
+      <h2>Gói trọn bộ</h2>
+      <div class="plan">
+        <div class="plan-in">
+          <h3 id="tenGoi"></h3>
+          <p class="sub">Trong gói có gì</p>
+          <ul class="checks" id="trongGoi"></ul>
+        </div>
+        <div class="plan-buy">
+          <p class="price" id="gia"></p>
+          <p class="term" id="thoiHan"></p>
+          <a class="btn-gold wide" id="nutMua" target="_blank" rel="noopener">Nhắn Zalo để lấy mã</a>
+          <a class="btn-ghost wide" href="#nhap-ma">Tôi đã có mã</a>
+          <p class="note">Mỗi khách một mã riêng.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><b>Nhận mã riêng</b><span>Mã được cấp cho bạn sau khi mua gói.</span></li>
+        <li><b>Nhập mã trên trang này</b><span>Không cần tạo tài khoản hay nhớ mật khẩu.</span></li>
+        <li><b>Tải về và dùng</b><span>Tải từng món, hoặc tải cả kho trong một file.</span></li>
+      </ol>
+    </section>
+
+    <section class="wrap" id="nhap-ma">
+      <div class="unlock">
+        <div>
+          <h2>Nhập mã để mở khóa</h2>
+          <p>Dán nguyên mã bạn nhận được. Trang tự thêm dấu gạch và tự viết hoa.</p>
+        </div>
+        <form id="formMa" novalidate>
+          <label for="ma">Mã truy cập</label>
+          <div class="field">
+            <input id="ma" name="ma" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TRAM-XXXX-XXXX-XXXX" maxlength="40" aria-describedby="thongBao">
+            <button type="submit" class="btn-gold" id="nutMo">Mở khóa</button>
+          </div>
+          <p class="msg" id="thongBao" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== SAU KHI MỞ KHÓA ===== -->
+  <section class="wrap" id="daMo" hidden>
+    <div class="open-head">
+      <div>
+        <p class="eyebrow">Đã mở khóa</p>
+        <h1 tabindex="-1" id="tieuDeMo">Kho của bạn <span class="accent">đã sẵn sàng</span></h1>
+        <p class="lead" id="thongTinMa"></p>
+      </div>
+      <div class="row">
+        <button type="button" class="btn-gold" id="taiHet">Tải cả kho trong một file</button>
+        <button type="button" class="btn-ghost" id="thoat">Thoát mã</button>
+      </div>
+    </div>
+    <p class="msg" id="thongBaoTai" role="status" aria-live="polite"></p>
+  </section>
+
+  <!-- ===== THƯ VIỆN: DÙNG CHUNG CHO CẢ HAI TRẠNG THÁI ===== -->
+  <section class="wrap" id="thu-vien">
+    <h2 id="tieuDeKho">Tất cả sản phẩm trong gói</h2>
+    <div class="lib">
+      <div class="side">
+        <input type="search" id="tim" placeholder="Tìm skill, agent..." aria-label="Tìm trong gói">
+        <div class="cats" id="nhom" role="group" aria-label="Lọc theo nhóm"></div>
+      </div>
+      <div>
+        <p class="count" id="dem" aria-live="polite"></p>
+        <div class="grid" id="luoi"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap faq" id="hoi-dap">
+    <h2>Câu hỏi thường gặp</h2>
+    <details><summary>Tôi có mua lẻ một skill được không?</summary><p>Không. Tất cả skill và agent nằm chung trong một gói, bạn chỉ cần một mã.</p></details>
+    <details><summary>Tôi nhập mã ở máy khác được không?</summary><p>Được, bạn nhập lại đúng mã đó. Mã là của riêng bạn, vui lòng không chia sẻ. Mã bị dùng ở quá nhiều máy có thể bị tạm khóa.</p></details>
+    <details><summary>Tôi làm mất mã thì sao?</summary><p>Nhắn Zalo cho Trạm AI bằng số bạn đã dùng khi mua để được cấp lại.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Trạm AI Thực Chiến · SPART AI</b></p>
+    <p>Cần hỗ trợ về gói hoặc mã, bạn nhắn <a href="https://zalo.me/0968126922" target="_blank" rel="noopener">Zalo 0968126922</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/skills-data.js"></script>
+<script src="assets/goi.js"></script>
+</body>
+</html>
