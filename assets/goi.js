@@ -1,4 +1,4 @@
-/* Trang gói trọn bộ.
+/* Trang Combo Skill.
    Repo này công khai: KHÔNG đặt mã, link Google Drive hay nội dung trả phí ở đây.
    Trình duyệt chỉ hỏi máy chủ, máy chủ quyết định có mở khóa hay không:
      GET    /api/kho      -> 200 {khach, hetHan} nếu cookie phiên còn hạn, 401 nếu chưa nhập mã,
@@ -62,8 +62,12 @@
   document.querySelectorAll("[data-tong]").forEach(function (el) { el.textContent = tong; });
   dienHoacCho($("tenGoi"), GOI.ten, "Tên gói: chờ chốt");
   dienHoacCho($("gia"), GOI.gia && tien(GOI.gia), "Giá: chờ chốt");
-  dienHoacCho($("thoiHan"), GOI.thoiHan, "Thời hạn: chờ chốt");
-  [(tong - soAgent) + " skill", soAgent + " AI agent"]
+  if (GOI.gia && GOI.giaGoc > GOI.gia) {
+    $("giaGoc").textContent = tien(GOI.giaGoc);
+    $("giam").textContent = "-" + Math.round((1 - GOI.gia / GOI.giaGoc) * 100) + "%";
+    $("giaCu").hidden = $("uuDai").hidden = false;
+  }
+  [(tong - soAgent) + " skill và " + soAgent + " AI agent", GOI.thoiHan || "Thời hạn: chờ chốt", "Tải từng món hoặc cả kho trong một file"]
     .concat(KHO.groups.map(function (g) {
       return g.name + ": " + KHO.items.filter(function (x) { return x.groups.indexOf(g.id) > -1; }).length + " sản phẩm";
     }))

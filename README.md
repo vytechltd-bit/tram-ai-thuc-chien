@@ -11,7 +11,7 @@ Trang live: https://tramaithucchien.vercel.app
 - **Thư Viện Claude**: thư viện Claude cơ bản theo ngành nghề, prompt và skill.
 - **Skill Edit Video**: thư viện 101+ phong cách video và repo edit video mã nguồn mở.
 - **Thư Viện YouTube**: giáo trình làm YouTube (Skool OBF) và giáo trình viết kịch bản chuyên gia.
-- **Skill & Agent**: danh mục skill và agent trong gói trọn bộ, chỉ có phần giới thiệu.
+- **Skill & Agent**: danh mục skill và agent trong Combo Skill, chỉ có phần giới thiệu.
 - **Blog**: bài hướng dẫn, đánh giá công cụ và quy trình dùng AI.
 - **Giới Thiệu**: giới thiệu SPART AI, Văn phòng AI và đội ngũ sáng lập.
 

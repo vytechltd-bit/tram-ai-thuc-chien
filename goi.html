@@ -7,8 +7,8 @@
 <script>
 try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}
 </script>
-<title>Kho Skill Thực Chiến: trọn bộ skill và agent · Trạm AI Thực Chiến</title>
-<meta name="description" content="Một gói gồm toàn bộ skill và agent của Trạm AI Thực Chiến. Nhập mã một lần để mở khóa và tải về cả kho." />
+<title>Combo Skill: Kho Skill Thực Chiến · Trạm AI Thực Chiến</title>
+<meta name="description" content="Combo Skill gồm toàn bộ skill và agent của Trạm AI Thực Chiến. Nhập mã một lần để mở khóa và tải về cả kho." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
       <a class="tab" href="index.html#/blog">Blog</a>
       <a class="tab" href="index.html#/gioi-thieu">Giới Thiệu</a>
     </nav>
-    <a class="pack-btn" href="goi.html" aria-current="page">Gói Trọn Bộ</a>
+    <a class="pack-btn" href="goi.html" aria-current="page">Combo Skill</a>
     <button type="button" class="theme-btn" id="themeBtn" aria-label="Chuyển chế độ sáng hoặc tối">
       <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -47,11 +47,11 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
   <div id="banHang">
     <section class="wrap hero">
       <div>
-        <p class="eyebrow">Kho Skill Thực Chiến: gói trọn bộ skill và agent</p>
+        <p class="eyebrow">Combo Skill: Kho Skill Thực Chiến</p>
         <h1>Một mã, mở khóa <span class="accent">toàn bộ kho</span></h1>
         <p class="lead">Không cần chọn mua từng món. Bạn nhận một mã riêng, nhập một lần trên trang này là tải được <b data-tong></b> sản phẩm trong kho.</p>
         <div class="row">
-          <a class="btn-gold" href="#goi">Xem gói trọn bộ</a>
+          <a class="btn-gold" href="#goi">Xem Combo Skill</a>
           <a class="btn-ghost" href="#nhap-ma">Tôi đã có mã</a>
         </div>
       </div>
@@ -66,19 +66,25 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
     </section>
 
     <section class="wrap" id="goi">
-      <h2>Gói trọn bộ</h2>
+      <h2>Combo Skill</h2>
       <div class="plan">
-        <div class="plan-in">
+        <div class="plan-card">
           <h3 id="tenGoi"></h3>
-          <p class="sub">Trong gói có gì</p>
+          <p class="was" id="giaCu" hidden><span class="vh">Giá gốc</span><s id="giaGoc"></s><b class="off" id="giam"></b></p>
+          <p class="price"><span class="vh">Giá bán</span><span id="gia"></span><small>trả một lần</small></p>
+          <p class="deal" id="uuDai" hidden>Giá ưu đãi hiện tại</p>
           <ul class="checks" id="trongGoi"></ul>
-        </div>
-        <div class="plan-buy">
-          <p class="price" id="gia"></p>
-          <p class="term" id="thoiHan"></p>
-          <button type="button" class="btn-gold wide" id="nutMua">Mua gói trọn bộ</button>
-          <a class="btn-ghost wide" href="#nhap-ma">Tôi đã có mã</a>
+          <button type="button" class="btn-gold wide" id="nutMua">Mua Combo Skill</button>
           <p class="note" id="thongBaoMua" role="status">Chuyển khoản xong, mã hiện ngay trên trang.</p>
+        </div>
+        <div class="plan-how">
+          <h3>Mua xong dùng được ngay</h3>
+          <ol class="steps">
+            <li><b>Chuyển khoản, nhận mã riêng</b><span>Quét QR, tiền về là mã hiện ngay.</span></li>
+            <li><b>Nhập mã trên trang này</b><span>Không cần tạo tài khoản hay nhớ mật khẩu.</span></li>
+            <li><b>Tải về và dùng</b><span>Tải từng món, hoặc tải cả kho trong một file.</span></li>
+          </ol>
+          <a class="btn-ghost" href="#nhap-ma">Tôi đã có mã</a>
         </div>
       </div>
       <div class="pay" id="muaHang" hidden>
@@ -114,11 +120,6 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
           <p class="msg">Bạn lưu mã lại để dùng trên máy khác.</p>
         </div>
       </div>
-      <ol class="steps">
-        <li><b>Chuyển khoản, nhận mã riêng</b><span>Quét QR, tiền về là mã hiện ngay.</span></li>
-        <li><b>Nhập mã trên trang này</b><span>Không cần tạo tài khoản hay nhớ mật khẩu.</span></li>
-        <li><b>Tải về và dùng</b><span>Tải từng món, hoặc tải cả kho trong một file.</span></li>
-      </ol>
     </section>
 
     <section class="wrap" id="nhap-ma">
@@ -174,7 +175,7 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
     <h2>Câu hỏi thường gặp</h2>
     <details><summary>Tôi có mua lẻ một skill được không?</summary><p>Không. Tất cả skill và agent nằm chung trong một gói, bạn chỉ cần một mã.</p></details>
     <details><summary>Tôi nhập mã ở máy khác được không?</summary><p>Được, bạn nhập lại đúng mã đó. Mã là của riêng bạn, vui lòng không chia sẻ. Mã bị dùng ở quá nhiều máy có thể bị tạm khóa.</p></details>
-    <details><summary>Tôi làm mất mã thì sao?</summary><p>Mở lại trang này trên đúng trình duyệt lúc mua rồi bấm Mua gói trọn bộ, mã sẽ hiện lại. Nếu không được, nhắn Zalo kèm số Zalo hoặc email bạn đã điền khi mua.</p></details>
+    <details><summary>Tôi làm mất mã thì sao?</summary><p>Mở lại trang này trên đúng trình duyệt lúc mua rồi bấm Mua Combo Skill, mã sẽ hiện lại. Nếu không được, nhắn Zalo kèm số Zalo hoặc email bạn đã điền khi mua.</p></details>
   </section>
 </main>
 

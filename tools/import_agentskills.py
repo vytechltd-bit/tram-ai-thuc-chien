@@ -87,7 +87,7 @@ def convert_post(raw, skills, posts):
     # Web này không còn nút nhận lẻ từng skill.
     text = re.sub(
         r"Trên bất kỳ trang chi tiết skill nào, bấm nút .*?\. Bạn sẽ nhận",
-        "Mở khóa trọn bộ rồi tải skill bạn cần. Bạn sẽ nhận",
+        "Mở khóa Combo Skill rồi tải skill bạn cần. Bạn sẽ nhận",
         text,
     )
     return re.sub(

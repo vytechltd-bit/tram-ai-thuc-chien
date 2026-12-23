@@ -1,20 +1,24 @@
 /* Bản tiếng Anh của goi.html. Chỉ tải khi khách chọn EN. Khóa là đúng nguyên văn tiếng Việt trên trang. */
 Object.assign(window.GL_I18N_EN, {
-"Kho Skill Thực Chiến: trọn bộ skill và agent · Trạm AI Thực Chiến": "Kho Skill Thực Chiến: the full skill and agent bundle · Hands-on AI Station",
-"Kho Skill Thực Chiến: gói trọn bộ skill và agent": "Kho Skill Thực Chiến: the full skill and agent bundle",
+"Combo Skill: Kho Skill Thực Chiến · Trạm AI Thực Chiến": "Skill Combo: Kho Skill Thực Chiến · Hands-on AI Station",
+"Combo Skill: Kho Skill Thực Chiến": "Skill Combo: Kho Skill Thực Chiến",
 "Một mã, mở khóa": "One code unlocks",
 "toàn bộ kho": "everything",
 "Không cần chọn mua từng món. Bạn nhận một mã riêng, nhập một lần trên trang này là tải được": "No need to buy items one by one. You get your own code, enter it once on this page and download all",
 "sản phẩm trong kho.": "products in the library.",
-"Xem gói trọn bộ": "See the bundle",
+"Xem Combo Skill": "See the Skill Combo",
 "Tôi đã có mã": "I have a code",
 "Mã truy cập": "Access code",
 "Mở": "Unlocks",
 "sản phẩm": "products",
-"Gói trọn bộ": "The full bundle",
-"Trong gói có gì": "What you get",
+"Giá gốc": "Original price",
+"Giá bán": "Price",
+"trả một lần": "one-time payment",
+"Giá ưu đãi hiện tại": "Current offer",
+"Tải từng món hoặc cả kho trong một file": "Download items one by one or everything in one file",
+"Mua xong dùng được ngay": "Ready to use right after payment",
 "Dùng vĩnh viễn": "Lifetime access",
-"Mua gói trọn bộ": "Buy the full bundle",
+"Mua Combo Skill": "Buy the Skill Combo",
 "Chuyển khoản xong, mã hiện ngay trên trang.": "Your code appears on this page right after payment.",
 "Số Zalo hoặc email của bạn": "Your Zalo number or email",
 "Tạo mã QR": "Create QR code",
@@ -75,7 +79,7 @@ Object.assign(window.GL_I18N_EN, {
 "Tôi nhập mã ở máy khác được không?": "Can I use the code on another device?",
 "Được, bạn nhập lại đúng mã đó. Mã là của riêng bạn, vui lòng không chia sẻ. Mã bị dùng ở quá nhiều máy có thể bị tạm khóa.": "Yes, enter the same code there. The code is yours alone, so please don't share it. A code used on too many devices may be locked.",
 "Tôi làm mất mã thì sao?": "What if I lose my code?",
-"Mở lại trang này trên đúng trình duyệt lúc mua rồi bấm Mua gói trọn bộ, mã sẽ hiện lại. Nếu không được, nhắn Zalo kèm số Zalo hoặc email bạn đã điền khi mua.": "Open this page in the browser you bought with and press Buy the full bundle, and the code will show again. If that fails, message us on Zalo with the Zalo number or email you entered when buying.",
+"Mở lại trang này trên đúng trình duyệt lúc mua rồi bấm Mua Combo Skill, mã sẽ hiện lại. Nếu không được, nhắn Zalo kèm số Zalo hoặc email bạn đã điền khi mua.": "Open this page in the browser you bought with and press Buy the Skill Combo, and the code will show again. If that fails, message us on Zalo with the Zalo number or email you entered when buying.",
 "Cần hỗ trợ về gói hoặc mã, bạn nhắn": "For help with the bundle or your code, message"
 });
 window.GL_I18N_RULES = (function () {
@@ -83,6 +87,7 @@ window.GL_I18N_RULES = (function () {
   function so(s) { return s.replace(/\./g, ","); }
   return [
     [/^([\d.]+)đ$/, function (m) { return so(m[1]) + " VND"; }],
+    [/^(\d+) skill và (\d+) AI agent$/, function (m) { return m[1] + " skills and " + m[2] + " AI agents"; }],
     [/^(.+): (\d+) sản phẩm$/, function (m) { return (EN[m[1]] || m[1]) + ": " + m[2] + " products"; }],
     [/^Đã nhận ([\d.]+)đ, còn thiếu ([\d.]+)đ\. Bạn chuyển bù với đúng nội dung trên\.$/, function (m) { return "Received " + so(m[1]) + " VND, " + so(m[2]) + " VND still due. Transfer the rest with the same note."; }],
     [/^(?:Chào (.+?)\. )?(?:Mã dùng đến ([\d/]+)\. )?Bạn tải được cả (\d+) sản phẩm\. Lần sau vào lại trên máy này không cần nhập mã\.$/, function (m) {
