@@ -33,7 +33,7 @@ Khác với các mô hình tạo video khuếch tán (Generative Video Diffusion
   [ Video Thành Phẩm Hoàn Chỉnh (1080p/4K MP4) ]
 ```
 
-![Quy trình dựng video tự động bằng code: Từ kịch bản đến kết xuất chuyển động](https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1200&auto=format&fit=crop&q=80)
+![Quy trình dựng video tự động bằng code: Từ kịch bản đến kết xuất chuyển động](assets/blog/covers/photo-1508700115892-45ecd05ae2ad.webp)
 
 ### 3 Ưu Điểm Tuyệt Đối Của Lập Trình Video:
 1. **Chính xác đến từng mili-giây**: Khung tên xuất hiện đúng tại giây thứ 00:15.5 và biến mất tại 00:21.0 một cách tuyệt đối, không có sai số.
@@ -155,7 +155,7 @@ HyperFrames hỗ trợ đọc tệp phụ đề `.srt` hoặc `.vtt` và tự đ
 
 ---
 
-![Sản xuất video chất lượng cao đồng bộ âm thanh và phụ đề chuẩn tiếng Việt](https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1200&auto=format&fit=crop&q=80)
+![Sản xuất video chất lượng cao đồng bộ âm thanh và phụ đề chuẩn tiếng Việt](assets/blog/covers/photo-1492691527719-9d1e07e534b4.webp)
 
 ## 5. Kịch Bản Thực Chiến: Từ Video Thô Đến Video Xuất Bản Sau Một Dòng Lệnh
 

@@ -44,7 +44,7 @@ window.TRAM_BLOG = {
     "Long Term Memory",
     "Kiến Trúc Dữ Liệu"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "openhands-ky-su-phan-mem-ai-ma-nguon-mo-thay-the-devin",
@@ -63,7 +63,7 @@ window.TRAM_BLOG = {
     "Autonomous Agent",
     "Lập Trình Tự Động"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "simon-willison-canh-bao-bo-ba-chet-choc-trong-ai-agent",
@@ -82,7 +82,7 @@ window.TRAM_BLOG = {
     "Bảo Mật AI",
     "Kiến Trúc An Toàn"
    ],
-   "cover": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1563986768609-322da13575f3.webp"
   },
   {
    "slug": "microsoft-markitdown-chuyen-doi-moi-tai-lieu-thanh-markdown",
@@ -101,7 +101,7 @@ window.TRAM_BLOG = {
     "Python CLI",
     "Xử Lý Dữ Liệu"
    ],
-   "cover": "https://images.unsplash.com/photo-1544396821-4dd40b938ad3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1544396821-4dd40b938ad3.webp"
   },
   {
    "slug": "top-5-kho-ma-nguon-ai-agent-dot-pha-tren-github",
@@ -121,7 +121,7 @@ window.TRAM_BLOG = {
     "MCP",
     "Mã Nguồn Mở"
    ],
-   "cover": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618401471353-b98afee0b2eb.webp"
   },
   {
    "slug": "claude-code-day-chuyen-4-agent-lap-trinh-tu-dong",
@@ -140,7 +140,7 @@ window.TRAM_BLOG = {
     "Phần Mềm Khép Kín",
     "Terminal Workflow"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "alibaba-open-code-review-cong-cu-ai-danh-gia-ma-nguon",
@@ -160,7 +160,7 @@ window.TRAM_BLOG = {
     "CI/CD",
     "Chất Lượng Code"
    ],
-   "cover": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1542838132-92c53300491e.webp"
   },
   {
    "slug": "addy-osmani-5-ky-nang-ky-su-cap-cao-cho-ai-coding",
@@ -179,7 +179,7 @@ window.TRAM_BLOG = {
     "Code Quality",
     "Kiến Trúc Phần Mềm"
    ],
-   "cover": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1498050108023-c5249f4df085.webp"
   },
   {
    "slug": "ethan-mollick-4-nguyen-tac-vang-lam-viec-voi-ai",
@@ -198,7 +198,7 @@ window.TRAM_BLOG = {
     "Quản Trị AI",
     "Năng Suất Làm Việc"
    ],
-   "cover": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1552664730-d307ca884978.webp"
   },
   {
    "slug": "anthropic-giao-trinh-prompt-engineering-tuong-tac-cho-nguoi-moi",
@@ -217,7 +217,7 @@ window.TRAM_BLOG = {
     "Giáo Trình AI",
     "Học AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1516321318423-f06f85e504b3.webp"
   },
   {
    "slug": "crewai-framework-xay-dung-doi-ngu-ai-agent-tu-dong-cho-nguoi-moi",
@@ -236,7 +236,7 @@ window.TRAM_BLOG = {
     "Mã Nguồn Mở",
     "Workflow AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "andrej-karpathy-bi-quyet-bien-ai-thanh-bo-nao-thu-hai-va-vibe-coding",
@@ -254,7 +254,7 @@ window.TRAM_BLOG = {
     "Prompt Engineering",
     "Lập Trình Tự Nhiên"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "chain-of-thought-kich-hoat-tu-duy-tung-buoc-cho-ai-jason-wei",
@@ -272,7 +272,7 @@ window.TRAM_BLOG = {
     "NeurIPS",
     "Logic AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "smolagents-thu-vien-xay-dung-ai-agent-sieu-nhe-tu-hugging-face",
@@ -291,7 +291,7 @@ window.TRAM_BLOG = {
     "Mã Nguồn Mở",
     "Tối Ưu Token"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "claude-artifacts-tu-tay-tao-mini-app-khong-can-biet-code",
@@ -310,7 +310,7 @@ window.TRAM_BLOG = {
     "Claude 3.5 Sonnet",
     "Lập Trình Trực Quan"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "firecrawl-bien-moi-website-thanh-tai-lieu-markdown-sach-cho-ai",
@@ -329,7 +329,7 @@ window.TRAM_BLOG = {
     "Mã Nguồn Mở",
     "AI Data"
    ],
-   "cover": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1451187580459-43490279c0fa.webp"
   },
   {
    "slug": "lo-trinh-hoc-ai-cho-nguoi-moi-bat-dau-andrew-ng",
@@ -348,7 +348,7 @@ window.TRAM_BLOG = {
     "RAG",
     "AI Agent"
    ],
-   "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1516321318423-f06f85e504b3.webp"
   },
   {
    "slug": "open-webui-giao-dien-chatgpt-noi-bo-mien-phi-va-rieng-tu",
@@ -367,7 +367,7 @@ window.TRAM_BLOG = {
     "Local AI",
     "Mã Nguồn Mở"
    ],
-   "cover": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1550751827-4bd374c3f58b.webp"
   },
   {
    "slug": "awesome-chatgpt-prompts-kho-cau-lenh-chuyen-gia-cho-nguoi-moi",
@@ -385,7 +385,7 @@ window.TRAM_BLOG = {
     "Persona Prompt",
     "Kỹ Thuật AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "notebooklm-bien-tai-lieu-thanh-podcast-tro-ly-hoc-tap-thong-minh",
@@ -404,7 +404,7 @@ window.TRAM_BLOG = {
     "Nghiên Cứu Tài Liệu",
     "Học Tập Thông Minh"
    ],
-   "cover": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1590602847861-f357a9332bbc.webp"
   },
   {
    "slug": "giao-viec-cho-ai-tu-duy-quan-tri-thay-vi-bua-phep-ethan-mollick",
@@ -422,7 +422,7 @@ window.TRAM_BLOG = {
     "AI Trong Doanh Nghiệp",
     "Quản Trị Nhân Sự AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1552664730-d307ca884978.webp"
   },
   {
    "slug": "dify-xay-dung-ai-agent-va-quy-trinh-llm-truc-quan-khong-code",
@@ -441,7 +441,7 @@ window.TRAM_BLOG = {
     "Workflow Automation",
     "Open Source AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "prompt-engineering-guide-cam-nang-toan-dien-tu-dair-ai",
@@ -460,7 +460,7 @@ window.TRAM_BLOG = {
     "Bảo Mật Prompt",
     "Kỹ Thuật AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "anythingllm-tro-ly-ai-hoi-dap-tai-lieu-offline-cuc-de-cho-nguoi-moi",
@@ -479,7 +479,7 @@ window.TRAM_BLOG = {
     "Ollama",
     "AI Không Cần Code"
    ],
-   "cover": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1451187580459-43490279c0fa.webp"
   },
   {
    "slug": "the-perfect-prompt-formula-5-buoc-cho-nguoi-moi-bat-dau",
@@ -497,7 +497,7 @@ window.TRAM_BLOG = {
     "The Perfect Prompt Formula",
     "AI Cho Người Mới"
    ],
-   "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1516321318423-f06f85e504b3.webp"
   },
   {
    "slug": "ollama-chay-mo-hinh-ai-cuc-bo-mien-phi-va-rieng-tu-100-phan-tram",
@@ -516,7 +516,7 @@ window.TRAM_BLOG = {
     "Bảo Mật AI",
     "Mã Nguồn Mở"
    ],
-   "cover": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1550751827-4bd374c3f58b.webp"
   },
   {
    "slug": "generative-ai-for-beginners-lo-trinh-21-bai-hoc-tu-microsoft",
@@ -535,7 +535,7 @@ window.TRAM_BLOG = {
     "AI Agent",
     "Python"
    ],
-   "cover": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1526374965328-7f61d4dc18c5.webp"
   },
   {
    "slug": "vibe-coding-tu-duy-lap-trinh-ngon-ngu-tu-nhien-andrej-karpathy",
@@ -554,7 +554,7 @@ window.TRAM_BLOG = {
     "AI Coding",
     "System Architect"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "tu-code-den-logic-phan-tich-nghiep-vu-ai-agent",
@@ -572,7 +572,7 @@ window.TRAM_BLOG = {
     "Prompt Engineering",
     "Developer Guide"
    ],
-   "cover": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1460925895917-afdab827c52f.webp"
   },
   {
    "slug": "day-chuyen-san-xuat-phan-mem-khep-kin-ai-agents",
@@ -590,7 +590,7 @@ window.TRAM_BLOG = {
     "DevOps",
     "Vibe Coding"
    ],
-   "cover": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1581091226825-a6a2a5aee158.webp"
   },
   {
    "slug": "dieu-hanh-ai-hay-tho-go-copy-paste-vibe-coding",
@@ -607,7 +607,7 @@ window.TRAM_BLOG = {
     "Clean Code",
     "System Thinking"
    ],
-   "cover": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1498050108023-c5249f4df085.webp"
   },
   {
    "slug": "thiet-ke-contract-first-api-dong-bo-schema-ai-agents",
@@ -625,7 +625,7 @@ window.TRAM_BLOG = {
     "Enterprise",
     "AI Agent"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "quan-ly-micro-context-va-api-contract-enterprise",
@@ -643,7 +643,7 @@ window.TRAM_BLOG = {
     "OpenAPI",
     "Architecture"
    ],
-   "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1558494949-ef010cbdcc31.webp"
   },
   {
    "slug": "single-agent-vs-multi-agent-chon-kien-truc-nao",
@@ -661,7 +661,7 @@ window.TRAM_BLOG = {
     "Orchestrator",
     "LLM Architecture"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "lap-trinh-ai-agent-tu-khai-niem-den-thuc-chien",
@@ -679,7 +679,7 @@ window.TRAM_BLOG = {
     "ReAct Framework",
     "Developer Guide"
    ],
-   "cover": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1522071820081-009f0129c71c.webp"
   },
   {
    "slug": "thiet-ke-stateful-agent-memory-engine-nodejs",
@@ -697,7 +697,7 @@ window.TRAM_BLOG = {
     "Semantic Compaction",
     "Stateful AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1550751827-4bd374c3f58b.webp"
   },
   {
    "slug": "chon-he-sinh-thai-ai-gemini-copilot-chatgpt",
@@ -714,7 +714,7 @@ window.TRAM_BLOG = {
     "ChatGPT",
     "Chiến lược AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "tai-sao-noi-dung-ai-rat-chan-va-cach-khac-phuc",
@@ -731,7 +731,7 @@ window.TRAM_BLOG = {
     "Sáng tạo nội dung",
     "Rabbit Hole"
    ],
-   "cover": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1455390582262-044cdead277a.webp"
   },
   {
    "slug": "nang-cap-quy-trinh-sale-voi-make-ai",
@@ -748,7 +748,7 @@ window.TRAM_BLOG = {
     "Tự động hóa",
     "Email cá nhân hóa"
    ],
-   "cover": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1552664730-d307ca884978.webp"
   },
   {
    "slug": "google-antigravity-so-sanh-agent-ide-cli",
@@ -766,7 +766,7 @@ window.TRAM_BLOG = {
     "Gemini 3",
     "Vibe Coding"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "xay-dung-micro-context-engine-chong-troi-ngu-canh",
@@ -784,7 +784,7 @@ window.TRAM_BLOG = {
     "Node.js",
     "Clean Code"
    ],
-   "cover": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1517694712202-14dd9538aa97.webp"
   },
   {
    "slug": "kien-truc-system-prompt-3-tang-quan-ly-micro-context",
@@ -801,7 +801,7 @@ window.TRAM_BLOG = {
     "Enterprise Architecture",
     "Type Safety"
    ],
-   "cover": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1526374965328-7f61d4dc18c5.webp"
   },
   {
    "slug": "giai-doc-ngu-canh-context-poisoning-khi-code-voi-ai",
@@ -818,7 +818,7 @@ window.TRAM_BLOG = {
     "AI Engineer",
     "Software Architecture"
    ],
-   "cover": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1504639725590-34d0984388bd.webp"
   },
   {
    "slug": "hoc-cach-hoc-moi-chu-de-voi-ai-thuc-chien",
@@ -835,7 +835,7 @@ window.TRAM_BLOG = {
     "Học tập chủ động",
     "Nghiên cứu"
    ],
-   "cover": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1434030216411-0b793f4b4173.webp"
   },
   {
    "slug": "phan-biet-ai-workflow-va-ai-agents-thuc-chien",
@@ -852,7 +852,7 @@ window.TRAM_BLOG = {
     "LLMs",
     "Kiến trúc hệ thống"
    ],
-   "cover": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1677442136019-21780ecad995.webp"
   },
   {
    "slug": "5-tinh-nang-canva-ai-creative-os-2026",
@@ -869,7 +869,7 @@ window.TRAM_BLOG = {
     "Brand Kit",
     "Thuyết trình"
    ],
-   "cover": "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1626785774573-4b799315345d.webp"
   },
   {
    "slug": "tu-dong-phan-hoi-email-bao-gia-make-ai",
@@ -886,7 +886,7 @@ window.TRAM_BLOG = {
     "Gmail Automation",
     "No-code"
    ],
-   "cover": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1596526131083-e8c633c948d2.webp"
   },
   {
    "slug": "5-tinh-nang-moi-nhat-notebooklm-2026",
@@ -903,7 +903,7 @@ window.TRAM_BLOG = {
     "Mindmap",
     "Nghiên cứu"
    ],
-   "cover": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1456513080510-7bf3a84b82f8.webp"
   },
   {
    "slug": "6-cau-truc-master-prompt-thuc-chien-2026",
@@ -920,7 +920,7 @@ window.TRAM_BLOG = {
     "Claude Sonnet",
     "AI Agent"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "quy-trinh-tao-slide-dung-duoc",
@@ -937,7 +937,7 @@ window.TRAM_BLOG = {
     "Thuyết trình",
     "Gemini"
    ],
-   "cover": "https://images.unsplash.com/photo-1542744094-3a31f272c490?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1542744094-3a31f272c490.webp"
   },
   {
    "slug": "hieu-suat-sales-voi-julius-ai",
@@ -954,7 +954,7 @@ window.TRAM_BLOG = {
     "Excel AI",
     "Tự động hoá"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "5-chrome-extension-cho-notebooklm",
@@ -971,7 +971,7 @@ window.TRAM_BLOG = {
     "Năng suất",
     "Google AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1517842645767-c639042777db.webp"
   },
   {
    "slug": "lap-trinh-ai-khong-gioi-han-20-usd-codex-gpt-6-luna-jev",
@@ -1007,7 +1007,7 @@ window.TRAM_BLOG = {
     "Midjourney",
     "Brand Visual"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "google-cc-ai-agent-gia-dinh-dieu-hanh-viec-nha",
@@ -1025,7 +1025,7 @@ window.TRAM_BLOG = {
     "Home Automation",
     "AI Assistant"
    ],
-   "cover": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1585771724684-38269d6639fd.webp"
   },
   {
    "slug": "ma-tran-geo-do-luong-thuong-hieu-ai-search",
@@ -1043,7 +1043,7 @@ window.TRAM_BLOG = {
     "Google AI Overviews",
     "SEO 2026"
    ],
-   "cover": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1504868584819-f8e8b4b6d7e3.webp"
   },
   {
    "slug": "speed-to-lead-phan-hoi-khach-60-giay-ai",
@@ -1061,7 +1061,7 @@ window.TRAM_BLOG = {
     "Formspree",
     "Event-Driven"
    ],
-   "cover": "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1553877522-43269d4ea984.webp"
   },
   {
    "slug": "xay-dung-marketing-dashboard-claude-code",
@@ -1079,7 +1079,7 @@ window.TRAM_BLOG = {
     "Opus & Sonnet",
     "Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1460925895917-afdab827c52f.webp"
   },
   {
    "slug": "claude-code-cho-marketer-tu-dong-hoa",
@@ -1097,7 +1097,7 @@ window.TRAM_BLOG = {
     "Marketing Automation",
     "Anthropic Skills"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "ca-nhan-hoa-email-hang-loat-claude-code",
@@ -1115,7 +1115,7 @@ window.TRAM_BLOG = {
     "Soft Variables",
     "Cold Outreach"
    ],
-   "cover": "https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1557200134-90327ee9fafa.webp"
   },
   {
    "slug": "tu-dong-hoa-whatsapp-business-ai-agent-mcp-server",
@@ -1133,7 +1133,7 @@ window.TRAM_BLOG = {
     "E-commerce",
     "Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1611746872915-64382b5c76da.webp"
   },
   {
    "slug": "google-home-mcp-server-ai-agent-dieu-khien-smart-home",
@@ -1151,7 +1151,7 @@ window.TRAM_BLOG = {
     "IoT Automation",
     "Model Context Protocol"
    ],
-   "cover": "https://images.unsplash.com/photo-1558002038-1055907df827?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1558002038-1055907df827.webp"
   },
   {
    "slug": "5-cap-do-trien-khai-ai-agent-doanh-nghiep",
@@ -1169,7 +1169,7 @@ window.TRAM_BLOG = {
     "Auto Mode",
     "Quy Trình Tự Động"
    ],
-   "cover": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1485827404703-89b55fcc595e.webp"
   },
   {
    "slug": "notion-skills-dong-goi-chia-se-ky-nang-ai-agent-doi-nhom",
@@ -1187,7 +1187,7 @@ window.TRAM_BLOG = {
     "SKILL.md",
     "Multi-Agent"
    ],
-   "cover": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1499750310107-5fef28a66643.webp"
   },
   {
    "slug": "siri-ai-va-chatgpt-tren-iphone-dinh-tuyen-tac-vu-toi-uu",
@@ -1205,7 +1205,7 @@ window.TRAM_BLOG = {
     "On-Device AI",
     "Shortcuts"
    ],
-   "cover": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1510557880182-3d4d3cba35a5.webp"
   },
   {
    "slug": "tu-duy-dieu-hanh-ai-khung-nang-luc-6-yeu-to-10-nguyen-tac-vang",
@@ -1223,7 +1223,7 @@ window.TRAM_BLOG = {
     "Claude Sonnet 5",
     "Tư Duy AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507679799987-c73779587ccf.webp"
   },
   {
    "slug": "triet-tieu-van-phong-robot-dong-goi-humanizer-chatgpt-claude-2026",
@@ -1241,7 +1241,7 @@ window.TRAM_BLOG = {
     "ChatGPT",
     "Claude AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1455390582262-044cdead277a.webp"
   },
   {
    "slug": "ky-thuat-meta-prompting-master-system-prompt-phong-van-nguoc",
@@ -1259,7 +1259,7 @@ window.TRAM_BLOG = {
     "Prompt Engineering",
     "Claude AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1526374965328-7f61d4dc18c5.webp"
   },
   {
    "slug": "50-ma-lenh-chatgpt-tu-hoc-so-do-tu-duy-flashcard-thi-thu",
@@ -1277,7 +1277,7 @@ window.TRAM_BLOG = {
     "Study Codes",
     "Tự Học AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1516321318423-f06f85e504b3.webp"
   },
   {
    "slug": "toi-uu-chi-phi-token-microsoft-markitdown-ai-agent",
@@ -1295,7 +1295,7 @@ window.TRAM_BLOG = {
     "AI Agent",
     "RAG Pipeline"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "anthropic-claude-docs-khong-gian-lam-viec-cong-tac-da-tac-tu",
@@ -1313,7 +1313,7 @@ window.TRAM_BLOG = {
     "Office Productivity",
     "Multi-Agent"
    ],
-   "cover": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1486406146926-c627a92ad1ab.webp"
   },
   {
    "slug": "fugleramme-du-an-edge-ai-nhan-dien-am-thanh-raspberry-pi-eink",
@@ -1331,7 +1331,7 @@ window.TRAM_BLOG = {
     "IoT AI",
     "Hardware AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "khung-nang-luc-4-buoc-thiet-ke-prompt-chuan-ky-thuat-ai-agent-2026",
@@ -1349,7 +1349,7 @@ window.TRAM_BLOG = {
     "AI Agent",
     "Năng suất AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "quy-trinh-dung-ai-agent-ra-soat-go-thong-tin-ca-nhan-internet",
@@ -1367,7 +1367,7 @@ window.TRAM_BLOG = {
     "Google Takedown",
     "AI Agent"
    ],
-   "cover": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1550751827-4bd374c3f58b.webp"
   },
   {
    "slug": "lo-trinh-9-buoc-lam-chu-he-sinh-thai-claude-trong-48-gio",
@@ -1385,7 +1385,7 @@ window.TRAM_BLOG = {
     "Artifacts",
     "Agent Skills"
    ],
-   "cover": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1499750310107-5fef28a66643.webp"
   },
   {
    "slug": "huong-dan-nhan-mien-phi-google-ai-pro-gemini-advanced-sinh-vien-developer",
@@ -1403,7 +1403,7 @@ window.TRAM_BLOG = {
     "Google Cloud",
     "NotebookLM"
    ],
-   "cover": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1523240795612-9a054b0db644.webp"
   },
   {
    "slug": "kiem-soat-ho-so-so-quan-tri-bo-nho-bao-mat-claude-ai",
@@ -1421,7 +1421,7 @@ window.TRAM_BLOG = {
     "An toàn dữ liệu",
     "Claude AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1563986768609-322da13575f3.webp"
   },
   {
    "slug": "ky-thuat-god-mode-system-prompt-hoi-dong-chuyen-gia-da-nganh",
@@ -1439,7 +1439,7 @@ window.TRAM_BLOG = {
     "Tư duy chiến lược",
     "Phản biện AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1451187580459-43490279c0fa.webp"
   },
   {
    "slug": "he-thong-140-ma-lenh-tat-toi-uu-nang-suat-ai-claude-chatgpt-gemini",
@@ -1457,7 +1457,7 @@ window.TRAM_BLOG = {
     "Gemini",
     "Năng suất AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1516321318423-f06f85e504b3.webp"
   },
   {
    "slug": "cam-nang-100-ma-lenh-tat-dieu-khien-claude-tra-cuu-toan-dien",
@@ -1475,7 +1475,7 @@ window.TRAM_BLOG = {
     "Tự động hóa",
     "Năng suất AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1517694712202-14dd9538aa97.webp"
   },
   {
    "slug": "3-nhom-cong-cu-github-ma-nguon-mo-dot-pha-thu-nhap-freelancer-ai",
@@ -1493,7 +1493,7 @@ window.TRAM_BLOG = {
     "CrewAI",
     "Solopreneur"
    ],
-   "cover": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618401471353-b98afee0b2eb.webp"
   },
   {
    "slug": "he-sinh-thai-6-skill-bien-claude-code-thanh-doi-lap-trinh-6-nguoi",
@@ -1511,7 +1511,7 @@ window.TRAM_BLOG = {
     "Clean Architecture",
     "Tự động hóa"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "tu-dong-hoa-thiet-ke-do-hoa-claude-canva-connector-brand-kit",
@@ -1529,7 +1529,7 @@ window.TRAM_BLOG = {
     "Social Media Automation",
     "MCP"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "5-cau-hinh-he-thong-nang-cao-toi-uu-chatgpt-2026",
@@ -1547,7 +1547,7 @@ window.TRAM_BLOG = {
     "Memory AI",
     "Tối ưu hóa ChatGPT"
    ],
-   "cover": "https://images.unsplash.com/photo-1555421689-491a97ff2040?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555421689-491a97ff2040.webp"
   },
   {
    "slug": "5-phuong-thuc-tao-video-ai-google-flow-gemini-omni-2026",
@@ -1565,7 +1565,7 @@ window.TRAM_BLOG = {
     "UGC Video",
     "Sáng tạo nội dung"
    ],
-   "cover": "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=900&auto=format&fit=crop&q=70"
+   "cover": ""
   },
   {
    "slug": "lam-chu-claude-design-quy-trinh-7-buoc-ui-ux-interactive-prototype",
@@ -1583,7 +1583,7 @@ window.TRAM_BLOG = {
     "React",
     "No-code Design"
    ],
-   "cover": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1581291518857-4e27b48ff24e.webp"
   },
   {
    "slug": "5-ky-nang-ai-trong-yeu-nam-2026-agent-orchestration",
@@ -1600,7 +1600,7 @@ window.TRAM_BLOG = {
     "LLM Evaluation",
     "Tương lai công việc AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1531482615713-2afd69097998.webp"
   },
   {
    "slug": "6-agent-skills-marketing-thuc-chien-claude-ai-seo-automation",
@@ -1618,7 +1618,7 @@ window.TRAM_BLOG = {
     "Claude AI",
     "Tự động hóa Marketing"
    ],
-   "cover": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1460925895917-afdab827c52f.webp"
   },
   {
    "slug": "huong-dan-cai-dat-khai-thac-gstack-claude-code",
@@ -1636,7 +1636,7 @@ window.TRAM_BLOG = {
     "Slash Commands",
     "Lập trình AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "kien-truc-multi-agent-swarm-ruflo-claude-flow-toi-uu-chi-phi",
@@ -1654,7 +1654,7 @@ window.TRAM_BLOG = {
     "Tiết kiệm chi phí API",
     "AI Routing"
    ],
-   "cover": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1526374965328-7f61d4dc18c5.webp"
   },
   {
    "slug": "graphify-bien-codebase-thanh-knowledge-graph-cho-ai-agents",
@@ -1672,7 +1672,7 @@ window.TRAM_BLOG = {
     "AI Agents",
     "MCP"
    ],
-   "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1558494949-ef010cbdcc31.webp"
   },
   {
    "slug": "ban-do-60-agent-skills-tieu-chuan-claude-code-2026",
@@ -1690,7 +1690,7 @@ window.TRAM_BLOG = {
     "Tự động hóa",
     "DevOps AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "bien-ai-thanh-cong-su-phan-bien-da-chieu-triet-tieu-tinh-ninh",
@@ -1708,7 +1708,7 @@ window.TRAM_BLOG = {
     "Claude Projects",
     "ChatGPT"
    ],
-   "cover": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507679799987-c73779587ccf.webp"
   },
   {
    "slug": "cam-nang-he-sinh-thai-bo-tu-claude-chat-cowork-code-design",
@@ -1726,7 +1726,7 @@ window.TRAM_BLOG = {
     "Hệ sinh thái AI",
     "Năng suất"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "tu-dong-hoa-meta-ads-claude-mcp-ai-creative",
@@ -1745,7 +1745,7 @@ window.TRAM_BLOG = {
     "Higgsfield",
     "Media Buyer"
    ],
-   "cover": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1460925895917-afdab827c52f.webp"
   },
   {
    "slug": "tu-dong-hoa-dung-video-claude-code-hyperframes",
@@ -1764,7 +1764,7 @@ window.TRAM_BLOG = {
     "FFmpeg",
     "Lập trình"
    ],
-   "cover": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1574717024653-61fd2cf4d44d.webp"
   },
   {
    "slug": "mo-hinh-cong-ty-mot-nguoi-7-tru-cot-ai-solopreneur",
@@ -1782,7 +1782,7 @@ window.TRAM_BLOG = {
     "Khởi nghiệp",
     "Năng suất"
    ],
-   "cover": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1486406146926-c627a92ad1ab.webp"
   },
   {
    "slug": "15-cong-cu-ai-mien-phi-google-labs-deepmind-2026",
@@ -1801,7 +1801,7 @@ window.TRAM_BLOG = {
     "DeepMind",
     "Đánh giá AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1573164713988-8665fc963095.webp"
   },
   {
    "slug": "xay-dung-second-brain-obsidian-claude-code-agent",
@@ -1819,7 +1819,7 @@ window.TRAM_BLOG = {
     "Python",
     "Năng suất"
    ],
-   "cover": "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1456324504439-367cee3b3c32.webp"
   },
   {
    "slug": "danh-gia-11-plugin-chinh-thuc-anthropic-cho-claude",
@@ -1837,7 +1837,7 @@ window.TRAM_BLOG = {
     "MCP",
     "AI Tools"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "dong-goi-skill-thiet-ke-slide-powerpoint-chuan-brand-kit",
@@ -1855,7 +1855,7 @@ window.TRAM_BLOG = {
     "Tự động hóa",
     "Văn phòng"
    ],
-   "cover": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1557804506-669a67965ba0.webp"
   },
   {
    "slug": "5-cong-cu-design-ui-gu-tham-my-claude-code",
@@ -1873,7 +1873,7 @@ window.TRAM_BLOG = {
     "Playwright",
     "Tailwind CSS"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "day-chuyen-4-agent-claude-code-kien-truc-multi-agent",
@@ -1892,7 +1892,7 @@ window.TRAM_BLOG = {
     "DevOps",
     "SKILL.md"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "do-luong-roi-quan-tri-tac-tu-openai-analytics-codex",
@@ -1910,7 +1910,7 @@ window.TRAM_BLOG = {
     "ChatGPT Enterprise",
     "Code Quality"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "specs-intelligence-ai-agent-chu-dong-ngu-canh-khong-gian",
@@ -1928,7 +1928,7 @@ window.TRAM_BLOG = {
     "Corners and Goals",
     "Context Engine"
    ],
-   "cover": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1593508512255-86ab42a8e620.webp"
   },
   {
    "slug": "lam-chu-gemini-notebook-notebooklm-nghien-cuu-da-nguon-2026",
@@ -1946,7 +1946,7 @@ window.TRAM_BLOG = {
     "Gemini 3.8 Flash",
     "Deep Research"
    ],
-   "cover": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1456513080510-7bf3a84b82f8.webp"
   },
   {
    "slug": "translategemma-dich-noi-thoi-gian-thuc-cuc-bo-on-device",
@@ -1964,7 +1964,7 @@ window.TRAM_BLOG = {
     "Offline Translation",
     "Code-Switching"
    ],
-   "cover": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1451187580459-43490279c0fa.webp"
   },
   {
    "slug": "perplexity-gpt-6-astra-kiem-thu-sre-tu-dong-hoa",
@@ -1982,7 +1982,7 @@ window.TRAM_BLOG = {
     "Autonomous Agent",
     "System Monitoring"
    ],
-   "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1551288049-bebda4e38f71.webp"
   },
   {
    "slug": "design-words-chuan-hoa-design-system-thanh-prompt-frontend-ai-agent",
@@ -2000,7 +2000,7 @@ window.TRAM_BLOG = {
     "Claude Code Design",
     "Prompt Engineering"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "gemini-3-8-flash-phan-tich-video-truc-tiep-1-trieu-token",
@@ -2018,7 +2018,7 @@ window.TRAM_BLOG = {
     "Python SDK",
     "Google DeepMind"
    ],
-   "cover": "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=900&auto=format&fit=crop&q=70"
+   "cover": ""
   },
   {
    "slug": "meta-muse-giai-phau-kien-truc-web-agent-tu-hanh-bao-mat",
@@ -2036,7 +2036,7 @@ window.TRAM_BLOG = {
     "Stripe Link",
     "Confidential VM"
    ],
-   "cover": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1563986768609-322da13575f3.webp"
   },
   {
    "slug": "cac-cong-ty-ai-thu-nghiem-co-che-ngat-khan-cap-cho-tac-nhan-tu-dong",
@@ -2054,7 +2054,7 @@ window.TRAM_BLOG = {
     "Agent Governance",
     "Security"
    ],
-   "cover": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1563986768609-322da13575f3.webp"
   },
   {
    "slug": "chatgpt-financial-services-kien-truc-ai-agent-ngan-hang-bao-mat",
@@ -2072,7 +2072,7 @@ window.TRAM_BLOG = {
     "MCP Server",
     "SEC Compliance"
    ],
-   "cover": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1611974789855-9c2a0a7236a3.webp"
   },
   {
    "slug": "ai-lip-sync-dong-bo-khau-hinh-video-da-ngon-ngu-chuyen-nghiep",
@@ -2090,7 +2090,7 @@ window.TRAM_BLOG = {
     "Computer Vision",
     "FFmpeg"
    ],
-   "cover": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1478720568477-152d9b164e26.webp"
   },
   {
    "slug": "kien-truc-claude-workspace-to-chuc-thu-muc-quan-tri-ngu-canh",
@@ -2108,7 +2108,7 @@ window.TRAM_BLOG = {
     "Second Brain",
     "System Architecture"
    ],
-   "cover": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1497366216548-37526070297c.webp"
   },
   {
    "slug": "adobe-dua-generative-media-vao-timeline-premiere",
@@ -2126,7 +2126,7 @@ window.TRAM_BLOG = {
     "Video Post-Production",
     "Object Removal"
    ],
-   "cover": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1574717024653-61fd2cf4d44d.webp"
   },
   {
    "slug": "chatgpt-images-sketch-ket-hop-phac-thao-master-prompt",
@@ -2144,7 +2144,7 @@ window.TRAM_BLOG = {
     "Spatial Conditioning",
     "OpenAI"
    ],
-   "cover": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1579783900882-c0d3dad7b119.webp"
   },
   {
    "slug": "gpt-6-astra-computer-use-10-quy-trinh-tu-dong-hoa-van-phong",
@@ -2162,7 +2162,7 @@ window.TRAM_BLOG = {
     "RPA",
     "Workflow Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1460925895917-afdab827c52f.webp"
   },
   {
    "slug": "4-cap-do-dung-gemini-spark",
@@ -2180,7 +2180,7 @@ window.TRAM_BLOG = {
     "Low Latency",
     "Google DeepMind"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "codex-tu-dong-hoa-don-email",
@@ -2198,7 +2198,7 @@ window.TRAM_BLOG = {
     "Email Automation",
     "Productivity"
    ],
-   "cover": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1596526131083-e8c633c948d2.webp"
   },
   {
    "slug": "claude-skills-tu-dong-hoa-slide-infographic",
@@ -2216,7 +2216,7 @@ window.TRAM_BLOG = {
     "Brand Guidelines",
     "Design Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1542744094-3a31f272c490?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1542744094-3a31f272c490.webp"
   },
   {
    "slug": "lam-chu-gemini-spark",
@@ -2234,7 +2234,7 @@ window.TRAM_BLOG = {
     "Node.js",
     "AI Architecture"
    ],
-   "cover": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1550751827-4bd374c3f58b.webp"
   },
   {
    "slug": "7-cach-dung-claude-cowork",
@@ -2252,7 +2252,7 @@ window.TRAM_BLOG = {
     "Agile Sprint",
     "Enterprise AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1522071820081-009f0129c71c.webp"
   },
   {
    "slug": "claude-design-quy-trinh-tao-slide",
@@ -2270,7 +2270,7 @@ window.TRAM_BLOG = {
     "Design System",
     "Presentation"
    ],
-   "cover": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1557804506-669a67965ba0.webp"
   },
   {
    "slug": "claude-cua-tri-thong-minh-hon",
@@ -2288,7 +2288,7 @@ window.TRAM_BLOG = {
     "Custom Instructions",
     "Anthropic"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "video-hoat-hinh-tieng-anh-voi-3-buoc",
@@ -2306,7 +2306,7 @@ window.TRAM_BLOG = {
     "CapCut",
     "YouTube Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1534447677768-be436bb09401.webp"
   },
   {
    "slug": "6-cau-prompt-nang-tam-hieu-suat-cong-viec",
@@ -2324,7 +2324,7 @@ window.TRAM_BLOG = {
     "Automation Skills",
     "Few-Shot"
    ],
-   "cover": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1498050108023-c5249f4df085.webp"
   },
   {
    "slug": "ai-center-of-excellence-he-dieu-hanh-ai",
@@ -2341,7 +2341,7 @@ window.TRAM_BLOG = {
     "Operational Framework",
     "AI Strategy"
    ],
-   "cover": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1552664730-d307ca884978.webp"
   },
   {
    "slug": "ai-giai-ma-kimi3-inkling",
@@ -2359,7 +2359,7 @@ window.TRAM_BLOG = {
     "Local LLM",
     "Quantization"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "3-tac-vu-nang-cao-voi-codex",
@@ -2377,7 +2377,7 @@ window.TRAM_BLOG = {
     "Operations",
     "Zero Hallucination"
    ],
-   "cover": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1460925895917-afdab827c52f.webp"
   },
   {
    "slug": "anthropic-cach-viet-prompt-hieu-qua-cho-claude",
@@ -2395,7 +2395,7 @@ window.TRAM_BLOG = {
     "Prompt Engineering",
     "Claude Sonnet 5"
    ],
-   "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1516321318423-f06f85e504b3.webp"
   },
   {
    "slug": "google-ra-mat-gemini-gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber",
@@ -2413,7 +2413,7 @@ window.TRAM_BLOG = {
     "Cybersecurity",
     "Low Latency"
    ],
-   "cover": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1550751827-4bd374c3f58b.webp"
   },
   {
    "slug": "x10-suc-manh-chatgpt-work-voi-plugins",
@@ -2431,7 +2431,7 @@ window.TRAM_BLOG = {
     "Salesforce",
     "Jira Integration"
    ],
-   "cover": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1454165804606-c3d57bc86b40.webp"
   },
   {
    "slug": "dung-storyboard-studio-tao-video-ai",
@@ -2449,7 +2449,7 @@ window.TRAM_BLOG = {
     "Runway Gen-3",
     "Kling AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1485846234645-a62644f84728.webp"
   },
   {
    "slug": "tu-dong-hoa-len-lich-video-voi-codex",
@@ -2467,7 +2467,7 @@ window.TRAM_BLOG = {
     "Shorts Automation",
     "FFmpeg"
    ],
-   "cover": "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=900&auto=format&fit=crop&q=70"
+   "cover": ""
   },
   {
    "slug": "openai-cap-nhat-chatgpt-work",
@@ -2485,7 +2485,7 @@ window.TRAM_BLOG = {
     "Team Skills",
     "Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1497215728101-856f4ea42174.webp"
   },
   {
    "slug": "codex-la-gi-khac-gi-chatgpt",
@@ -2503,7 +2503,7 @@ window.TRAM_BLOG = {
     "Self-Healing",
     "Developer Tools"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "khai-thac-het-tinh-nang-cua-project-codex",
@@ -2521,7 +2521,7 @@ window.TRAM_BLOG = {
     "ADR",
     "System Architecture"
    ],
-   "cover": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1499750310107-5fef28a66643.webp"
   },
   {
    "slug": "tao-video-short-tren-notebooklm",
@@ -2539,7 +2539,7 @@ window.TRAM_BLOG = {
     "Research Tools",
     "Audio Overview"
    ],
-   "cover": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1434030216411-0b793f4b4173.webp"
   },
   {
    "slug": "quy-trinh-4-buoc-de-tao-tvc-bang-ai",
@@ -2557,7 +2557,7 @@ window.TRAM_BLOG = {
     "Suno v6",
     "ElevenLabs"
    ],
-   "cover": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1478720568477-152d9b164e26.webp"
   },
   {
    "slug": "codex-khong-chi-de-code",
@@ -2575,7 +2575,7 @@ window.TRAM_BLOG = {
     "Office Automation",
     "Python Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1486312338219-ce68d2c6f44d.webp"
   },
   {
    "slug": "1-gio-tao-tvc-voi-ai",
@@ -2594,7 +2594,7 @@ window.TRAM_BLOG = {
     "CapCut",
     "Product Video"
    ],
-   "cover": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1492691527719-9d1e07e534b4.webp"
   },
   {
    "slug": "kimi-ai",
@@ -2612,7 +2612,7 @@ window.TRAM_BLOG = {
     "AI Skills",
     "Context Window"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "khi-ai-copilot-tro-thanh-tro-ly-chien-luoc",
@@ -2629,7 +2629,7 @@ window.TRAM_BLOG = {
     "Semantic Layer",
     "Decision Intelligence"
    ],
-   "cover": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1460925895917-afdab827c52f.webp"
   },
   {
    "slug": "5-skill-ai-vang-dan-van-phong",
@@ -2645,7 +2645,7 @@ window.TRAM_BLOG = {
     "AI Skills",
     "Tự động hoá"
    ],
-   "cover": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1497215728101-856f4ea42174.webp"
   },
   {
    "slug": "nen-tang-xay-dung-ai-agent",
@@ -2663,7 +2663,7 @@ window.TRAM_BLOG = {
     "Safety Guardrails",
     "Planning Engine"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "google-notebooklm-la-gi-tinh-nang-va-cach-dung",
@@ -2681,7 +2681,7 @@ window.TRAM_BLOG = {
     "Study Guide",
     "AI Podcast"
    ],
-   "cover": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1517842645767-c639042777db.webp"
   },
   {
    "slug": "thiet-ke-portfolio-bang-codex",
@@ -2699,7 +2699,7 @@ window.TRAM_BLOG = {
     "Anti-Slop Design",
     "Vercel Deploy"
    ],
-   "cover": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1507238691740-187a5b1d37b8.webp"
   },
   {
    "slug": "cach-cai-skill-vao-claude",
@@ -2715,7 +2715,7 @@ window.TRAM_BLOG = {
     "SKILL.md",
     "Hướng dẫn kỹ thuật"
    ],
-   "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1555066931-4365d14bab8c.webp"
   },
   {
    "slug": "skill-ai-la-gi",
@@ -2730,7 +2730,7 @@ window.TRAM_BLOG = {
     "Xu hướng 2026",
     "Agentic AI"
    ],
-   "cover": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1618005182384-a83a8bd57fbe.webp"
   },
   {
    "slug": "ai-agent-cho-nguoi-moi-bat-dau",
@@ -2748,7 +2748,7 @@ window.TRAM_BLOG = {
     "Python AI",
     "Chatbot vs Agent"
    ],
-   "cover": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1485827404703-89b55fcc595e.webp"
   },
   {
    "slug": "tao-video-ai-cho-nguoi-moi",
@@ -2766,7 +2766,7 @@ window.TRAM_BLOG = {
     "Image-to-Video",
     "CapCut Hậu Kỳ"
    ],
-   "cover": "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=900&auto=format&fit=crop&q=70"
+   "cover": ""
   },
   {
    "slug": "giai-ma-claude-fable-5-va-mythos-5",
@@ -2784,7 +2784,7 @@ window.TRAM_BLOG = {
     "Formal Verification",
     "LLM Benchmarks"
    ],
-   "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1516321318423-f06f85e504b3.webp"
   },
   {
    "slug": "prompt-ban-hang-hieu-qua",
@@ -2799,7 +2799,7 @@ window.TRAM_BLOG = {
     "Tâm lý khách hàng",
     "Copywriting"
    ],
-   "cover": "https://images.unsplash.com/photo-1556742044-3c52d6e88c62?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1556742044-3c52d6e88c62.webp"
   },
   {
    "slug": "claude-for-creative-work",
@@ -2817,7 +2817,7 @@ window.TRAM_BLOG = {
     "Design Pipeline",
     "Creative Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1558655146-d09347e92766?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1558655146-d09347e92766.webp"
   },
   {
    "slug": "cap-nhat-google-workspace-2026",
@@ -2835,7 +2835,7 @@ window.TRAM_BLOG = {
     "Google Meet Notes",
     "Google Vids"
    ],
-   "cover": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1522071820081-009f0129c71c.webp"
   },
   {
    "slug": "3-buoc-tao-nhac-voi-flow-music",
@@ -2853,7 +2853,7 @@ window.TRAM_BLOG = {
     "YouTube Shorts Music",
     "Sound Design"
    ],
-   "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1511671782779-c97d3d27a1d4.webp"
   },
   {
    "slug": "gemini-omni-la-gi",
@@ -2871,7 +2871,7 @@ window.TRAM_BLOG = {
     "Google DeepMind",
     "Interactive Media"
    ],
-   "cover": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1574717024653-61fd2cf4d44d.webp"
   },
   {
    "slug": "3-quy-trinh-tu-dong-hoa-voi-claude",
@@ -2889,7 +2889,7 @@ window.TRAM_BLOG = {
     "Asana Integration",
     "n8n Workflow"
    ],
-   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1518770660439-4636190af475.webp"
   },
   {
    "slug": "codex-cho-nguoi-moi",
@@ -2907,7 +2907,7 @@ window.TRAM_BLOG = {
     "Pareto 80/20",
     "Automation"
    ],
-   "cover": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=900&auto=format&fit=crop&q=70"
+   "cover": "assets/blog/covers/photo-1526374965328-7f61d4dc18c5.webp"
   }
  ]
 };

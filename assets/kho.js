@@ -56,7 +56,7 @@
   function message(text) { return '<div class="wrap"><p class="kho-loading">' + text + "</p></div>"; }
   function cover(src, fallback, cls) {
     return '<span class="kho-cover ' + cls + '"><span class="ph" aria-hidden="true">' + esc(fallback) + "</span>" +
-      '<img src="' + esc(src) + '" alt="" loading="lazy">';
+      (src ? '<img src="' + esc(src) + '" alt="" loading="lazy">' : "");
   }
 
   /* ---------- Markdown: đủ cho các bài trong assets/blog ---------- */
@@ -285,7 +285,7 @@
       '<div class="rv-badges"><span class="rv-badge-o">' + esc(groupName(data, p.group)) + "</span></div>" +
       '<h2 class="rv-title">' + esc(p.title) + '</h2><p class="rv-meta"><span>' + esc(p.author) + "</span><span>" + viDate(p.date) + "</span><span>" + p.minutes + " phút đọc</span></p>" +
       '<p class="rv-lead">' + esc(p.excerpt) + '</p><div class="rv-layout"><div>' +
-      '<img class="kho-post-cover" src="' + esc(p.cover) + '" alt="">' +
+      (p.cover ? '<img class="kho-post-cover" src="' + esc(p.cover) + '" alt="">' : "") +
       '<article class="kho-article"><p>Đang tải bài viết...</p></article></div><aside class="rv-side"></aside></div>' + related("blog", data, p) + "</div>";
     fetch("assets/blog/" + p.slug + ".md").then(function (r) {
       if (!r.ok) throw new Error(r.status);

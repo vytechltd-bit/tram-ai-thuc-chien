@@ -12,15 +12,17 @@ Kết quả:
     assets/blog-data.js          danh sách bài viết
     assets/blog/<slug>.md        nội dung từng bài, chỉ tải khi người đọc mở bài
     assets/blog/media/           ảnh trong bài
-
-Ảnh bìa bài viết: nếu có assets/blog/covers/<mã ảnh>.webp thì dùng ảnh đó, không thì dùng link gốc.
+    assets/blog/covers/          ảnh Unsplash, tải về một lần rồi dùng lại
 
 Cần Pillow để thu nhỏ ảnh: pip install pillow
 """
+import io
 import json
 import re
 import shutil
 import sys
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 from PIL import Image
@@ -109,6 +111,8 @@ def import_skills(source):
 
 def fix_link(match, skills, posts):
     label, url = match.group(1), match.group(2)
+    if url.startswith("https://images.unsplash.com/"):
+        return f"[{label}]({local_image(url)})"
     if not url.startswith("/"):
         return match.group(0)
     if url.startswith("/media/"):
@@ -141,13 +145,27 @@ def convert_post(raw, skills, posts):
     ) + "\n"
 
 
+def local_image(url):
+    """Lưu ảnh Unsplash vào assets/blog/covers để trang không phụ thuộc máy chủ ngoài."""
+    name = re.search(r"/(photo-[\w-]+)", url).group(1)
+    path = ASSETS / "blog/covers" / f"{name}.webp"
+    if not path.exists():
+        request = f"https://images.unsplash.com/{name}?w=900&fm=jpg&fit=max&q=80"
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                image = Image.open(io.BytesIO(response.read())).convert("RGB")
+        except urllib.error.HTTPError as error:
+            print(f"Không tải được ảnh {name}: {error}")
+            return ""
+        image.thumbnail((900, 900))
+        image.save(path, quality=72, method=6)
+    return f"assets/blog/covers/{name}.webp"
+
+
 def cover_url(url):
     if url.startswith("/media/"):
         return "assets/blog/media/" + url.rsplit("/", 1)[-1]
-    photo = re.search(r"/(photo-[\w-]+)", url)
-    if photo and (ASSETS / "blog/covers" / f"{photo.group(1)}.webp").exists():
-        return f"assets/blog/covers/{photo.group(1)}.webp"
-    return re.sub(r"\?.*$", "?w=900&auto=format&fit=crop&q=70", url)
+    return local_image(url)
 
 
 def author_name(name):
@@ -162,6 +180,7 @@ def import_blog(source, skills):
     slugs = {p["slug"] for p in raw_posts}
     out = ASSETS / "blog"
     (out / "media").mkdir(parents=True, exist_ok=True)
+    (out / "covers").mkdir(exist_ok=True)
     for old in out.glob("*.md"):
         old.unlink()
     items = []

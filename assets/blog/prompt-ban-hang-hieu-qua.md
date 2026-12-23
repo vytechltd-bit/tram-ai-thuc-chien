@@ -48,7 +48,7 @@ Khách hàng Việt Nam **mua hàng bằng cảm xúc nhưng lại dùng lý tr�
 
 Nếu bài viết toàn cảm xúc bay bổng, khách sẽ thấy thiếu tin cậy; ngược lại, nếu toàn thông số kỹ thuật khô khan (*"Inox 316, lớp chân không 3 lớp, nắp PP..."*), khách sẽ thấy nhức đầu và lướt qua.
 
-![Tối ưu hóa trải nghiệm mua sắm và chuyển đổi đơn hàng trực tuyến](https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=1200&auto=format&fit=crop&q=80)
+![Tối ưu hóa trải nghiệm mua sắm và chuyển đổi đơn hàng trực tuyến](assets/blog/covers/photo-1556742502-ec7c0e9f34b1.webp)
 
 Hãy cấu trúc prompt yêu cầu AI phân bổ theo tỷ lệ vàng **70% Lợi ích đời sống + 30% Bằng chứng kỹ thuật**:
 
@@ -79,7 +79,7 @@ Thay vì giảm giá trực tiếp làm giảm giá trị thương hiệu, chi�
 
 Tiếng Anh chỉ có "You - I", nhưng tiếng Việt có cả một hệ thống đại từ xưng hô mang nặng tính cảm xúc xã hội. Một bài viết bán hàng xưng *"Chúng tôi - Quý khách"* sẽ tạo cảm giác xa cách, quan liêu; trong khi xưng *"Mình - Bạn"* hoặc *"Em - Chị"* lại mang đến sự ấm áp, tin cậy.
 
-![Khai thác đòn bẩy tâm lý: Miễn phí vận chuyển và quà tặng độc quyền](https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=1200&auto=format&fit=crop&q=80)
+![Khai thác đòn bẩy tâm lý: Miễn phí vận chuyển và quà tặng độc quyền](assets/blog/covers/photo-1534452203293-494d7ddbf7e0.webp)
 
 Khi ra lệnh cho AI, luôn chỉ định rõ cặp đại từ xưng hô phù hợp:
 
