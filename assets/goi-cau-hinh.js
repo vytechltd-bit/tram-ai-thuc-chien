@@ -2,7 +2,7 @@
    Giá trị null hiện thành ô "chờ chốt". Khi gia hoặc thoiHan còn null, trang chưa nhận thanh toán. */
 (function (goc) {
   var GOI = {
-    ten: null,       // ví dụ "Gói Trạm AI Trọn Bộ"
+    ten: "Kho Skill Thực Chiến",
     gia: 999000,     // số tiền đồng
     thoiHan: "Dùng vĩnh viễn", // chữ hiển thị
     soNgay: null,    // số ngày mã còn hạn, ví dụ 365; null là không hết hạn

@@ -5,7 +5,7 @@ Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Fu
 ## Cài đặt
 1. Chạy `001_ma_truy_cap.sql` rồi `002_don_hang.sql` trong SQL Editor của Supabase.
    Đã chạy ngày 2026-12-23 trên dự án `kol-ai-skill-world`, dùng chung với agentskillsvn.
-2. Bucket **private** tên `tram-goi` đã tạo. Đưa file vào theo đường dẫn `skills/<slug>.zip` và `tram-tron-bo.zip`.
+2. Bucket **private** tên `tram-goi` đã tạo. Đưa file vào theo đường dẫn `skills/<slug>.zip` và `kho-skill-thuc-chien.zip`.
 3. Đặt biến môi trường trên Vercel, không ghi vào repo vì repo công khai:
    - `SUPABASE_URL`
    - `SUPABASE_SERVICE_ROLE_KEY`
