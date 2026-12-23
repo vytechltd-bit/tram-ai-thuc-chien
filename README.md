@@ -81,15 +81,24 @@ không ghi cứng.
 
 ## Cập nhật skill và bài blog
 
-Dữ liệu lấy từ repo `agentskills-vn-baseline`. Khi bên đó có skill hoặc bài mới, chạy:
+Trang sản phẩm của từng skill, agent nằm ở `tools/skills/<slug>.json`. Nhóm việc và thứ tự hiển thị
+nằm ở `tools/skills/_danh-muc.json`, ảnh bìa ở `assets/skills/<slug>.webp`. Sửa xong thì chạy:
+
+```bash
+python3 tools/build_skills.py
+```
+
+Lệnh này báo lỗi nếu thiếu mục, rồi ghi đè `skills-data.js`. Các bước cài chung cho từng công cụ AI
+nằm trong `kho.js`. Repo này công khai nên không đưa nội dung skill hay link tải vào đây.
+
+Bài blog lấy từ repo `agentskills-vn-baseline`. Khi bên đó có bài mới, chạy:
 
 ```bash
 pip install pillow
 python3 tools/import_agentskills.py ../agentskills-vn-baseline
 ```
 
-Lệnh này ghi đè `skills-data.js`, `blog-data.js` và các file `blog/*.md`. Nội dung skill, link tải
-và giá bán không được chép sang vì repo này công khai.
+Lệnh này ghi đè `blog-data.js` và các file `blog/*.md`.
 
 ## Lưu ý về dữ liệu nhạy cảm
 

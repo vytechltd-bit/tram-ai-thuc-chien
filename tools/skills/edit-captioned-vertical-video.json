@@ -1,0 +1,112 @@
+{
+ "slug": "edit-captioned-vertical-video",
+ "name": "edit-captioned-vertical-video",
+ "title": "Dựng Video Dọc Có Chữ, Nhạc, Logo",
+ "kind": "skill",
+ "groups": [
+  "video-edit"
+ ],
+ "short": "Đưa video, nhạc và đoạn chữ của bạn, nhận video dọc MP4 1080x1920 có chữ cố định và logo.",
+ "intro": [
+  "Bạn đã có cảnh quay, bài nhạc và đoạn chữ muốn đưa lên hình, chỉ thiếu người dựng. Skill cắt video về khung 9:16, làm tối nền cho dễ đọc, xếp tiêu đề và nội dung lên trên, thêm nhạc rồi xuất MP4.",
+  "Sau khi dựng, skill xem ba khung hình ở 25%, 50%, 75% thời lượng. Chữ tràn, logo che mặt hay nền quá sáng thì tự chỉnh rồi xuất lại. Skill chỉ lo khâu dựng. Cần học kênh mẫu và đặt lịch fanpage thì chọn “Làm Reel Facebook, Có Sẵn Bộ Script”."
+ ],
+ "input": [
+  "Một hoặc nhiều video gốc",
+  "File nhạc bạn có quyền dùng",
+  "Tiêu đề, nội dung và các từ cần tô màu",
+  "Logo nền trong suốt nếu muốn"
+ ],
+ "output": [
+  "Video MP4 1080x1920, 30 fps, mặc định 20 giây",
+  "Ba ảnh xem trước để duyệt nhanh",
+  "File chữ .ass để chỉnh lại khi cần"
+ ],
+ "features": [
+  {
+   "t": "Đưa chữ lên hình",
+   "d": "Tiêu đề lớn, nội dung nhỏ hơn, hiện cùng lúc suốt video, giữ đúng từng chữ bạn đã duyệt."
+  },
+  {
+   "t": "Tô màu từ khóa",
+   "d": "Chữ trắng, cụm từ bạn chọn chuyển vàng chanh, đổi được mã màu trong file cấu hình."
+  },
+  {
+   "t": "Làm chậm và làm tối nền",
+   "d": "Mặc định chạy nửa tốc độ, mờ và tối nhẹ, cảnh 10 giây kéo thành 20 giây."
+  },
+  {
+   "t": "Cắt khung dọc không méo",
+   "d": "Phóng video cho kín khung 9:16 rồi cắt phần thừa, hình không bị kéo giãn."
+  },
+  {
+   "t": "Sửa đúng chỗ bạn nói",
+   "d": "Đổi cỡ chữ, nhạc, logo hay độ tối thì chỉ phần đó thay đổi, các phần khác giữ như bản trước."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa tư liệu",
+   "d": "Gửi đường dẫn video, nhạc, logo và dán đoạn chữ cần hiện."
+  },
+  {
+   "t": "Nói kiểu trình bày",
+   "d": "Cho biết từ cần tô màu, thời lượng, độ nhanh chậm. Không nói thì dùng kiểu mặc định."
+  },
+  {
+   "t": "Xem bản dựng",
+   "d": "Mở video và ảnh xem trước, nhắn phần cần đổi để AI xuất lại."
+  }
+ ],
+ "need": [
+  {
+   "t": "FFmpeg và FFprobe",
+   "d": "Bộ phần mềm miễn phí để dựng video, cài một lần."
+  },
+  {
+   "t": "Python 3.10 trở lên",
+   "d": "Miễn phí, dùng để chạy script dựng kèm skill."
+  },
+  {
+   "t": "Một file nhạc",
+   "d": "Script cần có nhạc mới chạy. Muốn video im lặng thì để âm lượng nhạc bằng 0."
+  },
+  {
+   "t": "Font có dấu tiếng Việt",
+   "d": "Mặc định là Arial, có sẵn trên Windows và macOS. Muốn font khác thì cài vào máy trước."
+  }
+ ],
+ "setup": [
+  "Nói với AI: “Cài FFmpeg và Python cho skill dựng video dọc”, bấm đồng ý khi máy hỏi quyền."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Bản Claude trên web không chạy được phần mềm dựng trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Dựng video dọc từ D:\\quay\\quan-ca-phe.mp4, nhạc nen.mp3, giữ nguyên đoạn chữ này: [dán nội dung].",
+  "Làm 5 video dọc từ 5 clip trong thư mục này, mỗi clip một đoạn chữ trong file noi-dung.txt.",
+  "Sửa video vừa rồi: chữ to hơn, nền tối hơn, dời logo xuống dưới, còn lại giữ nguyên."
+ ],
+ "limits": [
+  "Chữ đứng yên cả video. Skill không tự nghe lời nói để tạo phụ đề chạy theo.",
+  "Script bỏ tiếng gốc và chỉ dùng nhạc, không hợp video có người nói.",
+  "Đoạn chữ dài phải giảm cỡ, trên điện thoại sẽ khó đọc.",
+  "Skill không viết chiến lược kênh và không đăng bài."
+ ],
+ "audience": [
+  "Người làm video trích dẫn, mẹo ngắn",
+  "Shop cần video dọc có chữ từ clip quay sẵn",
+  "Editor phải ra nhiều video cùng một kiểu"
+ ],
+ "tags": [
+  "video dọc",
+  "chèn chữ vào video",
+  "video 9:16",
+  "chèn logo",
+  "reel",
+  "tiktok"
+ ]
+}

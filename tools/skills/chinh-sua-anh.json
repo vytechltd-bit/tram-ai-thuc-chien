@@ -1,0 +1,115 @@
+{
+ "slug": "chinh-sua-anh",
+ "name": "chinh-sua-anh",
+ "title": "Làm Nét, Làm Đẹp Ảnh Chân Dung",
+ "kind": "skill",
+ "groups": [
+  "image"
+ ],
+ "short": "Làm nét ảnh mờ, phục hồi khuôn mặt, cân màu và làm mịn da ngay trên máy, xuất file JPG hoặc PNG mới.",
+ "intro": [
+  "Tấm chân dung cũ bị mờ, ảnh điện thoại thiếu sáng, da xỉn màu mà bạn vẫn muốn dùng làm ảnh đại diện. Skill làm nét toàn ảnh, phục hồi khuôn mặt, cân sáng màu, rồi làm mịn và sáng da ở mức vừa.",
+  "Các bước chạy bằng công cụ mã nguồn mở Real-ESRGAN và CodeFormer trên máy bạn, không tính tiền theo ảnh. Mức phục hồi mặt mặc định nghiêng về giữ đúng người thật. Bạn chỉnh được độ mịn da, độ sáng da, hoặc tắt cả hai để giữ da tự nhiên."
+ ],
+ "input": [
+  "Ảnh JPG hoặc PNG, định dạng khác sẽ được chuyển trước",
+  "Yêu cầu riêng: giữ da tự nhiên, làm sáng da, mờ nền"
+ ],
+ "output": [
+  "Ảnh JPG hoặc PNG đã làm nét, cân sáng màu",
+  "Số điểm ảnh lớn hơn ảnh gốc",
+  "File mới nằm riêng, ảnh gốc giữ nguyên"
+ ],
+ "features": [
+  {
+   "t": "Làm nét toàn ảnh",
+   "d": "Real-ESRGAN phóng ảnh và làm rõ chi tiết. Ảnh lớn được chia thành từng ô để card đồ họa ít bộ nhớ vẫn chạy được."
+  },
+  {
+   "t": "Phục hồi khuôn mặt mờ",
+   "d": "CodeFormer dựng lại mắt, môi và đường nét, ở mức can thiệp vừa phải để hạn chế lệch mặt so với người thật."
+  },
+  {
+   "t": "Cân sáng và màu",
+   "d": "Kéo lại tương phản cho ảnh bệt màu và tăng nhẹ độ tươi, áp dụng được cho cả ảnh không có người."
+  },
+  {
+   "t": "Mịn và sáng da",
+   "d": "Hai mức chỉnh riêng cho độ mịn và độ sáng. Mặc định ở khoảng giữa, đặt về 0 nếu bạn muốn giữ nguyên da."
+  },
+  {
+   "t": "Làm mờ nền khi cần",
+   "d": "Tách người khỏi nền rồi chỉ làm mờ phần nền. Bước này dùng thêm skill Xóa Nền Ảnh."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa ảnh",
+   "d": "Gửi đường dẫn ảnh và nói mục đích dùng: ảnh đại diện, hồ sơ hay ảnh kỷ niệm."
+  },
+  {
+   "t": "Xem bản đầu",
+   "d": "So khuôn mặt với ảnh gốc ở mức phóng 100%, nhất là mắt, răng và tóc."
+  },
+  {
+   "t": "Chỉnh theo ý bạn",
+   "d": "Yêu cầu giảm mịn da, bớt sáng hoặc phục hồi mặt mạnh hơn. Phục hồi càng mạnh thì mặt càng dễ khác người thật."
+  },
+  {
+   "t": "Chạy cả lô",
+   "d": "Với nhiều ảnh, bạn duyệt một tấm rồi AI làm tiếp số còn lại."
+  }
+ ],
+ "need": [
+  {
+   "t": "Máy Windows",
+   "d": "Lệnh cài đi kèm viết cho Windows. Máy Mac và Linux phải nhờ AI đổi lại lệnh."
+  },
+  {
+   "t": "Python 3.11 và Git",
+   "d": "Cả hai đều miễn phí, tải tại python.org và git-scm.com."
+  },
+  {
+   "t": "Vài GB ổ đĩa trống",
+   "d": "Dùng cho PyTorch, hai công cụ xử lý ảnh và các mô hình."
+  },
+  {
+   "t": "Nên có card NVIDIA",
+   "d": "Không có card vẫn chạy bằng CPU, thời gian chờ lâu hơn nhiều."
+  }
+ ],
+ "setup": [
+  "Cài Python 3.11 và Git.",
+  "Nói với AI: “Cài bộ công cụ cho skill chỉnh sửa ảnh”, kèm thông tin máy bạn có card NVIDIA hay không.",
+  "Cài thêm skill Xóa Nền Ảnh nếu bạn cần làm mờ nền."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Bản Claude trên web không chạy được bộ công cụ này vì nó nằm trên máy bạn.",
+ "prompts": [
+  "Làm nét ảnh D:\\anh\\chan-dung-cu.jpg, phục hồi khuôn mặt nhưng giữ đúng người thật.",
+  "Cân lại sáng màu ảnh D:\\anh\\ho-so.jpg để làm ảnh CV, giữ da tự nhiên, không làm mịn.",
+  "Làm nét ảnh món ăn D:\\quan\\pho-bo.png, ảnh không có người nên chỉ chỉnh nét và màu."
+ ],
+ "limits": [
+  "Khuôn mặt quá nhỏ hoặc mờ nặng có thể ra khác người thật, vì chi tiết mất đi phải do mô hình đoán lại.",
+  "Vùng nền có màu gần màu da có thể bị làm mịn và sáng theo.",
+  "Không thay trang phục, kiểu tóc hay bối cảnh."
+ ],
+ "audience": [
+  "Người cần cứu ảnh chân dung cũ",
+  "Người làm ảnh đại diện, ảnh CV",
+  "Shop chỉnh ảnh chụp bằng điện thoại",
+  "Tiệm ảnh nhận phục hồi ảnh"
+ ],
+ "tags": [
+  "làm nét ảnh",
+  "phục hồi ảnh cũ",
+  "làm đẹp khuôn mặt",
+  "mịn da",
+  "chỉnh màu ảnh"
+ ]
+}

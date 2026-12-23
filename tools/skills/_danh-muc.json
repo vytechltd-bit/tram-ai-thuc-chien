@@ -1,0 +1,68 @@
+{
+ "groups": [
+  {
+   "id": "video-edit",
+   "name": "Edit video"
+  },
+  {
+   "id": "youtube",
+   "name": "YouTube"
+  },
+  {
+   "id": "image",
+   "name": "Tạo và chỉnh sửa ảnh"
+  },
+  {
+   "id": "sales",
+   "name": "Marketing và bán hàng"
+  },
+  {
+   "id": "agent",
+   "name": "Tự động hóa"
+  },
+  {
+   "id": "edu",
+   "name": "Giáo dục và đào tạo"
+  }
+ ],
+ "order": [
+  "dieu-khien-notebooklm-tu-dong",
+  "thuong-hieu-ca-nhan",
+  "poster-san-pham",
+  "xoa-nen-anh",
+  "xoa-logo-anh",
+  "chinh-sua-anh",
+  "tang-chat-luong-4k",
+  "multishot",
+  "hoan-doi-nhan-vat",
+  "stickman-animation",
+  "skeleton-shorts-generator",
+  "mood-to-video-package",
+  "village-girls-giant-tech-story",
+  "viral-stickman-engine",
+  "dang-1-thoai-thumbnail",
+  "dang-2-hieu-ung-cao-cap",
+  "dang-3-huong-dan-toi-gian",
+  "dang-4-infographic-trang",
+  "cap-do-1-khung-don",
+  "cap-do-2-postcard-2-nguoi",
+  "multiclip-ghep-nhac-trend",
+  "multiclip-1-video-highlight",
+  "viral-facebook-reel-maker",
+  "edit-captioned-vertical-video",
+  "visual-secret-code-director",
+  "thu-vien-bieu-cam",
+  "youtube-thumbnail-strategist",
+  "veo3-lipsync-prompts",
+  "flow-tvc-director",
+  "edit-video-zoom",
+  "video-tu-dong-google-flow",
+  "subagent-cham-soc",
+  "subagent-nghien-cuu",
+  "seo-video-youtube",
+  "dang-bai-tu-dong-da-kenh",
+  "tao-video-viral",
+  "reel-facebook-viral",
+  "ke-chuyen-ban-hang"
+ ]
+}

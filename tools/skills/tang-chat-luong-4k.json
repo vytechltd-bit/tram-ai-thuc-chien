@@ -1,0 +1,104 @@
+{
+ "slug": "tang-chat-luong-4k",
+ "name": "tang-chat-luong-4k",
+ "title": "Tăng Chất Lượng Ảnh 4K",
+ "kind": "skill",
+ "groups": [
+  "image"
+ ],
+ "short": "Phóng ảnh nhỏ lên cỡ 4K hoặc cỡ in bằng Upscayl trên máy bạn, chọn mô hình theo từng loại ảnh.",
+ "intro": [
+  "Khách gửi tấm ảnh nhỏ nhưng bạn cần in poster A2, hoặc cần cạnh dài khoảng 3840 px để chiếu màn hình. Skill tính số điểm ảnh cần có, rồi chọn mô hình và hệ số phóng cho bạn chạy trong phần mềm Upscayl.",
+  "Ảnh in được tính từ kích thước giấy và DPI, ví dụ A2 ở 150 DPI cần khoảng 2480×3508 px. Skill chọn hệ số nhỏ nhất đủ dùng, vì phóng quá tay sẽ sinh chi tiết giả. Ảnh chụp, chân dung và tranh vẽ dùng mô hình khác nhau."
+ ],
+ "input": [
+  "Một ảnh hoặc thư mục ảnh",
+  "Mục đích dùng: màn hình, mạng xã hội hay in",
+  "Kích thước in và DPI nếu cần in"
+ ],
+ "output": [
+  "Ảnh đã phóng đến kích thước cần dùng",
+  "File mới trong thư mục riêng, ảnh gốc giữ nguyên"
+ ],
+ "features": [
+  {
+   "t": "Tính cỡ ảnh để in",
+   "d": "Bạn đưa số cm và DPI, skill đổi ra số điểm ảnh tối thiểu rồi chọn hệ số phóng tương ứng."
+  },
+  {
+   "t": "Chọn mô hình theo ảnh",
+   "d": "Có lựa chọn riêng cho 5 nhóm: ảnh chụp, chân dung, tranh vẽ, ảnh vốn khá nét và ảnh scan cũ."
+  },
+  {
+   "t": "Phóng cả thư mục",
+   "d": "Làm một tấm mẫu cho bạn duyệt, sau đó dùng chế độ Batch của Upscayl và đếm lại số file xuất ra."
+  },
+  {
+   "t": "Giảm da sáp, chữ méo",
+   "d": "Ảnh bị da sáp hoặc sinh sợi tóc giả thì đổi mô hình hoặc hạ xuống 2 lần rồi chạy lại."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Nói mục đích",
+   "d": "Gửi đường dẫn ảnh, cho biết dùng trên màn hình hay in, kèm khổ giấy nếu in."
+  },
+  {
+   "t": "Chạy trong Upscayl",
+   "d": "AI thao tác hộ nếu nền tảng điều khiển được màn hình. Trường hợp còn lại, bạn bấm theo từng bước AI hướng dẫn."
+  },
+  {
+   "t": "Xem ở mức 100%",
+   "d": "So mặt, tóc, chữ và hoa văn với ảnh gốc, rồi chọn giữ hoặc chạy lại với mức nhẹ hơn."
+  },
+  {
+   "t": "Chạy phần còn lại",
+   "d": "Với lô ảnh, duyệt xong tấm mẫu thì phóng cả thư mục."
+  }
+ ],
+ "need": [
+  {
+   "t": "Phần mềm Upscayl",
+   "d": "Miễn phí, tải tại upscayl.org. Skill viết theo bản 2.15.0 trên Windows."
+  },
+  {
+   "t": "Card đồ họa và driver mới",
+   "d": "Upscayl xử lý ảnh bằng card đồ họa. Card ít bộ nhớ thì giảm Tile Size, thời gian chạy sẽ lâu hơn."
+  }
+ ],
+ "setup": [
+  "Tải và cài Upscayl từ upscayl.org.",
+  "Mở Upscayl một lần để chắc ứng dụng chạy được. Nếu mở rồi tự tắt, cập nhật driver card đồ họa.",
+  "Nếu bạn cài Upscayl ở thư mục khác hoặc dùng máy Mac, báo cho AI vị trí ứng dụng."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Upscayl là ứng dụng bấm tay. AI chỉ bấm hộ được khi có quyền điều khiển màn hình, còn lại bạn làm theo hướng dẫn.",
+ "prompts": [
+  "Phóng ảnh D:\\in\\poster.jpg để in khổ A2 ở 150 DPI, tính giúp tôi cần bao nhiêu pixel.",
+  "Tăng chân dung D:\\anh\\me.jpg lên cạnh dài 3840 px, đừng để da bị như sáp.",
+  "Phóng toàn bộ tranh anime trong thư mục D:\\tranh lên 4 lần, làm thử một tấm trước."
+ ],
+ "limits": [
+  "Ảnh nguồn quá mờ thì phóng lên vẫn thiếu chi tiết, phần thêm vào do mô hình đoán.",
+  "Chữ trong ảnh có thể bị méo. Cần chính xác thì chèn lại chữ sau khi phóng.",
+  "Đủ số điểm ảnh chưa chắc in đẹp, còn tùy độ nét ảnh gốc và khoảng cách xem."
+ ],
+ "audience": [
+  "Người làm in ấn, bảng hiệu",
+  "Shop chỉ còn ảnh sản phẩm cỡ nhỏ",
+  "Họa sĩ cần phóng tranh số",
+  "Người làm video cần ảnh nền 4K"
+ ],
+ "tags": [
+  "tăng chất lượng ảnh",
+  "ảnh 4K",
+  "phóng to ảnh",
+  "upscale ảnh",
+  "ảnh in khổ lớn",
+  "Upscayl"
+ ]
+}

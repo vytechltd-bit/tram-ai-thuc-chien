@@ -1,0 +1,114 @@
+{
+ "slug": "stickman-animation",
+ "name": "stickman-animation",
+ "title": "Phim Tài Liệu Người Que",
+ "kind": "skill",
+ "groups": [
+  "youtube"
+ ],
+ "short": "Từ một chủ đề, nhận lời đọc và prompt ảnh người que cho từng câu, video dài từ 30 giây đến 15 phút.",
+ "intro": [
+  "Bạn muốn làm kênh kể chuyện lịch sử, sinh học, tâm lý bằng người que nhưng tắc ở khâu chọn đề tài và chia cảnh. Skill đưa 10 ý tưởng, bạn chọn một số và một mức độ dài, nó viết lời đọc rồi chia thành từng ảnh.",
+  "Điểm riêng là nhiều đồ họa giải thích: biểu đồ, bản đồ, dòng thời gian xen giữa cảnh nhân vật nền trắng. Có 5 mức độ dài, từ 15 ảnh cho short đến 365 ảnh cho video 15 phút. Cần thêm prompt chuyển động và nhân vật khóa ngoại hình thì chọn Video Người Que Kèm Prompt Chuyển Động."
+ ],
+ "input": [
+  "Một chủ đề có sẵn, hoặc để skill gợi ý 10 ý tưởng",
+  "Mức độ dài video, chọn A đến E"
+ ],
+ "output": [
+  "Lời đọc hoàn chỉnh, 90 đến 2.500 từ tùy mức độ dài",
+  "15 đến 365 prompt ảnh, mỗi prompt kèm câu đọc và số giây",
+  "Một prompt thumbnail",
+  "Mô tả video và hashtag"
+ ],
+ "features": [
+  {
+   "t": "Gợi ý 10 đề tài mỗi lượt",
+   "d": "Mỗi đề tài có tiêu đề, câu mở đầu và góc kể. Gõ MORE IDEAS để lấy 10 đề tài khác, không lặp ý cũ."
+  },
+  {
+   "t": "Viết lời đọc theo độ dài",
+   "d": "Câu trong 30 giây đầu không quá 12 từ, mở bằng chi tiết lạ, kết bằng một câu gợi suy nghĩ."
+  },
+  {
+   "t": "Chia ảnh khớp từng câu",
+   "d": "Lời đọc được cắt nguyên văn vào từng ảnh theo thứ tự, phần lớn ảnh dài 2 đến 4 giây."
+  },
+  {
+   "t": "Xen đồ họa giải thích",
+   "d": "Video từ 2 phút trở lên có ít nhất một ảnh biểu đồ, bản đồ hoặc dòng thời gian sau mỗi 3 đến 5 ảnh."
+  },
+  {
+   "t": "Tự chọn khung hình",
+   "d": "Video 30 đến 60 giây dùng khung dọc 9:16, các mức dài hơn dùng khung ngang 16:9."
+  },
+  {
+   "t": "Lọc prompt để dán hàng loạt",
+   "d": "Bỏ số thứ tự, lời đọc và số giây, chỉ giữ prompt, mỗi prompt một dòng để dán vào công cụ tạo ảnh."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa hoặc chọn chủ đề",
+   "d": "Gõ chủ đề của bạn, hoặc xin ý tưởng rồi trả lời bằng số từ 1 đến 10."
+  },
+  {
+   "t": "Chọn độ dài",
+   "d": "Skill hiện 5 mức A đến E kèm số ảnh, bạn trả lời một chữ cái."
+  },
+  {
+   "t": "Nhận trọn gói chữ",
+   "d": "Skill viết liền lời đọc, prompt ảnh, prompt thumbnail, mô tả và hashtag, không dừng hỏi thêm."
+  },
+  {
+   "t": "Tạo ảnh và dựng",
+   "d": "Bạn dán prompt vào công cụ tạo ảnh, thu giọng đọc, rồi ghép theo số giây ghi ở từng ảnh."
+  }
+ ],
+ "need": [
+  {
+   "t": "Công cụ tạo ảnh AI",
+   "d": "Dùng để biến prompt thành ảnh. Video 5 đến 6 phút cần 148 ảnh, nên xem trước hạn mức gói của bạn."
+  },
+  {
+   "t": "Giọng đọc",
+   "d": "Tự thu hoặc dùng công cụ đọc văn bản. Skill chỉ viết lời."
+  },
+  {
+   "t": "Phần mềm dựng video",
+   "d": "Dùng để ghép ảnh với giọng đọc và nhạc."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Trên Codex và Antigravity, bạn có thể nhờ AI vẽ ảnh từ prompt; trên Claude, bạn mang prompt sang công cụ tạo ảnh khác.",
+ "prompts": [
+  "Gợi ý cho tôi 10 ý tưởng video người que về lịch sử và cơ thể người.",
+  "Làm video người que về lý do con người ngủ mơ, độ dài A, lời đọc tiếng Việt.",
+  "Lọc danh sách prompt dưới đây, chỉ giữ phần prompt, mỗi prompt một dòng."
+ ],
+ "limits": [
+  "Skill xuất chữ và prompt. Tạo ảnh, làm ảnh chuyển động, thu giọng và dựng video là phần bạn làm.",
+  "Không có prompt chuyển động riêng cho từng ảnh.",
+  "Các mức 148 đến 365 ảnh rất dài, nên nhờ AI lưu ra file và làm theo từng đợt để khỏi bị cắt giữa chừng.",
+  "Số liệu, tên nhà nghiên cứu trong lời đọc cần được bạn xem lại trước khi đăng."
+ ],
+ "audience": [
+  "Người làm kênh YouTube kiến thức không lộ mặt",
+  "Người làm short lịch sử, khoa học, tâm lý",
+  "Giáo viên muốn có video minh họa bài giảng"
+ ],
+ "tags": [
+  "người que",
+  "stickman",
+  "video kiến thức",
+  "phim tài liệu",
+  "prompt ảnh",
+  "YouTube không lộ mặt"
+ ]
+}

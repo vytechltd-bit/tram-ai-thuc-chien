@@ -1,0 +1,123 @@
+{
+ "slug": "edit-video-zoom",
+ "name": "edit-video-zoom",
+ "title": "Cắt Buổi Zoom Thành Chuỗi Bài Giảng",
+ "kind": "skill",
+ "groups": [
+  "video-edit",
+  "edu"
+ ],
+ "short": "Đưa file ghi Zoom dài, nhận chuỗi video 16:9 chia theo chủ đề, có tiêu đề, mô tả và chương mục.",
+ "intro": [
+  "Bạn dạy qua Zoom hai tiếng, file ghi có đoạn chờ vào phòng, khoảng lặng, chuyện ngoài lề và tiếng ồn. Skill lọc ồn, chép lời thành chữ, đọc hết nội dung rồi chia buổi đó thành nhiều bài nối tiếp nhau.",
+  "Mặc định chia 5 phần. Nội dung không tách đẹp thành 5 thì AI hỏi bạn trước khi đổi số phần. Skill cắt tối đa 30% thời lượng, bỏ trọn câu và giữ lại tiếng cười, câu chuyện thật của lớp để bài giảng còn không khí."
+ ],
+ "input": [
+  "Một file video ghi buổi Zoom, webinar hoặc coaching",
+  "Số phần mong muốn nếu khác 5",
+  "Tên khóa học, logo nếu muốn có đoạn mở đầu"
+ ],
+ "output": [
+  "Chuỗi video MP4 1920x1080, mặc định 5 phần",
+  "File tiêu đề, mô tả và mốc chương mục cho từng phần",
+  "Dàn ý cả buổi, kèm danh sách đoạn đã cắt và lý do",
+  "Bản tóm tắt chữ và 2-3 bài tập mỗi phần nếu bạn cần"
+ ],
+ "features": [
+  {
+   "t": "Làm sạch tiếng Zoom",
+   "d": "Giảm ồn nền, cân lại lúc nói gần và nói xa mic, đưa âm lượng về mức hợp với video online."
+  },
+  {
+   "t": "Chia bài theo chủ đề",
+   "d": "Điểm chia nằm ở câu chuyển ý, không chẻ đôi khái niệm, thời lượng các phần lệch nhau khoảng 20%."
+  },
+  {
+   "t": "Cắt đoạn thừa",
+   "d": "Bỏ đoạn chờ, thử mic, lặp ý, chuyện lạc đề và rút ngắn các khoảng lặng từ 2 giây trở lên."
+  },
+  {
+   "t": "Nối các phần thành khóa học",
+   "d": "Đầu mỗi phần nhắc lại một đoạn ngắn của phần trước bằng chính cảnh quay gốc, góc màn hình ghi số phần."
+  },
+  {
+   "t": "Viết mô tả và chương mục",
+   "d": "Mốc thời gian tính theo video đã cắt, dán vào mô tả YouTube là nhận thành chương."
+  },
+  {
+   "t": "Chỉnh màu webcam",
+   "d": "Tăng nhẹ tương phản, độ sáng, màu và độ nét để hình bớt xỉn."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa file Zoom",
+   "d": "Gửi đường dẫn video, tên khóa học và số phần bạn muốn."
+  },
+  {
+   "t": "Chốt cách chia",
+   "d": "AI lập dàn ý, hỏi lại bạn nếu nội dung không hợp với số phần đã định."
+  },
+  {
+   "t": "Chọn phần thêm",
+   "d": "Trả lời có cần phụ đề, nhạc nền, bản tóm tắt và bài tập hay không."
+  },
+  {
+   "t": "Nhận chuỗi video",
+   "d": "Mở thư mục output, nghe lại các mối nối rồi đăng kèm tiêu đề và mô tả."
+  }
+ ],
+ "need": [
+  {
+   "t": "FFmpeg",
+   "d": "Phần mềm miễn phí để lọc tiếng, cắt và xuất video."
+  },
+  {
+   "t": "Python",
+   "d": "Miễn phí, dùng để chạy faster-whisper chép lời giảng ngay trên máy."
+  },
+  {
+   "t": "Ổ cứng còn trống",
+   "d": "Mỗi buổi tạo thêm một bản video đã lọc tiếng và các file thành phẩm."
+  },
+  {
+   "t": "Thời gian để máy chạy",
+   "d": "Không cần card đồ họa rời, nhưng máy chỉ có CPU sẽ chép lời và xuất video lâu hơn."
+  }
+ ],
+ "setup": [
+  "Nói với AI: “Cài FFmpeg, Python và faster-whisper cho skill cắt Zoom”, bấm đồng ý khi máy hỏi quyền.",
+  "Muốn canh khung theo khuôn mặt thì bảo AI cài thêm mediapipe và OpenCV."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Bản Claude trên web không chạy được phần mềm dựng trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Cắt buổi Zoom D:\\zoom\\dao-tao-sale.mp4 thành chuỗi khóa học 5 phần, tên chuỗi “Xử lý từ chối”.",
+  "Chia video webinar này thành nhiều video theo chủ đề tự nhiên, đề xuất số phần trước khi cắt.",
+  "Edit video Zoom buổi coaching này thành 3 phần, thêm bản tóm tắt chữ và bài tập cho học viên."
+ ],
+ "limits": [
+  "Skill làm video dài khung ngang. Muốn cắt short dọc thì cần skill khác.",
+  "Tên riêng, thuật ngữ và đoạn nhiều người nói chồng nhau có thể bị chép sai, bạn nên đọc lại tiêu đề và mô tả.",
+  "Tiếng rè hoặc mất tiếng do rớt mạng không cứu được, đoạn đó thường phải bỏ.",
+  "Skill xuất video hoàn chỉnh, không tạo file dự án CapCut hay Premiere."
+ ],
+ "audience": [
+  "Giảng viên dạy online qua Zoom",
+  "Coach muốn đóng gói buổi huấn luyện thành khóa học",
+  "Phòng đào tạo nội bộ của công ty",
+  "Đơn vị tổ chức webinar"
+ ],
+ "tags": [
+  "edit video zoom",
+  "cắt video zoom",
+  "webinar",
+  "khóa học online",
+  "cắt khoảng lặng",
+  "chương mục youtube"
+ ]
+}

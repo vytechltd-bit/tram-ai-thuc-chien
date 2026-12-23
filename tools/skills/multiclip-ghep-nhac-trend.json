@@ -1,0 +1,112 @@
+{
+ "slug": "multiclip-ghep-nhac-trend",
+ "name": "multiclip-ghep-nhac-trend",
+ "title": "Ghép Nhiều Clip Theo Nhịp Nhạc",
+ "kind": "skill",
+ "groups": [
+  "video-edit"
+ ],
+ "short": "Đưa vài chục clip rời và một bài nhạc, nhận một video MP4 có điểm chuyển cảnh rơi đúng nhịp.",
+ "intro": [
+  "Bạn quay hàng chục clip ngắn về món ăn, chuyến đi hay sản phẩm và muốn ghép thành một video theo bài nhạc đang hot. Bỏ clip và nhạc vào thư mục, skill dò nhịp bài hát, lấy đoạn đẹp trong từng clip rồi cắt khớp vào nhịp.",
+  "Skill đo cả độ mạnh nhẹ của bài nhạc để đặt clip ấn tượng nhất vào đoạn cao trào. Chọn skill này khi bạn đã có sẵn nhiều clip rời. Nếu chỉ có một video quay dài, dùng “Cắt Highlight Video Dài Theo Nhạc”, skill đó tự tìm cảnh giúp bạn."
+ ],
+ "input": [
+  "Các clip video rời, tối đa vài chục file",
+  "File nhạc bạn có quyền dùng",
+  "File màu .cube nếu bạn có bộ màu riêng"
+ ],
+ "output": [
+  "Một video MP4 ghép hoàn chỉnh, lưu trong thư mục output",
+  "Khung dọc 9:16 nếu bạn yêu cầu, kể cả khi clip gốc quay ngang",
+  "Nhạc đã trộn sẵn, giữ nhỏ tiếng gốc ở đoạn đáng nghe"
+ ],
+ "features": [
+  {
+   "t": "Cắt đúng nhịp nhạc",
+   "d": "Mỗi điểm chuyển clip đặt vào một mốc nhịp mạnh, clip cần dài hơn thì kéo qua nhiều nhịp."
+  },
+  {
+   "t": "Xếp clip theo cao trào",
+   "d": "Mở đầu nhẹ, đoạn giữa dồn dập, clip đẹp nhất rơi vào điệp khúc hoặc đoạn drop, sau đó hạ nhịp để kết."
+  },
+  {
+   "t": "Zoom giật theo nhịp",
+   "d": "Phóng khung hình khoảng 7% trong một phần tư giây ở các nhịp mạnh, rồi trả về cỡ cũ."
+  },
+  {
+   "t": "Phủ một tông màu",
+   "d": "Chọn một trong các kiểu Cinematic, Golden Hour, Noir, Teal & Orange, hoặc dùng file .cube của bạn cho cả video."
+  },
+  {
+   "t": "Chuyển ngang sang dọc",
+   "d": "Khung 9:16 di chuyển theo khuôn mặt trong clip quay ngang, nhân vật không bị cắt nửa người."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Gom clip và nhạc",
+   "d": "Bỏ clip vào thư mục input, bỏ file nhạc vào assets/music trong thư mục dự án."
+  },
+  {
+   "t": "Nói yêu cầu",
+   "d": "Cho biết khung ngang hay dọc, tông màu, có giữ tiếng gốc trong clip không."
+  },
+  {
+   "t": "Skill phân tích và dựng",
+   "d": "AI dò nhịp nhạc, xếp thứ tự clip, cắt ghép, chỉnh màu và trộn âm thanh."
+  },
+  {
+   "t": "Xem và sửa",
+   "d": "Mở file trong output, muốn đổi thứ tự clip hay bớt zoom thì nhắn để AI dựng lại."
+  }
+ ],
+ "need": [
+  {
+   "t": "FFmpeg",
+   "d": "Phần mềm miễn phí để cắt, ghép và xuất video."
+  },
+  {
+   "t": "Python 3.10 trở lên",
+   "d": "Miễn phí, dùng để dò nhịp nhạc và nhận diện khuôn mặt."
+  },
+  {
+   "t": "File nhạc của bạn",
+   "d": "Skill không tải hộ nhạc trend vì vướng bản quyền. Chưa có nhạc thì AI tìm bài miễn phí trên Pixabay."
+  }
+ ],
+ "setup": [
+  "Nói với AI: “Cài môi trường cho skill ghép clip theo nhạc”. AI dò máy rồi cài FFmpeg, Python và các thư viện còn thiếu.",
+  "Bấm đồng ý khi máy hỏi quyền cài phần mềm.",
+  "Muốn thêm chữ hoặc tiêu đề động trên video thì bảo AI cài thêm Node.js và skill hyperframes. Không cần chữ thì bỏ qua."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Bản Claude trên web không chạy được phần mềm dựng trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Ghép các clip trong thư mục input theo nhạc trong assets/music, xuất dọc 9:16 để đăng TikTok.",
+  "Làm video bán hàng nhiều cảnh theo nhạc hot từ 15 clip quay áo khoác này, tông màu ấm, ít zoom giật.",
+  "Làm video trend theo beat từ các clip đi Đà Lạt, tìm giúp tôi một bài nhạc miễn phí bản quyền."
+ ],
+ "limits": [
+  "Nhạc trend bạn phải tự có file và tự chịu trách nhiệm bản quyền khi đăng.",
+  "Bài nhạc nhịp mờ, ít trống thì điểm cắt khó rõ, nên chọn bài có tiết tấu dứt khoát.",
+  "Clip mờ, rung hoặc thiếu sáng vẫn giữ nguyên lỗi đó, skill chỉ chỉnh màu.",
+  "Skill hợp video chạy theo nhạc. Video nói chuyện cần giữ trọn câu thì không nên dùng."
+ ],
+ "audience": [
+  "Chủ shop quay nhiều clip sản phẩm ngắn",
+  "Người làm video du lịch, ẩm thực, thời trang",
+  "Editor cần bản dựng theo nhạc để sửa tiếp"
+ ],
+ "tags": [
+  "ghép clip theo nhạc",
+  "video theo beat",
+  "nhạc trend",
+  "montage",
+  "video TikTok"
+ ]
+}

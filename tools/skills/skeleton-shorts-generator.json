@@ -1,0 +1,113 @@
+{
+ "slug": "skeleton-shorts-generator",
+ "name": "skeleton-shorts-generator",
+ "title": "Short Bộ Xương Trong Suốt 60 Giây",
+ "kind": "skill",
+ "groups": [
+  "youtube"
+ ],
+ "short": "Chọn một ý tưởng, nhận đủ 12 prompt ảnh, 12 prompt chuyển động và lời đọc 60 giây cho short bộ xương.",
+ "intro": [
+  "Bạn thấy dạng short người trong suốt lộ xương, kiểu “Chuyện gì xảy ra nếu...”, và muốn làm kênh tương tự. Gõ “bắt đầu”, skill đưa ý tưởng tiếng Anh, bạn chọn một số là nhận cả bộ prompt và lời đọc.",
+  "Skill có sẵn 117 tiêu đề đã đăng trong ngách này để lấy cảm hứng và tránh trùng đề tài. Mỗi short gồm 12 cảnh, mỗi cảnh 5 giây ở một bối cảnh khác nhau. Câu tả nhân vật giống hệt nhau trong mọi prompt ảnh để giữ ngoại hình."
+ ],
+ "input": [
+  "Lệnh “bắt đầu” hoặc số ý tưởng bạn muốn",
+  "Hoặc một chủ đề bạn đã có"
+ ],
+ "output": [
+  "1 prompt ảnh mẫu nhân vật, toàn thân, nền trơn",
+  "12 prompt ảnh cho 12 cảnh",
+  "12 prompt chuyển động, mỗi clip 5 giây",
+  "Lời đọc tiếng Anh 12 câu, 140 đến 155 từ"
+ ],
+ "features": [
+  {
+   "t": "Đưa ý tưởng theo số lượng",
+   "d": "Mặc định 5 ý tưởng, hoặc đúng số bạn yêu cầu. Mỗi ý tưởng gồm tiêu đề tiếng Anh và một dòng tả góc kể."
+  },
+  {
+   "t": "Giữ một nhân vật duy nhất",
+   "d": "Có prompt tạo ảnh mẫu trước, sau đó cả 12 cảnh dùng cùng một câu tả cơ thể trong suốt và màu xương."
+  },
+  {
+   "t": "Dựng 12 cảnh khác nơi",
+   "d": "Mỗi prompt ghi rõ dáng đứng, tay chân, nét mặt, ánh sáng, góc máy và không khí của một bối cảnh riêng."
+  },
+  {
+   "t": "Viết chuyển động cho từng ảnh",
+   "d": "Mỗi clip có một động tác chính, một động tác phụ và hướng máy quay, không thêm vật thể ngoài ảnh gốc."
+  },
+  {
+   "t": "Khớp lời đọc với cảnh",
+   "d": "Mỗi câu 11 đến 13 từ, nói thẳng với người xem và tả điều cơ thể đang chịu trong cảnh đó."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Xin ý tưởng",
+   "d": "Gõ “bắt đầu” hoặc “cho tôi 10 ý tưởng”. Đã có chủ đề thì đưa luôn để bỏ qua bước chọn."
+  },
+  {
+   "t": "Chọn một số",
+   "d": "Trả lời bằng số thứ tự của ý tưởng bạn thích."
+  },
+  {
+   "t": "Chép 4 khối nội dung",
+   "d": "Ảnh mẫu, prompt ảnh, prompt chuyển động và lời đọc nằm trong 4 khối riêng, mỗi khối có nút chép."
+  },
+  {
+   "t": "Tạo clip và ghép",
+   "d": "Bạn tạo ảnh mẫu, tạo 12 ảnh, làm chuyển động từng ảnh, thu giọng rồi ghép thành short."
+  }
+ ],
+ "need": [
+  {
+   "t": "Công cụ tạo ảnh AI",
+   "d": "Nên chọn loại nhận ảnh tham chiếu để dùng lại ảnh mẫu nhân vật cho 12 cảnh."
+  },
+  {
+   "t": "Công cụ tạo video từ ảnh",
+   "d": "Cần làm được clip khoảng 5 giây. Mỗi short dùng 12 clip."
+  },
+  {
+   "t": "Giọng đọc và phần mềm dựng",
+   "d": "Skill viết lời, bạn tự thu giọng, thêm nhạc và phụ đề."
+  },
+  {
+   "t": "Python 3, không bắt buộc",
+   "d": "Có thì AI dùng để dò lỗi cấu trúc khi chạy trên máy bạn. Tải miễn phí tại python.org."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Trên Codex và Antigravity, bạn có thể nhờ AI vẽ ảnh từ prompt; trên Claude, bạn mang prompt sang công cụ tạo ảnh khác.",
+ "prompts": [
+  "Bắt đầu",
+  "Cho tôi 10 ý tưởng short bộ xương về những thứ xảy ra với cơ thể.",
+  "Làm trọn bộ short bộ xương, khung dọc 9:16, về việc thức trắng 3 ngày liên tiếp."
+ ],
+ "limits": [
+  "Skill xuất prompt và lời đọc. Ảnh, clip, giọng đọc và video cuối là phần bạn làm bằng công cụ khác.",
+  "Prompt không ghi sẵn khung dọc 9:16, bạn cần chọn tỉ lệ trong công cụ tạo ảnh hoặc nói trước với AI.",
+  "Tiêu đề, prompt và lời đọc mặc định tiếng Anh. Muốn lời đọc tiếng Việt thì yêu cầu và tự đo lại thời lượng.",
+  "Danh sách 117 tiêu đề là bản chụp tháng 8/2026, không tự cập nhật."
+ ],
+ "audience": [
+  "Người làm YouTube Shorts tiếng Anh không lộ mặt",
+  "Người đang thử ngách cơ thể người, “What if”",
+  "Người dựng video AI cần sẵn bộ prompt"
+ ],
+ "tags": [
+  "short bộ xương",
+  "skeleton shorts",
+  "YouTube Shorts",
+  "prompt video AI",
+  "video What if"
+ ]
+}

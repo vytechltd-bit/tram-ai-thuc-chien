@@ -1,0 +1,112 @@
+{
+ "slug": "dang-1-thoai-thumbnail",
+ "name": "dang-1-thoai-thumbnail",
+ "title": "Edit Video Nói Chuyện Kèm Thumbnail",
+ "kind": "skill",
+ "groups": [
+  "video-edit"
+ ],
+ "short": "Đưa clip một người nói trước camera, nhận video dọc đã cắt gọn, có thẻ tiêu đề mở đầu và phụ đề chạy theo lời.",
+ "intro": [
+  "Bạn quay xong một clip nói chuyện, trong đó có đoạn ngập ngừng, câu vấp và mấy giây đếm ngược đầu máy. Skill nghe lời nói thành chữ, cắt các đoạn thừa, viết tiêu đề mở đầu theo nội dung rồi gắn phụ đề động.",
+  "Dạng 1 là bản gọn nhất trong bộ bốn kiểu edit video nói chuyện: không zoom, không hình chèn giữa video. Cần nhiều hiệu ứng thì chọn Dạng 2, video hướng dẫn ít chữ có nhạc dẫn thì Dạng 3, xen bảng infographic nền trắng thì Dạng 4."
+ ],
+ "input": [
+  "Một video một người nói trước camera",
+  "Màu thương hiệu và logo nếu có"
+ ],
+ "output": [
+  "Một file MP4 dọc 9:16, 1080×1920, hoặc tỉ lệ bạn yêu cầu",
+  "Thẻ tiêu đề 2-3 giây ở đầu video",
+  "Phụ đề động gắn sẵn trên hình",
+  "Tiếng gốc giữ nguyên"
+ ],
+ "features": [
+  {
+   "t": "Cắt khoảng lặng, giữ nhịp thở",
+   "d": "Chỉ bỏ quãng im đủ dài và chừa đệm quanh mỗi điểm cắt, nên câu nói không bị cụt đầu cụt đuôi."
+  },
+  {
+   "t": "Bỏ từ đệm và câu vấp",
+   "d": "Cắt “ừm”, “à”, đoạn đếm ngược đầu máy. Câu nói lại nhiều lần thì giữ bản tốt nhất."
+  },
+  {
+   "t": "Viết tiêu đề mở đầu",
+   "d": "Đọc hết lời nói rồi viết tiêu đề 4-9 từ, có một cụm tô màu nhấn, không chép lại câu chào."
+  },
+  {
+   "t": "Chọn 1 trong 6 bố cục thẻ",
+   "d": "Có bố cục riêng cho video bán hàng, series nhiều tập, câu hỏi, vlog đời thường, tên thương hiệu và studio."
+  },
+  {
+   "t": "Phụ đề chạy theo từng cụm",
+   "d": "Chữ trắng dày hiện 1-3 từ mỗi lần, khớp lời nói, nằm ở phần dưới khung hình để không che mặt."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa video",
+   "d": "Chép clip vào thư mục input của dự án, kèm màu thương hiệu hoặc logo nếu bạn muốn dùng."
+  },
+  {
+   "t": "Gọi Dạng 1",
+   "d": "Nói “edit Dạng 1 cho video này”, thêm yêu cầu về tỉ lệ khung hoặc màu chữ nếu có."
+  },
+  {
+   "t": "Đợi dựng",
+   "d": "AI tải font còn thiếu, cắt gọn, viết tiêu đề, gắn phụ đề và xuất file mà không cần bạn thao tác thêm."
+  },
+  {
+   "t": "Xem và sửa",
+   "d": "Mở file trong thư mục output, đọc lại tiêu đề và phụ đề, chỗ nào chưa ưng thì nhắn AI sửa."
+  }
+ ],
+ "need": [
+  {
+   "t": "Claude Code, Codex hoặc Antigravity",
+   "d": "Cài trên máy tính Windows, macOS hoặc Linux. AI cần quyền đọc file và chạy lệnh trong thư mục dự án."
+  },
+  {
+   "t": "Node.js 22.19 trở lên và bộ hyperframes",
+   "d": "Đều miễn phí. hyperframes dựng chữ động và đồ họa, phải cài riêng vì không nằm trong file ZIP."
+  },
+  {
+   "t": "Python 3.10 trở lên và ffmpeg",
+   "d": "Miễn phí. Dùng để nghe lời nói thành chữ, cắt và xuất video ngay trên máy. Không bắt buộc card đồ họa rời."
+  }
+ ],
+ "setup": [
+  "Cài Node.js 22.19 trở lên tại nodejs.org và Python 3.10 trở lên tại python.org.",
+  "Mở Terminal, chạy lệnh `npx skills add heygen-com/hyperframes` rồi chọn nhóm Core Skills.",
+  "Mở thư mục dự án trong ứng dụng AI và nói: “Cài môi trường cho skill Dạng 1”. AI dò máy, cài ffmpeg, Whisper và các thư viện còn thiếu, gặp bước cần quyền hệ thống thì hỏi bạn."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude bản web không chạy được phần mềm dựng video trên máy bạn nên không dùng được skill này.",
+ "prompts": [
+  "Edit Dạng 1 cho video input/chia-se-kinh-nghiem.mp4, chữ nhấn màu vàng.",
+  "Làm short talking-head đơn giản mà chuyên nghiệp từ clip này, thẻ mở đầu kiểu series, ghi tập 3.",
+  "Edit Dạng 1 cho clip bán hàng này, giữ khung 9:16, tiêu đề mở đầu nói về lỗi chọn size giày."
+ ],
+ "limits": [
+  "Không có zoom, hình minh họa, hiệu ứng tiếng hay nhạc nền tự thêm.",
+  "Thumbnail ở đây là thẻ tiêu đề nằm trong video, skill không xuất ảnh bìa riêng.",
+  "Tên riêng và từ tiếng Anh có thể bị nghe sai, bạn nên đọc lại phụ đề trước khi đăng.",
+  "Clip lẫn nhiều tạp âm sẽ khó tách khoảng lặng, có thể còn sót đoạn thừa."
+ ],
+ "audience": [
+  "Người quay video chia sẻ hằng ngày bằng điện thoại",
+  "Chủ shop tự nói về sản phẩm trước camera",
+  "Người mới làm kênh, cần một kiểu edit gọn"
+ ],
+ "tags": [
+  "edit video nói chuyện",
+  "talking head",
+  "cắt khoảng lặng",
+  "phụ đề động",
+  "thumbnail mở đầu"
+ ]
+}

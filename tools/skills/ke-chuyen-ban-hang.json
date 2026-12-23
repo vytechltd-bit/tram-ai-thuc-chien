@@ -1,0 +1,97 @@
+{
+ "slug": "ke-chuyen-ban-hang",
+ "name": "ke-chuyen-ban-hang",
+ "title": "Kể Chuyện Bán Hàng: 1 Ý Tưởng, 8 Cách Kể",
+ "kind": "skill",
+ "groups": [
+  "sales"
+ ],
+ "short": "Đưa một ý tưởng hoặc sản phẩm, nhận 8 góc kể chuyện tiếng Việt hay bài hoàn chỉnh theo góc bạn chọn.",
+ "intro": [
+  "Bạn có sản phẩm và có chuyện để kể, nhưng viết ra lại thành bảng liệt kê công dụng. Đưa ý tưởng cho skill, bạn nhận 8 góc kể khác nhau, mỗi góc có câu mở đầu, cách triển khai và câu chốt, kèm gợi ý nên chọn góc nào.",
+  "Chọn một số, skill viết luôn bài hoàn chỉnh để đăng. Bài giữ một thông điệp, đi từ tình huống cụ thể tới bài học rồi mới nhắc sản phẩm. Phần nào bạn chưa kể thì skill dùng tình huống giả định hoặc đánh dấu chỗ cần bổ sung, không dựng khách hàng hay số liệu."
+ ],
+ "input": [
+  "Chủ đề, trải nghiệm hoặc thông điệp muốn kể",
+  "Sản phẩm và người đọc bạn nhắm tới",
+  "Góc kể, xưng hô, độ dài nếu đã có ý"
+ ],
+ "output": [
+  "Bảng gợi ý 8 góc kể kèm một góc nên chọn",
+  "Một bài hoàn chỉnh theo góc bạn chọn",
+  "Hoặc 8 bài hoàn chỉnh, mỗi bài đăng riêng được"
+ ],
+ "features": [
+  {
+   "t": "Gợi ý 8 góc kể",
+   "d": "Có góc của người bán, của khách, của người ngoài cuộc, nhìn về trước hoặc nhìn tới sau này."
+  },
+  {
+   "t": "Viết ngay góc đã chọn",
+   "d": "Bạn nói số hoặc tên góc, skill trả bài hoàn chỉnh, không đưa lại dàn ý."
+  },
+  {
+   "t": "Viết cả 8 bài",
+   "d": "Mỗi bài có diễn tiến riêng từ đầu tới cuối, đăng riêng lẻ được và khác hẳn bảy bài còn lại."
+  },
+  {
+   "t": "Nhắc sản phẩm đúng chỗ",
+   "d": "Nói rõ sản phẩm gỡ phần nào của khó khăn, chỉ thêm lời kêu gọi khi hợp mục tiêu bài."
+  },
+  {
+   "t": "Sửa theo ý bạn",
+   "d": "Đổi xưng hô, độ dài, nền tảng hoặc câu chốt mà vẫn giữ chủ đề và góc kể."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa ý tưởng",
+   "d": "Kể chuyện, sản phẩm và người đọc bằng vài câu. Có chi tiết thật thì đưa vào càng nhiều càng tốt."
+  },
+  {
+   "t": "Chọn góc kể",
+   "d": "Đọc 8 gợi ý rồi nhắn số bạn thích. Đã có góc trong đầu thì nói luôn từ đầu."
+  },
+  {
+   "t": "Nhận bài và chỉnh",
+   "d": "Đọc bài, thay chi tiết cho đúng trải nghiệm của bạn, yêu cầu sửa độ dài hoặc giọng kể."
+  }
+ ],
+ "need": [
+  {
+   "t": "Không cần cài thêm phần mềm",
+   "d": "Skill chỉ xử lý chữ, chạy ngay trong công cụ AI bạn đang dùng."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "",
+ "prompts": [
+  "Tôi bán nến thơm làm tay, muốn kể chuyện bán hàng về việc nghỉ ngơi sau giờ làm. Đề xuất 8 hướng cho tôi chọn.",
+  "Viết bài theo góc của người còn lại: chị khách lần đầu mua máy lọc nước cho mẹ ở quê, xưng em gọi anh chị, khoảng 200 chữ.",
+  "Viết cả 8 hướng cho thông điệp “ghi chép chi tiêu mỗi tối 5 phút”, cuối bài mời độc giả thử một bước."
+ ],
+ "limits": [
+  "Skill chỉ viết chữ, không tạo ảnh, không dựng video và không đăng bài hộ.",
+  "Chi tiết đời thật phải do bạn cung cấp, càng ít dữ kiện thì bài càng chung chung.",
+  "Skill không tự thêm ưu đãi, lời chứng thực hay lời hứa doanh thu nếu bạn chưa đưa thông tin."
+ ],
+ "audience": [
+  "Người bán hàng online viết bài mỗi ngày",
+  "Người làm thương hiệu cá nhân",
+  "Copywriter cần nhiều góc cho một đề tài",
+  "Chủ quán, chủ xưởng muốn kể chuyện nghề"
+ ],
+ "tags": [
+  "kể chuyện bán hàng",
+  "storytelling",
+  "viết content",
+  "bài bán hàng",
+  "copywriting"
+ ]
+}

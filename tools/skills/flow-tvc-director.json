@@ -1,0 +1,118 @@
+{
+ "slug": "flow-tvc-director",
+ "name": "flow-tvc-director",
+ "title": "Đạo Diễn TVC Google Flow Nhiều Clip",
+ "kind": "skill",
+ "groups": [
+  "video-edit",
+  "sales"
+ ],
+ "short": "Nói một câu ý tưởng, AI mở Google Flow, gắn nhân vật và bối cảnh của bạn, tạo TVC dọc 10 giây không thoại.",
+ "intro": [
+  "Bạn đã có avatar và ảnh bối cảnh trong Google Flow, nhưng mỗi lần làm TVC lại phải chọn từng thứ, viết prompt tiếng Anh rồi ngồi canh. Skill tự thao tác trên trình duyệt từ lúc mở project tới lúc bật video cho bạn xem.",
+  "Đây là bản đầy đủ: có file lưu project, tên nhân vật và trang phục cố định cho những lần sau, có cách nối 3 clip thành chuyện 30 giây. Bạn chỉ cần clip lẻ 10 giây thì chọn Tạo TVC 10 Giây Với Google Flow, gọn hơn."
+ ],
+ "input": [
+  "Một câu ý tưởng: ai, làm gì, ở đâu",
+  "Nhân vật hoặc avatar đã lưu trong Google Flow",
+  "Ảnh bối cảnh thật, thêm ảnh sản phẩm nếu quảng cáo hàng"
+ ],
+ "output": [
+  "Video dọc 9:16 dài 10 giây, không thoại, ở độ phân giải cao nhất Flow đang cho chọn",
+  "Bộ 3 clip nối tiếp nhau nếu bạn đặt TVC 30 giây",
+  "File MP4 trên máy khi bạn yêu cầu tải"
+ ],
+ "features": [
+  {
+   "t": "Thao tác thật trong Flow",
+   "d": "Mở project, gắn nhân vật rồi bối cảnh, chọn model Omni 1.1 Flash, tỷ lệ, thời lượng và bấm tạo thay bạn."
+  },
+  {
+   "t": "Nhớ nhân vật và trang phục",
+   "d": "Lưu link project, tên gọi tắt của nhân vật và bộ đồ đã chốt, lần sau nói “tôi” là AI chọn đúng avatar."
+  },
+  {
+   "t": "Dựng 10 giây thành câu chuyện",
+   "d": "Chia 2 đến 3 cảnh có mốc thời gian, phần lớn là cận mặt, hành động kéo dài tới gần khung cuối."
+  },
+  {
+   "t": "Nối 3 clip thành 30 giây",
+   "d": "Viết trước chuỗi hành động, khung cuối clip trước khớp khung đầu clip sau, từ mục tiêu tới hành động rồi kết quả."
+  },
+  {
+   "t": "Giữ đúng bối cảnh của bạn",
+   "d": "Khóa kiến trúc, đồ vật và góc nhìn trong ảnh, ra căn phòng gần giống cũng bị tính là lỗi."
+  },
+  {
+   "t": "Tự sửa video lỗi một lần",
+   "d": "Mặt đổi, sai bối cảnh hoặc đứng hình sớm thì viết lại prompt và tạo lại, vẫn lỗi thì báo bạn quyết định."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Thiết lập lần đầu",
+   "d": "Bạn tự đăng nhập Google Flow, chọn hoặc tạo project, rồi cho AI biết tên avatar, nhân vật và trang phục muốn giữ."
+  },
+  {
+   "t": "Gửi ý tưởng",
+   "d": "Nói một câu gồm nhân vật, hành động và bối cảnh, kèm số clip nếu muốn làm 30 giây."
+  },
+  {
+   "t": "Để AI tạo video",
+   "d": "AI gắn tài sản, viết prompt và bấm tạo. Bạn giữ trình duyệt mở và đừng thao tác chen vào."
+  },
+  {
+   "t": "Xem và quyết định",
+   "d": "AI bật video trong Flow, bạn ưng thì bảo tải về, chưa ưng thì nói chỗ cần đổi."
+  }
+ ],
+ "need": [
+  {
+   "t": "Tài khoản Google Flow có credit",
+   "d": "Một clip 10 giây 720p từng hiển thị 15 credit hồi tháng 9/2026. Bạn xem lại con số trong Flow trước khi tạo."
+  },
+  {
+   "t": "AI điều khiển được trình duyệt",
+   "d": "Codex hoặc Antigravity có trình duyệt, Claude Code thì cần thêm Claude in Chrome."
+  },
+  {
+   "t": "Nhân vật và bối cảnh của bạn",
+   "d": "Tạo sẵn nhân vật hoặc avatar trong Flow và tải ảnh bối cảnh lên. Skill không kèm nhân vật mẫu."
+  }
+ ],
+ "setup": [
+  "Bật quyền điều khiển trình duyệt cho công cụ AI, tự đăng nhập Google Flow trong trình duyệt đó.",
+  "Nói với AI: “Thiết lập Flow TVC lần đầu cho tôi”, rồi chọn project và cho AI biết tên nhân vật đang lưu trong Flow."
+ ],
+ "platforms": [
+  "codex",
+  "claude-code",
+  "antigravity"
+ ],
+ "platformNote": "Skill viết sẵn cho trình duyệt trong Codex, dùng Claude Code thì phải cài Claude in Chrome.",
+ "prompts": [
+  "Thiết lập lần đầu cho tôi: mở Google Flow, chọn project và lưu tên avatar của tôi.",
+  "Làm TVC tôi đi giữa thảo nguyên lúc hoàng hôn, ba góc quay cận điện ảnh.",
+  "Làm TVC 30 giây gồm 3 clip nối nhau: nhân vật chính bước vào showroom, mở cửa xe rồi ngồi sau tay lái."
+ ],
+ "limits": [
+  "Video không có thoại và giọng đọc, nhạc chỉ thêm khi bạn yêu cầu.",
+  "Bản 30 giây ra 3 clip rời, bạn tự ghép bằng phần mềm dựng.",
+  "Mỗi lần tạo lại đều tốn thêm credit, kể cả lần AI tự sửa lỗi.",
+  "Flow đổi giao diện, đổi model hoặc chặn prompt thì AI có thể phải dừng và hỏi bạn."
+ ],
+ "audience": [
+  "Người làm thương hiệu cá nhân có avatar riêng",
+  "Môi giới bất động sản có ảnh nhà thật",
+  "Shop làm video sản phẩm sang trọng",
+  "Người làm TVC AI đều đặn hằng tuần"
+ ],
+ "tags": [
+  "google flow",
+  "tvc quảng cáo",
+  "video avatar",
+  "video điện ảnh",
+  "omni flash",
+  "video 30 giây"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "dieu-khien-notebooklm-tu-dong",
+ "name": "notebooklm",
+ "title": "Điều Khiển NotebookLM Bằng Lời",
+ "kind": "skill",
+ "groups": [
+  "agent",
+  "edu"
+ ],
+ "short": "Ra lệnh bằng lời để Claude mở NotebookLM, nạp tài liệu, hỏi đáp và bấm tạo podcast, infographic, slide.",
+ "intro": [
+  "Bạn có vài sổ tay NotebookLM và mỗi lần cần podcast hay bản tóm tắt lại phải mở web, dán từng link, chờ, bấm từng nút. Với skill này bạn gõ một câu, Claude dùng tiện ích Claude in Chrome thao tác ngay trên tài khoản NotebookLM của bạn.",
+  "Câu trả lời lấy từ khung chat của chính sổ tay, dựa trên tài liệu bạn đã nạp. Khi tạo sản phẩm trong Studio, skill mở ô tùy chỉnh và viết prompt riêng theo mục đích của bạn trước khi bấm tạo. Nó cũng soạn được nội dung từ cuộc trò chuyện rồi nạp vào làm nguồn."
+ ],
+ "input": [
+  "Tên sổ tay cần mở hoặc tên sổ tay muốn tạo mới",
+  "Link web, link YouTube, văn bản, file trên máy hoặc Google Docs",
+  "Câu hỏi hoặc loại sản phẩm bạn cần"
+ ],
+ "output": [
+  "Câu trả lời đã trình bày gọn, lưu thành file .md nếu bạn muốn giữ",
+  "Sổ tay mới đã đặt tên và nạp nguồn",
+  "Podcast Audio Overview, infographic, slide, sơ đồ tư duy nằm trong Studio",
+  "Study Guide, Briefing Doc, Timeline, FAQ, mục lục nằm trong Studio"
+ ],
+ "features": [
+  {
+   "t": "Hỏi đáp với sổ tay",
+   "d": "Gõ câu hỏi vào khung chat của NotebookLM, đợi trả lời rồi trình bày lại cho bạn thành bản dễ đọc."
+  },
+  {
+   "t": "Nạp nhiều loại nguồn",
+   "d": "Thêm link web, video YouTube, đoạn văn bản, file trên máy hoặc Google Docs, rồi chờ NotebookLM xử lý xong."
+  },
+  {
+   "t": "Tự soạn nguồn rồi nạp",
+   "d": "Nghiên cứu một chủ đề hoặc tóm tắt cuộc trò chuyện, sau đó dán vào sổ tay dưới dạng văn bản."
+  },
+  {
+   "t": "Tạo sản phẩm trong Studio",
+   "d": "Chọn đúng loại bạn cần, viết prompt tùy chỉnh theo người nghe và mục đích, rồi bấm tạo."
+  },
+  {
+   "t": "Lập sổ tay mới",
+   "d": "Tạo sổ tay trống, đặt tiêu đề và nạp các nguồn bạn đưa trong cùng một yêu cầu."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đăng nhập NotebookLM",
+   "d": "Mở Chrome và đăng nhập tài khoản Google của bạn trước, skill không làm hộ bước đăng nhập."
+  },
+  {
+   "t": "Nói việc cần làm",
+   "d": "Nêu tên sổ tay, nguồn cần nạp và thứ bạn muốn nhận. Chưa nêu tên sổ tay thì Claude hỏi lại."
+  },
+  {
+   "t": "Để Claude thao tác",
+   "d": "Claude mở sổ tay, nạp nguồn, đặt câu hỏi hoặc viết prompt cho Studio ngay trên trình duyệt của bạn."
+  },
+  {
+   "t": "Nhận kết quả",
+   "d": "Câu trả lời hiện trong khung chat. Podcast và slide chạy tiếp ở NotebookLM, xong thì bạn mở Studio để nghe hoặc tải."
+  }
+ ],
+ "need": [
+  {
+   "t": "Tiện ích Claude in Chrome",
+   "d": "Bắt buộc. Skill bấm và gõ trên NotebookLM qua tiện ích này, thiếu nó thì không chạy được."
+  },
+  {
+   "t": "Claude Code và gói Claude trả phí",
+   "d": "Claude in Chrome chỉ mở cho tài khoản Claude trả phí."
+  },
+  {
+   "t": "Tài khoản Google dùng được NotebookLM",
+   "d": "Đăng nhập sẵn tại notebooklm.google.com trên Chrome. Số lượt tạo mỗi ngày tùy gói NotebookLM của bạn."
+  }
+ ],
+ "setup": [
+  "Cài tiện ích Claude in Chrome từ Chrome Web Store rồi đăng nhập cùng tài khoản Claude đang dùng.",
+  "Trong Claude Code gõ `/chrome` để nối với trình duyệt, chọn cho phép khi được hỏi.",
+  "Mở notebooklm.google.com và đăng nhập tài khoản Google."
+ ],
+ "platforms": [
+  "claude-code"
+ ],
+ "platformNote": "Skill viết riêng cho tiện ích Claude in Chrome nên chỉ chạy với Claude Code có nối Chrome.",
+ "prompts": [
+  "Mở NotebookLM, vào sổ tay “Marketing 2026” và cho tôi các ý chính về chân dung khách hàng, lưu thành file .md.",
+  "Tạo sổ tay NotebookLM mới tên “Dinh dưỡng cho bé”, thêm 3 link tôi gửi dưới đây rồi tạo podcast Audio Overview cho phụ huynh bận rộn.",
+  "Tóm tắt cuộc trò chuyện này, thêm vào sổ tay “Dự án quán cà phê” trong NotebookLM rồi tạo infographic 5 ý quan trọng nhất."
+ ],
+ "limits": [
+  "Claude bấm tạo xong là báo bạn, không ngồi chờ. Podcast mất nhiều phút và bạn tự mở Studio để tải về.",
+  "Google hay đổi giao diện NotebookLM, có lúc nút bị ẩn hoặc đổi tên và Claude phải dò lâu hơn.",
+  "Một số mục trong Studio có thể chưa xuất hiện ở tài khoản của bạn.",
+  "Skill chỉ dùng những gì NotebookLM cho phép, không tăng thêm lượt tạo hay số nguồn."
+ ],
+ "audience": [
+  "Sinh viên, học viên ôn thi từ nhiều tài liệu",
+  "Giáo viên soạn tài liệu học và podcast bài giảng",
+  "Người làm nội dung biến tài liệu thành podcast",
+  "Người đi làm phải đọc nhiều báo cáo"
+ ],
+ "tags": [
+  "NotebookLM",
+  "podcast AI",
+  "Audio Overview",
+  "tóm tắt tài liệu",
+  "infographic",
+  "Claude in Chrome"
+ ]
+}

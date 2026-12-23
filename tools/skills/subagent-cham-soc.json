@@ -1,0 +1,119 @@
+{
+ "slug": "subagent-cham-soc",
+ "name": "subagent-cham-soc",
+ "title": "Agent Trả Lời Bình Luận Khách",
+ "kind": "agent",
+ "groups": [
+  "agent",
+  "sales"
+ ],
+ "short": "Đưa bình luận Facebook, YouTube cho AI, nhận câu trả lời tự nhiên, mỗi câu một kiểu, đúng nội dung bài.",
+ "intro": [
+  "Một bài đăng có vài trăm bình luận xin link, khen, hỏi giá, lẫn cả khiếu nại, và trả lời câu nào cũng “Cảm ơn bạn nhé” thì ai cũng thấy là máy. Agent này đọc từng bình luận, chia nhóm và soạn câu trả lời riêng.",
+  "Câu trả lời dài ngắn khác nhau, có câu chỉ vài chữ, có câu gọi tên và nhắc đúng điều khách vừa kể. Gặp câu hỏi thật, nó đọc lại caption để trả lời. Không chắc về giá, link hay chính sách thì mời khách nhắn riêng, không đoán."
+ ],
+ "input": [
+  "Bình luận dán vào chat, hoặc bài viết cần xử lý trên Fanpage",
+  "Khoảng thời gian cần trả lời, ví dụ 2 ngày qua",
+  "Giọng điệu thương hiệu và thông tin sản phẩm được phép nói"
+ ],
+ "output": [
+  "Câu trả lời riêng cho từng bình luận",
+  "Bình luận chia nhóm: hỏi thông tin, khiếu nại, khen, spam, kèm cách xử lý",
+  "Mẫu trả lời nhanh cho câu hỏi lặp lại nhiều",
+  "Trả lời đã gửi công khai trên Fanpage nếu bạn cho dùng trình duyệt"
+ ],
+ "features": [
+  {
+   "t": "Chia nhóm bình luận",
+   "d": "Tách câu hỏi, khiếu nại, lời khen và spam, kèm đề xuất cách xử lý cho từng nhóm."
+  },
+  {
+   "t": "Mỗi câu trả lời một kiểu",
+   "d": "Thay đổi cả độ dài lẫn cách đặt câu, không đăng hai câu giống nhau dưới cùng một bình luận."
+  },
+  {
+   "t": "Trả lời đúng câu hỏi",
+   "d": "Đọc caption và tiêu đề bài viết để lấy thông tin, chỉ khẳng định điều có ghi trong bài."
+  },
+  {
+   "t": "Làm việc trên Business Suite",
+   "d": "Mở từng bài, tải hết bình luận trong khoảng thời gian bạn chọn, bỏ qua câu trang đã trả lời."
+  },
+  {
+   "t": "Chừa ca khó cho bạn",
+   "d": "Gặp cãi nhau, câu khó hiểu hoặc câu hỏi thiếu thông tin thì để lại chờ bạn quyết định."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Khai báo kênh",
+   "d": "Cho biết tên trang, giọng điệu muốn giữ và những thông tin AI không được tự nói."
+  },
+  {
+   "t": "Giao bình luận",
+   "d": "Dán bình luận vào chat, hoặc chỉ bài viết và khoảng thời gian cần xử lý trên Fanpage."
+  },
+  {
+   "t": "Duyệt vài câu đầu",
+   "d": "Yêu cầu AI soạn thử 5 đến 10 câu, bạn chỉnh giọng rồi mới cho làm tiếp."
+  },
+  {
+   "t": "Xử lý phần còn lại",
+   "d": "AI gửi các câu còn lại, bạn trả lời những bình luận được chừa ra."
+  }
+ ],
+ "need": [
+  {
+   "t": "Công cụ điều khiển trình duyệt",
+   "d": "Chỉ cần khi muốn AI tự gửi trả lời. Với Claude Code thì dùng tiện ích Claude in Chrome, cần gói Claude trả phí."
+  },
+  {
+   "t": "Quyền quản lý Fanpage",
+   "d": "Tài khoản Facebook đăng nhập trên trình duyệt phải trả lời được bình luận trong Meta Business Suite."
+  },
+  {
+   "t": "Thông tin sản phẩm rõ ràng",
+   "d": "Giá, chính sách, link nên ghi trong caption hoặc gửi trước để AI có căn cứ trả lời."
+  }
+ ],
+ "setup": [
+  "Chỉ cần soạn câu trả lời thì bỏ qua các bước cài tiện ích.",
+  "Cài tiện ích Claude in Chrome từ Chrome Web Store rồi đăng nhập cùng tài khoản Claude đang dùng.",
+  "Trong Claude Code gõ `/chrome` để nối với trình duyệt, chọn cho phép khi được hỏi.",
+  "Đăng nhập Meta Business Suite trên Chrome.",
+  "Mở file SKILL.md, thay “[Tên kênh của bạn]” bằng tên kênh thật."
+ ],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude trên web chỉ soạn câu trả lời để bạn dán; muốn AI tự gửi trên Fanpage thì dùng Claude Code, Codex hoặc Antigravity có bật công cụ trình duyệt.",
+ "prompts": [
+  "Trả lời bình luận trong 2 ngày qua của bài mới nhất trên Fanpage tôi. Soạn trước 5 câu cho tôi duyệt rồi mới gửi.",
+  "Soạn phản hồi khách hàng cho 20 bình luận dưới đây, xưng “shop” gọi “chị”, chưa rõ giá thì mời nhắn riêng.",
+  "Phân loại các bình luận YouTube này thành hỏi thông tin, khiếu nại, khen, spam và đề xuất cách xử lý từng nhóm."
+ ],
+ "limits": [
+  "AI chỉ chạy khi bạn giao việc, không trực bình luận 24/7.",
+  "Skill trả lời công khai dưới bài, không tự nhắn Messenger trừ khi bạn yêu cầu rõ.",
+  "Các bước tự gửi mới có cho Facebook qua Meta Business Suite. Với YouTube, AI soạn câu trả lời và bạn đăng.",
+  "Khiếu nại và chuyện tiền bạc nên để người thật đọc lại trước khi gửi."
+ ],
+ "audience": [
+  "Chủ shop online nhiều bình luận mỗi ngày",
+  "Admin Fanpage và nhóm Facebook",
+  "YouTuber muốn trả lời người xem đều",
+  "Nhân viên chăm sóc khách hàng"
+ ],
+ "tags": [
+  "trả lời bình luận",
+  "chăm sóc khách hàng",
+  "comment Facebook",
+  "Fanpage",
+  "Meta Business Suite",
+  "bình luận YouTube"
+ ]
+}

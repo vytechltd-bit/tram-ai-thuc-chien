@@ -1,0 +1,108 @@
+{
+ "slug": "subagent-nghien-cuu",
+ "name": "subagent-nghien-cuu",
+ "title": "Agent Tìm Trend, Lên Ý Tưởng Nội Dung",
+ "kind": "agent",
+ "groups": [
+  "agent",
+  "youtube"
+ ],
+ "short": "Đưa ngách và vài kênh tham khảo, nhận danh sách ý tưởng video, bài đăng xếp theo mức tiềm năng.",
+ "intro": [
+  "Đến lịch làm nội dung tuần mới mà bạn chưa biết quay gì, lướt kênh người khác cả buổi vẫn không chốt được đề tài. Agent này tìm tin và trend trong vài tuần gần đây, xem kênh cùng ngách, rồi lập danh sách ý tưởng cho bạn chọn.",
+  "Mỗi ý tưởng có tên chủ đề, góc tiếp cận, lý do nên làm lúc này và mức tiềm năng cao, trung bình hoặc thấp. Trước khi đề xuất, nó xem các tiêu đề gần đây của bạn để giữ giọng kênh và tránh trùng đề tài. Tin nào chưa chắc thì ghi rõ mức tin cậy."
+ ],
+ "input": [
+  "Ngách, nền tảng và đối tượng khán giả",
+  "1 đến 2 kênh cùng ngách muốn tham khảo",
+  "Số ý tưởng và khoảng thời gian cần lên kế hoạch",
+  "Link kênh của bạn hoặc vài tiêu đề gần đây"
+ ],
+ "output": [
+  "Danh sách ý tưởng xếp từ tiềm năng cao xuống thấp",
+  "Góc tiếp cận và lý do nên làm cho từng ý tưởng",
+  "Nhận xét kênh cùng ngách: đề tài, tiêu đề, vì sao có tương tác"
+ ],
+ "features": [
+  {
+   "t": "Tìm trend mới",
+   "d": "Tra cứu trên web về ngách của bạn, ưu tiên nguồn ra trong vài tuần gần nhất."
+  },
+  {
+   "t": "Đọc kênh cùng ngách",
+   "d": "Xem tiêu đề, góc tiếp cận và tương tác công khai để rút ra lý do nội dung đó được quan tâm."
+  },
+  {
+   "t": "Xếp hạng ý tưởng",
+   "d": "Chấm cao, trung bình, thấp theo độ nóng của chủ đề và mức hợp với kênh bạn."
+  },
+  {
+   "t": "Giữ giọng kênh",
+   "d": "Xem tiêu đề, video gần đây của bạn, chỉ lặp đề tài cũ khi có góc nhìn hoàn toàn mới."
+  },
+  {
+   "t": "Vừa sức người làm",
+   "d": "Ưu tiên ý tưởng một người có AI hỗ trợ làm được, xếp sau những ý cần ê-kíp lớn."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Khai báo kênh",
+   "d": "Cho biết nền tảng, ngách, khán giả và 1 đến 2 kênh bạn muốn tham khảo."
+  },
+  {
+   "t": "Chốt phạm vi",
+   "d": "Nói cần bao nhiêu ý tưởng, cho tuần hay tháng, có giới hạn trong chủ đề nào không."
+  },
+  {
+   "t": "Nhận danh sách",
+   "d": "AI tìm trend, xem kênh tham khảo rồi trả danh sách đã xếp theo tiềm năng."
+  },
+  {
+   "t": "Chọn và đào tiếp",
+   "d": "Bạn chọn vài ý, yêu cầu thêm góc tiếp cận khác hoặc lên lịch làm trong tuần."
+  }
+ ],
+ "need": [
+  {
+   "t": "Công cụ AI có tìm kiếm web",
+   "d": "Phải bật tìm kiếm web thì AI mới lấy được tin và trend mới."
+  },
+  {
+   "t": "Tiện ích Claude in Chrome, không bắt buộc",
+   "d": "Cần khi muốn Claude Code tự xem YouTube Studio hoặc trang Facebook của bạn. Không cài thì dán tiêu đề vào chat."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Claude trên web tìm kiếm được tin tức nhưng không mở được YouTube Studio của bạn, hãy dán sẵn vài tiêu đề gần đây.",
+ "prompts": [
+  "Nghiên cứu trend ngách nấu ăn cho người bận rộn, đưa tôi 10 ý tưởng video YouTube cho tháng tới.",
+  "Phân tích đối thủ giúp tôi: [dán link kênh]. Video nào của họ được quan tâm, vì sao, và tôi nên làm góc nào khác?",
+  "Lên kế hoạch nội dung tuần này cho trang Facebook bán đồ gốm, 5 bài, một người làm được."
+ ],
+ "limits": [
+  "AI chỉ đọc được số liệu công khai, không thấy lượt giữ chân hay doanh thu của kênh khác.",
+  "Mức tiềm năng là nhận định để bạn chọn đề tài, skill không dự báo lượt xem.",
+  "Facebook và TikTok chặn nhiều nội dung khi chưa đăng nhập, có lúc bạn phải dán tiêu đề hoặc ảnh chụp.",
+  "Skill dừng ở ý tưởng và góc tiếp cận, chưa viết kịch bản đầy đủ."
+ ],
+ "audience": [
+  "YouTuber, TikToker bí đề tài",
+  "Chủ shop tự làm nội dung Fanpage",
+  "Nhân viên content lên lịch tuần, tháng",
+  "Người mới mở kênh cần chọn đề tài"
+ ],
+ "tags": [
+  "tìm trend",
+  "ý tưởng content",
+  "phân tích đối thủ",
+  "kế hoạch nội dung",
+  "ý tưởng video"
+ ]
+}

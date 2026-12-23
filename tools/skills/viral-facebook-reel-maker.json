@@ -1,0 +1,117 @@
+{
+ "slug": "viral-facebook-reel-maker",
+ "name": "viral-facebook-reel-maker",
+ "title": "Làm Reel Facebook, Có Sẵn Bộ Script",
+ "kind": "skill",
+ "groups": [
+  "video-edit",
+  "sales"
+ ],
+ "short": "Học cấu trúc từ kênh mẫu, dựng Reel 1080x1920 từ video của bạn, soạn caption và đặt lịch khi bạn duyệt.",
+ "intro": [
+  "Bạn có fanpage cần Reel đều đặn, có kho video và nhạc nhưng ngại dựng từng bài. Đưa link một kênh bạn muốn học, skill xem các bài của kênh đó làm chủ đề và mở đầu ra sao, rồi dựng Reel từ video của chính bạn.",
+  "Skill kèm sẵn bốn script tạo thư mục, chọn video, dựng và soát file, chép vào máy là chạy. “Xây Kênh Facebook Reels Từ Kho Video” dựng ra cùng kiểu Reel nhưng hướng dẫn tiếng Việt gói trong một file, hợp khi bạn muốn tự đọc và sửa."
+ ],
+ "input": [
+  "Link kênh Facebook muốn học theo và link fanpage của bạn",
+  "Video gốc, nhạc nền, logo nếu có",
+  "Nội dung chữ đã duyệt, hoặc nhờ AI viết nháp"
+ ],
+ "output": [
+  "Reel MP4 1080x1920, 30 fps, mặc định 20 giây",
+  "Ba ảnh xem trước tại 25%, 50% và 75% thời lượng",
+  "Caption cho từng Reel",
+  "File ghi video, nhạc nào đã dùng và lịch đăng"
+ ],
+ "features": [
+  {
+   "t": "Phân tích kênh mẫu",
+   "d": "Ghi lại chủ đề, kiểu mở đầu, độ dài caption, nhịp đăng và số tương tác nhìn thấy, chỉ học cấu trúc."
+  },
+  {
+   "t": "Chia sẵn kho tư liệu",
+   "d": "Tạo 8 thư mục riêng cho video gốc, nhạc, logo, nội dung, thành phẩm, ảnh xem trước, nhật ký và phân tích."
+  },
+  {
+   "t": "Chọn video ít dùng nhất",
+   "d": "Sổ ghi số lần dùng của từng file, video chưa dùng được lấy trước rồi mới quay lại video cũ."
+  },
+  {
+   "t": "Dựng chữ trên nền video",
+   "d": "Tiêu đề và nội dung hiện cố định suốt video, chữ trắng, từ khóa vàng chanh, nền làm tối và chạy chậm."
+  },
+  {
+   "t": "Đặt lịch lên fanpage",
+   "d": "Mở Facebook hoặc Meta Business Suite, tải video, điền caption, chọn giờ trống. Mặc định 9 giờ và 20 giờ."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Khai báo thương hiệu",
+   "d": "Đưa link kênh mẫu, link fanpage và nơi đặt thư mục làm việc."
+  },
+  {
+   "t": "Bỏ tư liệu vào thư mục",
+   "d": "AI tạo thư mục, bạn chép video, nhạc và logo vào đúng chỗ."
+  },
+  {
+   "t": "Duyệt nội dung và Reel",
+   "d": "Đọc chữ trên hình, caption và xem video. Muốn đổi phần nào thì AI chỉ sửa phần đó."
+  },
+  {
+   "t": "Đăng hoặc đặt lịch",
+   "d": "AI tóm tắt tên trang, ngày, giờ rồi dừng lại, bạn gõ “Duyệt” thì mới bấm."
+  }
+ ],
+ "need": [
+  {
+   "t": "FFmpeg và FFprobe",
+   "d": "Bộ phần mềm miễn phí để dựng video, cài một lần."
+  },
+  {
+   "t": "Python 3.10 trở lên",
+   "d": "Miễn phí, dùng để chạy các script của skill."
+  },
+  {
+   "t": "Kho video và nhạc của bạn",
+   "d": "Cần ít nhất một video và một file nhạc. Logo thì có cũng được."
+  },
+  {
+   "t": "Fanpage và trình duyệt cho AI điều khiển",
+   "d": "Chỉ cần khi muốn AI tải bài lên. Bạn tự đăng nhập Facebook, không gửi mật khẩu vào chat."
+  }
+ ],
+ "setup": [
+  "Nói với AI: “Cài FFmpeg và Python cho skill làm Reel”, bấm đồng ý khi máy hỏi quyền.",
+  "Muốn đăng bài: kết nối trình duyệt với AI rồi tự đăng nhập Facebook trong trình duyệt đó."
+ ],
+ "platforms": [
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Dựng video chạy được trên cả ba. Phần đăng bài cần nền tảng đang có quyền điều khiển trình duyệt.",
+ "prompts": [
+  "Thiết lập thư mục làm Reel cho thương hiệu Mộc An, kênh mẫu là [dán link], đăng lên fanpage [dán link].",
+  "Làm Reel tiếp theo với nội dung này, giữ nguyên từng chữ: [dán nội dung].",
+  "Đặt lịch Reel vừa duyệt lên fanpage vào giờ trống gần nhất."
+ ],
+ "limits": [
+  "Chữ hiện cố định cả video, không có phụ đề chạy theo giọng nói.",
+  "Script dựng dùng nhạc nền và bỏ tiếng gốc, nên không hợp video có người nói.",
+  "Tiêu đề dài quá bốn dòng dễ đè xuống phần nội dung, nên viết ngắn.",
+  "Hai skill làm Reel Facebook cho ra cùng kiểu video, chỉ cần cài một."
+ ],
+ "audience": [
+  "Chủ fanpage cần Reel đều mỗi tuần",
+  "Người quản lý nhiều thương hiệu, mỗi nơi một kho riêng",
+  "Shop có sẵn nhiều video quay sản phẩm"
+ ],
+ "tags": [
+  "reel facebook",
+  "đặt lịch reel",
+  "phân tích kênh mẫu",
+  "video fanpage",
+  "meta business suite"
+ ]
+}

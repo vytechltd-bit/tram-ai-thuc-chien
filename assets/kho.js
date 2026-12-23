@@ -1,6 +1,7 @@
 /* Tab Skill & Agent và tab Blog.
    Dữ liệu ở assets/skills-data.js, assets/blog-data.js và assets/blog/<slug>.md, chỉ tải khi mở tab
-   hoặc mở bài. Các file dữ liệu do tools/import_agentskills.py tạo ra.
+   hoặc mở bài. Dữ liệu skill do tools/build_skills.py tạo từ tools/skills/, dữ liệu blog do
+   tools/import_agentskills.py tạo ra.
    index.html gọi TramKho.route(hash) khi địa chỉ đổi và TramKho.setActive(tab) khi chuyển tab. */
 (function () {
   var PACK_URL = "goi.html";
@@ -207,7 +208,7 @@
   function listShell(tab, data) {
     var agents = count(data, function (x) { return x.kind === "agent"; });
     var intro = tab === "skills"
-      ? '<section class="kho-hero"><h2>Kho Skill &amp; Agent, <em>lắp vào là chạy.</em></h2><p>Skill và agent đóng gói sẵn cho Claude, ChatGPT, Codex, Gemini và Antigravity. Chọn theo việc bạn cần làm, bấm vào từng mục để xem nó làm được gì.</p></section>' +
+      ? '<section class="kho-hero"><h2>Kho Skill &amp; Agent, <em>chọn theo việc bạn cần làm.</em></h2><p>Skill và agent đóng gói sẵn cho Claude, Codex và Antigravity. Bấm vào từng mục để xem nó làm được gì, cần chuẩn bị gì, cài và ra lệnh thế nào.</p></section>' +
         '<section class="kho-pack"><div><h3>Một gói, mở toàn bộ kho</h3><p>' + (data.items.length - agents) + " skill và " + agents + " agent nằm chung trong một gói. Mua một lần, nhận một mã, nhập mã là mở khóa tất cả.</p></div>" + packActions() + "</section>"
       : '<section class="kho-hero"><h2>Blog AI, <em>đọc xong làm được ngay.</em></h2><p>Hướng dẫn, đánh giá công cụ và quy trình dùng AI vào công việc, viết bằng tiếng Việt.</p></section><div data-lead>' + postCard(data.items[0], data, true) + "</div>";
     return '<div class="wrap kho-' + (tab === "skills" ? "skills" : "posts") + '">' + intro +
@@ -264,20 +265,99 @@
     return '<section class="kho-more"><h3>' + (tab === "skills" ? "Cùng nhóm việc" : "Bài cùng chủ đề") + '</h3><div class="kho-grid">' +
       list.map(function (x) { return tab === "skills" ? skillCard(x, data) : postCard(x, data); }).join("") + "</div></section>";
   }
-  function section(title, body) { return '<section class="rv-sec"><h3>' + title + "</h3>" + body + "</section>"; }
+  /* Cách cài chung cho mọi skill. {name} là tên thư mục skill, cũng là tên để gọi lệnh. */
+  var COPY_STEP = "Giải nén file ZIP. Tìm thư mục <b>{name}</b> có file SKILL.md bên trong.";
+  var AGENTS_DIR = "Chép cả thư mục đó vào <code>~/.agents/skills/</code>. Trên Windows là <code>%USERPROFILE%\\.agents\\skills\\</code>. Chưa có thư mục này thì tạo mới.";
+  var PLATFORMS = {
+    "claude": {
+      name: "Claude web, app", call: "Dùng skill {name}: ",
+      steps: [
+        "Mở claude.ai, vào <b>Settings › Capabilities</b> và bật quyền chạy mã, tạo file.",
+        "Vào <b>Customize › Skills</b>, bấm dấu <b>+</b>, chọn <b>Create skill</b> rồi <b>Upload a skill</b>.",
+        "{zip}",
+        "Mở cuộc trò chuyện mới và dán câu lệnh mẫu ở phần Cách dùng."
+      ]
+    },
+    "claude-code": {
+      name: "Claude Code", call: "/{name} ",
+      steps: [
+        COPY_STEP,
+        "Chép cả thư mục đó vào <code>~/.claude/skills/</code>. Trên Windows là <code>%USERPROFILE%\\.claude\\skills\\</code>. Chưa có thư mục này thì tạo mới.",
+        "Mở Claude Code, gõ <code>/{name}</code> kèm yêu cầu. Chưa thấy skill thì chạy <code>/reload-skills</code>."
+      ]
+    },
+    "codex": {
+      name: "Codex", call: "${name} ",
+      steps: [
+        COPY_STEP,
+        AGENTS_DIR,
+        "Mở Codex, gõ <code>${name}</code> kèm yêu cầu. Trong app ChatGPT trên máy tính thì gõ <code>@</code> rồi chọn skill. Chưa thấy skill thì khởi động lại ứng dụng."
+      ]
+    },
+    "antigravity": {
+      name: "Antigravity", call: "/{name} ",
+      steps: [
+        COPY_STEP,
+        AGENTS_DIR + " Codex cũng đọc thư mục này nên chỉ cần chép một lần.",
+        "Mở Antigravity, gõ <code>/{name}</code> kèm yêu cầu."
+      ]
+    }
+  };
+  var platform = null; /* nền tảng khách chọn gần nhất, giữ khi chuyển sang skill khác */
+
+  function fill(text, name) {
+    /* Gói này để SKILL.md ở ngoài cùng, Claude web lại đòi file nằm trong thư mục trùng tên skill */
+    var zip = name === "ke-chuyen-ban-hang"
+      ? "Giải nén file ZIP, đặt SKILL.md vào thư mục tên <b>{name}</b>, nén lại thư mục đó rồi tải lên. Gạt công tắc để bật skill."
+      : "Chọn file ZIP vừa tải về, không cần giải nén. Gạt công tắc để bật skill.";
+    return text.replace("{zip}", zip).split("{name}").join(name);
+  }
+  function pick(s) { return s.platforms.indexOf(platform) >= 0 ? platform : s.platforms[0]; }
+  function bullets(list) { return "<ul>" + list.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>"; }
+  function pairs(list, tag, cls) {
+    return "<" + tag + ' class="' + cls + '">' + list.map(function (x) {
+      return "<li><h4>" + esc(x.t) + "</h4><p>" + esc(x.d) + "</p></li>";
+    }).join("") + "</" + tag + ">";
+  }
+  function installHtml(s) {
+    var on = pick(s);
+    return '<div class="kho-plats" role="group" aria-label="Chọn công cụ AI bạn dùng">' + s.platforms.map(function (id) {
+      return '<button type="button" class="kho-plat" data-plat="' + id + '" aria-pressed="' + (id === on) + '">' + PLATFORMS[id].name + "</button>";
+    }).join("") + '</div><ol class="kho-install">' + PLATFORMS[on].steps.map(function (x) { return "<li>" + fill(x, s.name) + "</li>"; }).join("") + "</ol>";
+  }
+  function promptsHtml(s) {
+    var call = fill(PLATFORMS[pick(s)].call, s.name);
+    return s.prompts.map(function (x) {
+      return '<div class="kho-code kho-prompt"><button type="button" data-kho-copy>Sao chép</button><pre><code>' + esc(call + x) + "</code></pre></div>";
+    }).join("");
+  }
+  function section(id, title, body) {
+    return '<section class="rv-sec" id="sp-' + id + '"><h3>' + title + "</h3>" + body + "</section>";
+  }
   function renderSkill(s, data) {
+    var parts = [
+      ["gioi-thieu", "Giới thiệu", s.intro.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("")],
+      ["lam-duoc-gi", "Làm được gì", pairs(s.features, "ul", "kho-feats")],
+      ["chuan-bi", "Cần chuẩn bị", pairs(s.need, "ul", "kho-needs")],
+      ["cai-dat", "Cách cài đặt", '<p>Chọn công cụ AI bạn đang dùng.</p><div data-install>' + installHtml(s) + "</div>" +
+        (s.platformNote ? '<p class="kho-note">' + esc(s.platformNote) + "</p>" : "") +
+        (s.setup.length ? "<h4>Thiết lập thêm cho skill này</h4><ol class=\"kho-install\">" + s.setup.map(function (x) { return "<li>" + inline(x) + "</li>"; }).join("") + "</ol>" : "")],
+      ["cach-dung", "Cách dùng", pairs(s.steps, "ol", "kho-steps") + "<h4>Câu lệnh mẫu</h4><p>Chép một câu, thay phần thông tin của bạn rồi gửi cho AI.</p><div data-prompts>" + promptsHtml(s) + "</div>"],
+      ["gioi-han", "Giới hạn cần biết", bullets(s.limits)],
+      ["hop-voi-ai", "Hợp với ai", bullets(s.audience)]
+    ];
     views.skills.innerHTML = '<div class="wrap kho-detail kho-skills">' + crumb("skills", s.title) +
       '<div class="kho-product">' + cover(s.image, s.title, "").replace(' loading="lazy"', "") + "</span><div>" +
       '<div class="rv-badges"><span class="rv-badge">' + (s.kind === "agent" ? "Agent" : "Skill") + "</span>" +
       s.groups.map(function (g) { return '<span class="rv-badge-o">' + esc(groupName(data, g)) + "</span>"; }).join("") + "</div>" +
       '<h2 class="rv-title">' + esc(s.title) + '</h2><p class="rv-lead">' + esc(s.short) + "</p>" +
-      '<div class="kho-lock"><p>Sản phẩm này nằm trong gói trọn bộ ' + data.items.length + " skill và agent, không bán lẻ.</p>" + packActions() + "</div>" +
-      section("Làm được gì", "<ul>" + s.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>") +
-      section("Giới thiệu", s.desc.split(/\n+/).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("")) +
-      section("Hợp với ai", "<p>" + esc(s.audience) + "</p>") +
-      section("Cách dùng sau khi mở khóa", "<p>" + esc(s.usage) + "</p>") +
-      section("Chạy được trên", '<div class="rv-topics">' + s.compat.map(function (c) { return '<span class="rv-topic">' + esc(c) + "</span>"; }).join("") + "</div>") +
-      "</div></div>" + related("skills", data, s) + "</div>";
+      '<div class="kho-io"><div><h3>Bạn đưa vào</h3>' + bullets(s.input) + '</div><div><h3>Bạn nhận về</h3>' + bullets(s.output) + "</div></div>" +
+      '<p class="kho-runs"><span>Chạy trên</span>' + s.platforms.map(function (id) { return '<span class="rv-topic">' + PLATFORMS[id].name + "</span>"; }).join("") + "</p>" +
+      '<div class="kho-lock"><p>Nằm trong gói trọn bộ ' + data.items.length + " skill và agent, không bán lẻ.</p>" + packActions() + "</div>" +
+      '</div></div><div class="rv-layout"><div>' + parts.map(function (x) { return section(x[0], x[1], x[2]); }).join("") +
+      '</div><aside class="rv-side"><nav class="rv-toc" aria-label="Mục trong trang"><h3>Trong trang</h3>' + parts.map(function (x) {
+        return '<button type="button" class="rv-toc-link" data-sec="sp-' + x[0] + '">' + x[1] + "</button>";
+      }).join("") + "</nav></aside></div>" + related("skills", data, s) + "</div>";
   }
   function renderPost(p, data) {
     var root = views.blog;
@@ -384,6 +464,14 @@
         f.page += Number(b.getAttribute("data-page"));
         renderResults(tab, window[sources[tab].name]);
         root.querySelector(".kho-layout").scrollIntoView({ block: "start" });
+      } else if (b.hasAttribute("data-plat")) {
+        platform = b.getAttribute("data-plat");
+        var item = bySlug(window[sources.skills.name], current.slug);
+        root.querySelector("[data-install]").innerHTML = installHtml(item);
+        root.querySelector("[data-prompts]").innerHTML = promptsHtml(item);
+        root.querySelector('[data-plat="' + platform + '"]').focus();
+      } else if (b.hasAttribute("data-sec")) {
+        document.getElementById(b.getAttribute("data-sec")).scrollIntoView({ behavior: "smooth" });
       } else if (b.hasAttribute("data-head")) {
         root.querySelectorAll(".kho-article > h3")[b.getAttribute("data-head")].scrollIntoView({ behavior: "smooth" });
       } else if (b.hasAttribute("data-kho-copy")) {

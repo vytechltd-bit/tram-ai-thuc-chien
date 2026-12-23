@@ -1,0 +1,111 @@
+{
+ "slug": "youtube-thumbnail-strategist",
+ "name": "youtube-thumbnail-strategist",
+ "title": "Chiến Lược Thumbnail YouTube",
+ "kind": "skill",
+ "groups": [
+  "youtube",
+  "image",
+  "sales"
+ ],
+ "short": "Đưa tiêu đề hoặc kịch bản, nhận 3 phương án thumbnail khác ý tưởng, prompt tạo ảnh và bảng điểm từng bản.",
+ "intro": [
+  "Bạn có tiêu đề hoặc kịch bản nhưng chưa biết thumbnail nên cho thấy điều gì, hoặc đã có ảnh mà nhìn trên điện thoại thì rối. Skill chốt người xem, lời hứa của video, rồi dựng ba phương án A/B/C hoặc chấm ảnh có sẵn.",
+  "Ba phương án phải cho ba lý do bấm khác nhau; đổi màu hay đổi mũi tên không được tính là bản mới. Mỗi bản được chấm trên thang 100 với 10 tiêu chí. Hứa sai nội dung hoặc chữ chỉ lặp tiêu đề thì bị loại, dù điểm cao."
+ ],
+ "input": [
+  "Tiêu đề, ý tưởng hoặc kịch bản video",
+  "Ảnh thumbnail có sẵn nếu cần chấm",
+  "Ảnh nhân vật, sản phẩm, màu kênh nếu bắt buộc phải có"
+ ],
+ "output": [
+  "Bản chốt chiến lược: người xem, lời hứa, câu hỏi mở",
+  "3 phương án A/B/C có bố cục, chữ, màu, điểm mạnh và rủi ro",
+  "Prompt tạo ảnh 16:9 kèm prompt loại trừ khi bạn yêu cầu",
+  "Bảng điểm và gợi ý bản nên thử trước"
+ ],
+ "features": [
+  {
+   "t": "Chọn kiểu bố cục theo nội dung",
+   "d": "Có 9 kiểu như so sánh, trước và sau, tương phản kích thước. Kênh không lộ mặt vẫn có kiểu phù hợp."
+  },
+  {
+   "t": "Chia việc cho tiêu đề và ảnh",
+   "d": "Tiêu đề nêu vấn đề, ảnh đưa bằng chứng, mâu thuẫn hoặc hệ quả, nên hai phần không nói lại cùng một ý."
+  },
+  {
+   "t": "Viết prompt đủ để dựng",
+   "d": "Prompt ghi vị trí theo phần trăm, thứ tự lớp, ánh sáng, vai trò từng màu và vùng chừa trống để đặt chữ."
+  },
+  {
+   "t": "Chấm thumbnail có sẵn",
+   "d": "Xem ảnh ở cỡ lớn và cỡ nhỏ khoảng 240 px, chỉ ra điểm yếu lớn nhất và chỗ sửa ít mà đáng nhất."
+  },
+  {
+   "t": "Sửa đúng phần bạn yêu cầu",
+   "d": "Giữ nguyên tiêu đề, người xem, nhận diện kênh và các chi tiết bạn đã chốt, chỉ thay phần cần đổi."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Đưa thông tin video",
+   "d": "Dán tiêu đề và kịch bản. Càng rõ video thật sự có gì, phương án càng bám đúng nội dung."
+  },
+  {
+   "t": "Xem ba phương án",
+   "d": "So lý do bấm, bố cục, điểm và rủi ro của A, B, C rồi chọn bản muốn làm."
+  },
+  {
+   "t": "Lấy prompt hoặc ảnh",
+   "d": "Yêu cầu viết prompt cho bản đã chọn. Trên nền tảng có tạo ảnh, bạn nhờ AI vẽ luôn."
+  },
+  {
+   "t": "Chèn chữ và thử",
+   "d": "Đặt chữ bằng phần mềm thiết kế, rồi đưa tối đa ba bản vào tính năng thử thumbnail của YouTube."
+  }
+ ],
+ "need": [
+  {
+   "t": "Tiêu đề hoặc kịch bản video",
+   "d": "Thiếu kịch bản vẫn làm được, phần chưa rõ sẽ được ghi thành giả định."
+  },
+  {
+   "t": "Công cụ tạo ảnh AI",
+   "d": "Chỉ cần khi bạn muốn ra ảnh từ prompt. Phần tư vấn và chấm điểm không cần."
+  },
+  {
+   "t": "Phần mềm thiết kế để chèn chữ",
+   "d": "AI tạo ảnh hay viết sai chữ, nhất là dấu tiếng Việt."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Codex và Antigravity tạo được ảnh từ prompt; trên Claude, bạn nhận chiến lược, prompt và bảng điểm rồi tạo ảnh ở nơi khác.",
+ "prompts": [
+  "Tạo 3 concept thumbnail A/B/C kèm prompt cho video: Tôi sống bằng 50 nghìn một ngày trong một tuần.",
+  "Chấm thumbnail trong ảnh này, tiêu đề là “Tool miễn phí đấu tool 200 đô”, chỉ ra chỗ cần sửa trước.",
+  "Đây là kịch bản video lịch sử không lộ mặt, gợi ý thumbnail không dùng khuôn mặt người."
+ ],
+ "limits": [
+  "Điểm số cho biết bản nào nên thử trước, không dự đoán được lượt bấm. Kết quả phải xem trên YouTube.",
+  "Chưa có ảnh thật thì điểm chỉ tính cho ý tưởng, chưa tính chất lượng hình và chữ.",
+  "Chỉ làm thumbnail video YouTube khung ngang 16:9, không làm poster hay ảnh bài đăng mạng xã hội."
+ ],
+ "audience": [
+  "Người làm YouTube tự làm thumbnail",
+  "Designer nhận làm thumbnail cho kênh",
+  "Chủ kênh không lộ mặt cần ý tưởng hình"
+ ],
+ "tags": [
+  "thumbnail YouTube",
+  "ý tưởng thumbnail",
+  "prompt thumbnail",
+  "chấm thumbnail",
+  "thử nghiệm A/B"
+ ]
+}

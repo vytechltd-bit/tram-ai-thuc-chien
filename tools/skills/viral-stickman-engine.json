@@ -1,0 +1,119 @@
+{
+ "slug": "viral-stickman-engine",
+ "name": "viral-stickman-engine",
+ "title": "Video Người Que Kèm Prompt Chuyển Động",
+ "kind": "skill",
+ "groups": [
+  "youtube"
+ ],
+ "short": "Chọn ngách và số phút, nhận bộ 7 file gồm lời đọc, prompt ảnh, prompt chuyển động và phần đăng YouTube.",
+ "intro": [
+  "Bạn có công cụ biến ảnh thành video và muốn làm phim người que có cử động, nhưng ngồi viết hàng trăm prompt thì nản. Cho skill biết chủ đề và số phút, nó tra tư liệu, viết lời đọc rồi soạn đủ prompt ảnh lẫn prompt chuyển động.",
+  "Điểm riêng là mỗi ảnh có một prompt chuyển động đi cùng, và ngoại hình nhân vật, bối cảnh được viết lại đầy đủ trong từng prompt để các ảnh giống nhau. Bạn nhập số phút tùy ý. Cần nhiều biểu đồ nền trắng hoặc short dọc 30 đến 60 giây thì chọn Phim Tài Liệu Người Que."
+ ],
+ "input": [
+  "Một chủ đề, hoặc một trong 6 ngách có sẵn",
+  "Số phút của video"
+ ],
+ "output": [
+  "File lời đọc sạch, không lẫn link hay chú thích nguồn",
+  "Danh sách prompt ảnh có mốc thời gian, khoảng 3 đến 5 giây một ảnh",
+  "Danh sách prompt chuyển động, số lượng bằng số ảnh",
+  "Hai file chỉ có prompt để dán hàng loạt",
+  "Tiêu đề, mô tả, thẻ tag, prompt thumbnail và bảng thống kê số lượng"
+ ],
+ "features": [
+  {
+   "t": "Tìm đề tài theo ngách",
+   "d": "Chọn một trong 6 ngách như người cổ đại, vũ trụ, động vật. Skill tra tiêu đề gần đây rồi đưa 5 đề tài kèm lý do."
+  },
+  {
+   "t": "Viết lời đọc có dẫn chứng",
+   "d": "Lời đọc theo 8 nhịp kể, nêu tên nghiên cứu, địa điểm, con số, và cứ 30 đến 60 giây lại đặt một câu hỏi."
+  },
+  {
+   "t": "Giữ nhân vật đồng nhất",
+   "d": "Tóc, màu da, quần áo, đồ vật được chốt trước rồi viết lại nguyên văn trong mọi prompt có nhân vật đó."
+  },
+  {
+   "t": "Ghép chuyển động theo ảnh",
+   "d": "Mỗi ảnh có prompt tả máy quay và nhân vật di chuyển ra sao, thay đổi giữa đứng yên, đẩy vào, lia và bám theo."
+  },
+  {
+   "t": "Xuất file dán hàng loạt",
+   "d": "Mỗi prompt nằm trên một dòng, cách nhau một dòng trống, có file riêng cho ảnh và cho chuyển động."
+  },
+  {
+   "t": "Soạn phần đăng YouTube",
+   "d": "Có tiêu đề, mô tả, thẻ tag tối đa 500 ký tự và một prompt thumbnail ngang 16:9 kèm 1 đến 3 từ."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Chọn chủ đề",
+   "d": "Đưa chủ đề có sẵn để đi thẳng vào việc, hoặc chọn ngách rồi chọn một trong 5 tiêu đề."
+  },
+  {
+   "t": "Nhập số phút",
+   "d": "Skill tính số từ theo tốc độ đọc 145 từ mỗi phút. Video 5 phút khoảng 725 từ."
+  },
+  {
+   "t": "Nhận 7 file",
+   "d": "Skill làm liền từ lời đọc đến thumbnail. Muốn duyệt từng phần thì nói trước khi nó bắt đầu."
+  },
+  {
+   "t": "Tạo hình và dựng",
+   "d": "Bạn dán prompt ảnh để tạo ảnh, dùng prompt chuyển động cho từng ảnh, rồi ghép với giọng đọc."
+  }
+ ],
+ "need": [
+  {
+   "t": "Tìm kiếm web đang bật",
+   "d": "Skill cần tra tiêu đề gần đây và tư liệu cho lời đọc."
+  },
+  {
+   "t": "Công cụ tạo ảnh và tạo video từ ảnh",
+   "d": "Mỗi 3 đến 5 giây video cần một ảnh và một clip, nên tính trước credit của công cụ bạn dùng."
+  },
+  {
+   "t": "Giọng đọc và phần mềm dựng",
+   "d": "Skill chỉ viết lời, bạn tự thu giọng và ghép video."
+  },
+  {
+   "t": "Python 3 trên máy",
+   "d": "Dùng để tách file prompt và đếm số lượng khi chạy trên máy bạn. Tải miễn phí tại python.org."
+  }
+ ],
+ "setup": [],
+ "platforms": [
+  "claude",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "platformNote": "Trên Codex và Antigravity, bạn có thể nhờ AI vẽ ảnh từ prompt; trên Claude, bạn mang prompt sang công cụ tạo ảnh khác.",
+ "prompts": [
+  "Bắt đầu làm video người que, cho tôi chọn ngách trước.",
+  "Làm video người que 5 phút, khung ngang 16:9, về cách người tiền sử sống qua mùa đông.",
+  "Viết lại prompt chuyển động cho ảnh 10 đến 20, giữ nguyên lời đọc và prompt ảnh."
+ ],
+ "limits": [
+  "Skill xuất file chữ. Ảnh, clip, giọng đọc và bản dựng cuối là phần bạn làm bằng công cụ khác.",
+  "Prompt ảnh không ghi sẵn khung dọc hay ngang, bạn cần nói tỉ lệ ngay từ đầu.",
+  "Độ dài tính theo 145 từ mỗi phút, lời đọc tiếng Việt nên đọc thử để đo lại.",
+  "Nguồn tư liệu không nằm trong file giao, bạn cần thì yêu cầu AI liệt kê riêng."
+ ],
+ "audience": [
+  "Người làm kênh YouTube hoạt hình người que",
+  "Người đã có công cụ biến ảnh thành video",
+  "Nhóm sản xuất cần file prompt chạy hàng loạt"
+ ],
+ "tags": [
+  "người que",
+  "stickman",
+  "prompt chuyển động",
+  "video giải thích",
+  "kịch bản YouTube",
+  "hoạt hình AI"
+ ]
+}
