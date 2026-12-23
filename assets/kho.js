@@ -175,7 +175,7 @@
       '<div class="kho-foot"><span>' + viDate(p.date) + "</span><b>" + p.minutes + " phút đọc</b></div></div></a>";
   }
   function packActions() {
-    return '<div class="kho-actions"><a class="btn btn-violet" href="' + PACK_URL + '">Mở khóa trọn bộ</a><a class="btn" href="' + CODE_URL + '">Nhập mã</a></div>';
+    return '<div class="kho-actions"><a class="btn btn-violet" href="' + PACK_URL + '">Xem Combo Skill</a><a class="btn" href="' + CODE_URL + '">Nhập mã</a></div>';
   }
 
   /* ---------- Trang danh sách ---------- */
@@ -209,7 +209,7 @@
     var agents = count(data, function (x) { return x.kind === "agent"; });
     var intro = tab === "skills"
       ? '<section class="kho-hero"><h2>Kho Skill &amp; Agent, <em>chọn theo việc bạn cần làm.</em></h2><p>Skill và agent đóng gói sẵn cho Claude, Codex và Antigravity. Bấm vào từng mục để xem nó làm được gì, cần chuẩn bị gì, cài và ra lệnh thế nào.</p></section>' +
-        '<section class="kho-pack"><div><h3>Một gói, mở toàn bộ kho</h3><p>' + (data.items.length - agents) + " skill và " + agents + " agent nằm chung trong một gói. Mua một lần, nhận một mã, nhập mã là mở khóa tất cả.</p></div>" + packActions() + "</section>"
+        '<section class="kho-pack"><div><h3>Combo Skill: một gói, mở toàn bộ kho</h3><p>' + (data.items.length - agents) + " skill và " + agents + " agent nằm chung trong một gói. Mua một lần, nhận một mã, nhập mã là mở khóa tất cả.</p></div>" + packActions() + "</section>"
       : '<section class="kho-hero"><h2>Blog AI, <em>đọc xong làm được ngay.</em></h2><p>Hướng dẫn, đánh giá công cụ và quy trình dùng AI vào công việc, viết bằng tiếng Việt.</p></section><div data-lead>' + postCard(data.items[0], data, true) + "</div>";
     return '<div class="wrap kho-' + (tab === "skills" ? "skills" : "posts") + '">' + intro +
       '<div class="kho-layout"><aside class="kho-side" aria-label="Bộ lọc">' + sideHtml(tab, data) + "</aside><div>" +
@@ -353,7 +353,7 @@
       '<h2 class="rv-title">' + esc(s.title) + '</h2><p class="rv-lead">' + esc(s.short) + "</p>" +
       '<div class="kho-io"><div><h3>Bạn đưa vào</h3>' + bullets(s.input) + '</div><div><h3>Bạn nhận về</h3>' + bullets(s.output) + "</div></div>" +
       '<p class="kho-runs"><span>Chạy trên</span>' + s.platforms.map(function (id) { return '<span class="rv-topic">' + PLATFORMS[id].name + "</span>"; }).join("") + "</p>" +
-      '<div class="kho-lock"><p>Nằm trong gói trọn bộ ' + data.items.length + " skill và agent, không bán lẻ.</p>" + packActions() + "</div>" +
+      '<div class="kho-lock"><p>Nằm trong Combo Skill gồm ' + data.items.length + " skill và agent, không bán lẻ.</p>" + packActions() + "</div>" +
       '</div></div><div class="rv-layout"><div>' + parts.map(function (x) { return section(x[0], x[1], x[2]); }).join("") +
       '</div><aside class="rv-side"><nav class="rv-toc" aria-label="Mục trong trang"><h3>Trong trang</h3>' + parts.map(function (x) {
         return '<button type="button" class="rv-toc-link" data-sec="sp-' + x[0] + '">' + x[1] + "</button>";

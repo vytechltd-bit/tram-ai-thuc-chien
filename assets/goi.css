@@ -1,4 +1,4 @@
-/* Trang gói trọn bộ. Bảng màu lấy nguyên từ index.html để hai trang đồng bộ. */
+/* Trang Combo Skill. Bảng màu lấy nguyên từ index.html để hai trang đồng bộ. */
 :root{
   --bg:#050505; --card:#0e0e0e; --card2:#171717; --line:#232323; --line2:#3d3d3d;
   --ink:#faf6ea; --ink2:#f0e7cd; --muted:#d3c5a0; --faint:#ab9871;
@@ -65,21 +65,23 @@ section.hero{padding-top:44px}
 .key-code{font:600 clamp(16px,1.75vw,23px)/1.2 var(--mono);white-space:nowrap}
 .key-foot{font-size:14.5px;font-weight:600}
 
-/* Gói */
-.plan{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:var(--card);border:1px solid var(--accent);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
-.plan-in{padding:34px 36px}
-.plan h3{font-size:25px;font-weight:800;line-height:1.25}
-.plan .sub{color:var(--muted);margin:4px 0 20px}
-.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 26px}
-.checks li{position:relative;padding-left:28px;line-height:1.5}
+/* Thẻ giá: giá gốc gạch ngang, nhãn giảm, giá bán, quyền lợi, nút mua */
+.plan{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}
+.plan-card{padding:34px 36px;background:var(--card);border:1px solid var(--accent);border-radius:20px;box-shadow:var(--shadow)}
+.plan h3{font-size:21px;font-weight:800;line-height:1.3}
+.was{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:19px;color:var(--muted)}
+.off{padding:3px 9px;border-radius:7px;background:#C93A2B;color:#fff;font-size:13.5px;font-weight:800;line-height:1.4}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-top:4px;font-size:clamp(42px,4.6vw,58px);font-weight:800;line-height:1.1;letter-spacing:-.03em}
+.price small{font-size:15.5px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.deal{margin-top:8px;font-size:15px;font-weight:700;color:var(--accent)}
+.checks{list-style:none;margin:24px 0 28px;padding:0;display:grid;gap:12px}
+.checks li{position:relative;padding-left:30px;line-height:1.5}
 .checks li::before{content:"";position:absolute;left:3px;top:6px;width:13px;height:7px;border:solid var(--accent);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
-.plan-buy{padding:34px 32px;background:var(--accent-soft);border-left:1px solid var(--line2);display:flex;flex-direction:column;justify-content:center;gap:12px}
-.price{font-size:36px;font-weight:800;line-height:1.15;letter-spacing:-.02em}
-.term{color:var(--muted);margin-bottom:8px}
-.note{font-size:14px;color:var(--muted);text-align:center}
+.note{margin-top:12px;font-size:14px;color:var(--muted);text-align:center}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .cho{display:inline-block;border:1.5px dashed var(--accent);border-radius:8px;padding:2px 10px;color:var(--accent)}
-.price .cho{font-size:25px;padding:7px 14px}
-.steps{list-style:none;counter-reset:b;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.price .cho{font-size:25px;padding:7px 14px;letter-spacing:0}
+.steps{list-style:none;counter-reset:b;margin:24px 0 30px;padding:0;display:grid;gap:24px}
 .steps li{counter-increment:b;position:relative;padding-left:54px}
 .steps li::before{content:counter(b);position:absolute;left:0;top:2px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:800}
 .steps b,.steps span{display:block}
@@ -158,7 +160,7 @@ footer b{color:var(--ink)}
 @media (max-width:1239px){html{scroll-padding-top:128px}}
 @media (max-width:1023px){
   .hero,.plan,.unlock{grid-template-columns:minmax(0,1fr)}
-  .plan-buy{border-left:0;border-top:1px solid var(--line2)}
+  .plan{gap:36px}
   .wall{height:360px}
   .key-code{font-size:clamp(16px,4.6vw,23px)}
   .lib{grid-template-columns:minmax(0,1fr);gap:14px}
@@ -171,11 +173,9 @@ footer b{color:var(--ink)}
   section.wrap{padding-top:56px}
   section.hero{padding-top:30px;gap:32px}
   .wall{height:300px}
-  .plan-in,.plan-buy,.unlock,.pay{padding:24px 20px}
+  .plan-card,.unlock,.pay{padding:24px 20px}
   .qr{flex-direction:column;gap:20px}
   .qr>div{width:100%}
-  .checks,.steps{grid-template-columns:minmax(0,1fr)}
-  .steps{gap:18px}
   .field{flex-direction:column}
   .field input{flex:none;font-size:16px}
   .cats{margin:0 -16px;padding:3px 16px}

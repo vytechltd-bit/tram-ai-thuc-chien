@@ -1,4 +1,4 @@
-# Phần máy chủ của gói trọn bộ
+# Phần máy chủ của Combo Skill
 
 Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Functions, không cần cài thêm thư viện.
 
