@@ -95,6 +95,12 @@ section.hero{padding-top:44px}
 .qr dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 22px;margin:16px 0 0}
 .qr dt{color:var(--muted)}
 .qr dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.qr-anh{flex:none;display:grid;gap:12px;justify-items:center}
+.qr-meo{margin-top:8px;font-size:14.5px;color:var(--muted)}
+.qr dd{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:40px}
+.qr dt{align-self:center}
+.chep{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid var(--line2);background:var(--card2);color:var(--ink2);font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.chep:hover{border-color:var(--accent);color:var(--accent)}
 #ckNoiDung,.new-code{font-family:var(--mono)}
 .new-code{margin:14px 0 20px;font-size:clamp(19px,3vw,30px);font-weight:600;color:var(--accent);overflow-wrap:anywhere}
 
@@ -176,6 +182,10 @@ footer b{color:var(--ink)}
   .plan-card,.unlock,.pay{padding:24px 20px}
   .qr{flex-direction:column;gap:20px}
   .qr>div{width:100%}
+  .chep{min-height:44px;margin-left:auto;padding:0 10px}
+  .qr dl{grid-template-columns:minmax(0,1fr);gap:0}
+  .qr dt{font-size:13.5px;margin-top:8px}
+  .qr dd{flex-wrap:nowrap;min-height:44px}
   .field{flex-direction:column}
   .field input{flex:none;font-size:16px}
   .cats{margin:0 -16px;padding:3px 16px}

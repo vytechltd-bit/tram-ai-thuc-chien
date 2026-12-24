@@ -9,5 +9,12 @@
     soNgay: null,    // số ngày mã còn hạn, ví dụ 365; null là không hết hạn
     zalo: "https://zalo.me/0968126922"
   };
+  /* Trang và máy chủ cùng dùng: trả về email hoặc số điện thoại đã viết gọn, null nếu không đúng dạng */
+  GOI.chuanLienHe = function (s) {
+    s = String(s || "").trim();
+    if (s.length <= 100 && /^[^\s@<>",;:]+@[^\s@<>",;:]+\.[a-z]{2,}$/i.test(s)) return s.toLowerCase();
+    var so = s.replace(/[\s.()-]/g, "").replace(/^(\+?84|0084)0?/, "0");
+    return /^0[35789]\d{8}$/.test(so) ? so : null;
+  };
   if (typeof module === "object" && module.exports) module.exports = GOI; else goc.TRAM_GOI = GOI;
 })(this);

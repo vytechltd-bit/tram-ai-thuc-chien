@@ -7,7 +7,9 @@
                           404 sai mã, 403 mã bị khóa, 409 quá số máy, 410 hết hạn, 429 thử quá nhiều
      POST   /api/tai      {slug} hoặc {tatCa: true} -> 200 {url} là link tải tạm, hết hạn sau ít phút
      DELETE /api/kho      -> 200 {} và xóa cookie phiên
-     POST   /api/don      {lienHe} -> 200 thông tin chuyển khoản; 503 chưa mở bán
+     POST   /api/don      {lienHe} -> 200 thông tin chuyển khoản, kèm {guiEmail} nếu mã sẽ gửi qua email;
+                          400 liên hệ sai dạng, 503 chưa mở bán
+     GET    /api/don?qr=1 -> 200 ảnh QR của đơn đang có, để khách lưu về máy
      GET    /api/don      -> 200 đơn đang có, kèm {ma} khi tiền đã về; 404 chưa có đơn
 */
 (function () {
@@ -219,7 +221,8 @@
   });
 
   /* ---------- Mua gói: chuyển khoản QR, tiền về thì hiện mã ---------- */
-  var hen = null, maMoi = "";
+  var hen = null, maMoi = "", donNay = null, anhQR = null;
+  var LIEN_HE_SAI = "Bạn kiểm tra lại: số Zalo gồm 10 số, hoặc email dạng ten@gmail.com.";
   function hienBuoc(id) {
     ["buocLienHe", "buocQR", "buocMa"].forEach(function (b) { $(b).hidden = b !== id; });
     $("muaHang").hidden = !id;
@@ -232,7 +235,9 @@
       hienBuoc("buocMa");
       return;
     }
-    $("qr").src = d.qr;
+    if (!donNay || donNay.qr !== d.qr) { $("qr").src = d.qr; layAnhQR(); }
+    donNay = d;
+    if (d.guiEmail) $("thongBaoEmail").hidden = false;
     $("ckTien").textContent = tien(d.soTien - d.daNhan);
     $("ckNganHang").textContent = d.nganHang;
     $("ckSo").textContent = d.soTaiKhoan;
@@ -259,17 +264,63 @@
   });
   $("buocLienHe").addEventListener("submit", function (e) {
     e.preventDefault();
-    var o = $("lienHe"), nut = $("nutTaoDon"), lh = o.value.trim();
-    if (lh.length < 6) { bao($("thongBaoLienHe"), "Bạn nhập số Zalo hoặc email để được cấp lại mã khi cần.", "bad"); o.focus(); return; }
+    var o = $("lienHe"), nut = $("nutTaoDon"), lh = GOI.chuanLienHe(o.value);
+    if (!lh) {
+      o.setAttribute("aria-invalid", "true");
+      bao($("thongBaoLienHe"), o.value.trim() ? LIEN_HE_SAI : "Bạn nhập số Zalo hoặc email để được cấp lại mã khi cần.", "bad");
+      o.focus();
+      return;
+    }
     nut.disabled = true;
     goi("/api/don", "POST", { lienHe: lh }).then(hienDon).catch(function (err) {
       bao($("thongBaoLienHe"), err.status === 429 ? LOI[429] : "Chưa tạo được đơn. Bạn thử lại, hoặc nhắn Zalo để được hỗ trợ.", "bad");
     }).then(function () { nut.disabled = false; });
   });
+  $("lienHe").addEventListener("input", function () { this.removeAttribute("aria-invalid"); });
+
   $("chepMa").addEventListener("click", function () {
     var nut = this;
     navigator.clipboard.writeText(maMoi).then(function () { nut.textContent = "Đã sao chép"; })
       .catch(function () { nut.textContent = "Bạn bôi đen mã để chép"; });
+  });
+  document.querySelectorAll("[data-chep]").forEach(function (nut) {
+    nut.addEventListener("click", function () {
+      var chu = { tien: String(donNay.soTien - donNay.daNhan), so: donNay.soTaiKhoan, noiDung: donNay.noiDung }[nut.getAttribute("data-chep")];
+      Promise.resolve().then(function () { return navigator.clipboard.writeText(chu); })
+        .then(function () { nut.textContent = "Đã sao chép"; })
+        .catch(function () {
+          /* Trình duyệt trong app chặn sao chép: bôi đen sẵn để khách tự chép */
+          getSelection().selectAllChildren(nut.previousElementSibling);
+          nut.textContent = "Giữ để chép";
+        })
+        .then(function () { setTimeout(function () { nut.textContent = "Sao chép"; }, 1800); });
+    });
+  });
+
+  /* Tải sẵn ảnh QR: bảng chia sẻ của điện thoại chỉ mở được ngay lúc khách bấm, không chờ mạng được */
+  function layAnhQR() {
+    anhQR = null;
+    fetch("/api/don?qr=1", { credentials: "same-origin" }).then(function (r) {
+      if (!r.ok || (r.headers.get("content-type") || "").indexOf("image/") !== 0) throw new Error("HTTP " + r.status);
+      return r.blob();
+    }).then(function (b) {
+      anhQR = new File([b], "qr-combo-skill." + (b.type.split("/")[1] || "png"), { type: b.type });
+    }).catch(function () { /* lúc bấm Lưu sẽ hướng dẫn chụp màn hình */ });
+  }
+  $("luuQR").addEventListener("click", function () {
+    var nut = this;
+    function noi(chu) { nut.textContent = chu; setTimeout(function () { nut.textContent = "Lưu ảnh QR"; }, 2500); }
+    if (!anhQR) { noi("Bạn chụp màn hình nhé"); return; }
+    /* iPhone chỉ lưu được vào thư viện ảnh qua bảng chia sẻ */
+    if (matchMedia("(pointer:coarse)").matches && navigator.canShare && navigator.canShare({ files: [anhQR] })) {
+      navigator.share({ files: [anhQR] }).catch(function (e) { if (e.name !== "AbortError") noi("Bạn chụp màn hình nhé"); });
+      return;
+    }
+    var a = tao("a"), url = URL.createObjectURL(anhQR);
+    a.href = url; a.download = anhQR.name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+    noi("Đã lưu");
   });
   $("dungNgay").addEventListener("click", function () { $("ma").value = maMoi; $("formMa").requestSubmit(); $("nhap-ma").scrollIntoView(); });
 
