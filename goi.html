@@ -9,6 +9,21 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
 </script>
 <title>Combo Skill: Kho Skill Thực Chiến · Trạm AI Thực Chiến</title>
 <meta name="description" content="Combo Skill gồm toàn bộ skill và agent của Trạm AI Thực Chiến. Nhập mã một lần để mở khóa và tải về cả kho." />
+<link rel="canonical" href="https://tramaithucchien.vercel.app/goi.html" />
+<link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192" />
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Trạm AI Thực Chiến" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:url" content="https://tramaithucchien.vercel.app/goi.html" />
+<meta property="og:title" content="Combo Skill: Kho Skill Thực Chiến" />
+<meta property="og:description" content="Toàn bộ skill và agent của Trạm AI Thực Chiến trong một gói. Nhập mã một lần, tải về cả kho." />
+<meta property="og:image" content="https://tramaithucchien.vercel.app/assets/og-combo.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Combo Skill: một mã, mở khóa toàn bộ kho" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -76,6 +91,7 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
           <ul class="checks" id="trongGoi"></ul>
           <button type="button" class="btn-gold wide" id="nutMua">Mua Combo Skill</button>
           <p class="note" id="thongBaoMua" role="status">Chuyển khoản xong, mã hiện ngay trên trang.</p>
+          <p class="note"><a href="#chinh-sach">Chính sách bảo mật</a></p>
         </div>
         <div class="plan-how">
           <h3>Mua xong dùng được ngay</h3>
@@ -97,16 +113,22 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
           <p class="msg" id="thongBaoLienHe" role="status" aria-live="polite">Chỉ dùng để cấp lại mã khi bạn cần.</p>
         </form>
         <div id="buocQR" class="qr" hidden>
-          <img id="qr" alt="Mã QR chuyển khoản" width="240" height="240">
+          <div class="qr-anh">
+            <img id="qr" alt="Mã QR chuyển khoản" width="240" height="240">
+            <button type="button" class="btn-ghost" id="luuQR">Lưu ảnh QR</button>
+          </div>
           <div>
             <h3>Quét mã để chuyển khoản</h3>
+            <p class="qr-meo">Đang mua bằng điện thoại? Lưu ảnh QR rồi mở app ngân hàng, chọn quét QR từ thư viện ảnh. Hoặc sao chép từng dòng dưới đây.</p>
             <dl>
-              <dt>Số tiền</dt><dd id="ckTien"></dd>
+              <dt>Số tiền</dt><dd><span id="ckTien"></span><button type="button" class="chep" data-chep="tien" aria-label="Sao chép số tiền">Sao chép</button></dd>
               <dt>Ngân hàng</dt><dd id="ckNganHang"></dd>
-              <dt>Số tài khoản</dt><dd id="ckSo"></dd>
+              <dt>Số tài khoản</dt><dd><span id="ckSo"></span><button type="button" class="chep" data-chep="so" aria-label="Sao chép số tài khoản">Sao chép</button></dd>
               <dt>Chủ tài khoản</dt><dd id="ckTen"></dd>
-              <dt>Nội dung</dt><dd id="ckNoiDung"></dd>
+              <dt>Nội dung</dt><dd><span id="ckNoiDung"></span><button type="button" class="chep" data-chep="noiDung" aria-label="Sao chép nội dung">Sao chép</button></dd>
             </dl>
+            <p class="qr-meo">Giữ đúng nội dung chuyển khoản thì mã mới tự hiện.</p>
+            <p class="msg" id="thongBaoEmail" hidden>Mã cũng được gửi tới email của bạn.</p>
             <p class="msg" id="thongBaoDon" role="status" aria-live="polite"></p>
           </div>
         </div>
@@ -177,14 +199,22 @@ try{var t=localStorage.getItem("gl-theme");if(t==="light"||t==="dark")document.d
     <details><summary>Tôi nhập mã ở máy khác được không?</summary><p>Được, bạn nhập lại đúng mã đó. Mã là của riêng bạn, vui lòng không chia sẻ. Mã bị dùng ở quá nhiều máy có thể bị tạm khóa.</p></details>
     <details><summary>Tôi làm mất mã thì sao?</summary><p>Mở lại trang này trên đúng trình duyệt lúc mua rồi bấm Mua Combo Skill, mã sẽ hiện lại. Nếu không được, nhắn Zalo kèm số Zalo hoặc email bạn đã điền khi mua.</p></details>
   </section>
+
+  <section class="wrap faq" id="chinh-sach">
+    <h2>Chính sách bảo mật</h2>
+    <p class="bao-mat">Trang lưu số Zalo hoặc email bạn điền, số tiền đã nhận và lịch sử tải của mã, để cấp lại mã và hỗ trợ bạn. Địa chỉ mạng chỉ được lưu dạng đã mã hóa để chặn dò mã. Trang không bán hay dùng thông tin này để quảng cáo. Muốn xóa thông tin, bạn nhắn Zalo cho Trạm AI.</p>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p><b>Trạm AI Thực Chiến · SPART AI</b></p>
     <p>Cần hỗ trợ về gói hoặc mã, bạn nhắn <a href="https://zalo.me/0968126922" target="_blank" rel="noopener">Zalo 0968126922</a>.</p>
+    <p><a href="#chinh-sach">Chính sách bảo mật</a></p>
   </div>
 </footer>
+
+<a class="zalo-float" href="https://zalo.me/0968126922" target="_blank" rel="noopener" title="Chat Zalo: 0968126922" aria-label="Chat Zalo: 0968126922">Zalo</a>
 
 <script src="assets/skills-data.js"></script>
 <script src="assets/goi-cau-hinh.js"></script>

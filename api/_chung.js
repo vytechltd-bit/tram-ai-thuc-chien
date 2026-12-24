@@ -23,12 +23,13 @@ function chuanHoa(s) {
   return c.length === 12 ? c : null;
 }
 
+/* Có "than" thì gửi POST, không có thì GET */
 async function supabase(duong, than) {
   const khoa = bien("SUPABASE_SERVICE_ROLE_KEY");
   const r = await fetch(bien("SUPABASE_URL").replace(/\/$/, "") + duong, {
-    method: "POST",
+    method: than ? "POST" : "GET",
     headers: { apikey: khoa, Authorization: "Bearer " + khoa, "Content-Type": "application/json" },
-    body: JSON.stringify(than)
+    body: than && JSON.stringify(than)
   });
   if (!r.ok) throw new Error("Supabase " + r.status + " " + duong + ": " + (await r.text()).slice(0, 300));
   const chu = await r.text();
