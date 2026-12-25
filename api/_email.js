@@ -1,13 +1,13 @@
 /* Gửi email qua Resend. Thiếu biến môi trường thì bỏ qua, việc bán và cấp mã vẫn chạy bình thường.
      TRAM_RESEND_KEY  khóa API của Resend
      TRAM_EMAIL_BAO   email của chủ trang, nhận tin có đơn hoặc tiền cần xử lý
-     TRAM_EMAIL_GUI   địa chỉ gửi, ví dụ "Trạm AI <ma@ten-mien>". Tên miền phải xác minh trên Resend
-                      thì mới gửi được cho khách; chưa có biến này thì chỉ báo cho chủ trang. */
+     TRAM_EMAIL_GUI   (tùy chọn) đổi địa chỉ gửi. Tên miền phải xác minh trên Resend thì mới gửi được cho khách */
 const GOI = require("../assets/goi-cau-hinh.js");
 const TRANG = "https://tramaithucchien.vercel.app/goi.html";
+const NGUOI_GUI = process.env.TRAM_EMAIL_GUI || "Trạm AI <ma@mail.agentskillsvn.tech>";
 
 function coGuiKhach(lienHe) {
-  return !!(process.env.TRAM_RESEND_KEY && process.env.TRAM_EMAIL_GUI && String(lienHe || "").includes("@"));
+  return !!(process.env.TRAM_RESEND_KEY && String(lienHe || "").includes("@"));
 }
 
 async function gui(den, tieuDe, dong, khoaTrung) {
@@ -20,7 +20,7 @@ async function gui(den, tieuDe, dong, khoaTrung) {
       "Idempotency-Key": khoaTrung
     },
     body: JSON.stringify({
-      from: process.env.TRAM_EMAIL_GUI || "Tram AI <onboarding@resend.dev>",
+      from: NGUOI_GUI,
       to: [den], subject: tieuDe, text: dong.join("\n")
     })
   });

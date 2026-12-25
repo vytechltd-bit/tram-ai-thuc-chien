@@ -13,7 +13,7 @@ Trang `goi.html` gọi các API trong thư mục `api/`, chạy bằng Vercel Fu
    - `TRAM_NGAN_HANG`, `TRAM_SO_TAI_KHOAN`, `TRAM_CHU_TAI_KHOAN`: tài khoản nhận tiền. Tên ngân hàng theo https://vietqr.app/banks.json, ví dụ `TPBank`.
    - `TRAM_SEPAY_API_KEY`: chuỗi ngẫu nhiên dài, trùng với khóa đặt trên SePay.
    - Tùy chọn, để gửi email qua Resend: `TRAM_RESEND_KEY`, `TRAM_EMAIL_BAO` (email chủ trang nhận tin có đơn),
-     `TRAM_EMAIL_GUI` (địa chỉ gửi mã cho khách, tên miền phải xác minh trên Resend). Thiếu thì chỉ không có email.
+     `TRAM_EMAIL_GUI` (tùy chọn, đổi địa chỉ gửi; mặc định `ma@mail.agentskillsvn.tech`, đã xác minh trên Resend). Thiếu `TRAM_RESEND_KEY` thì chỉ không có email.
 4. Sau khi `/api/sepay` đã chạy trên live, vào SePay thêm một webhook **mới**, không sửa webhook của agentskillsvn:
    - URL `https://<tên miền>/api/sepay`, sự kiện tiền vào, đúng tài khoản ở `TRAM_SO_TAI_KHOAN`.
    - Xác thực kiểu API Key, dùng khóa riêng ở `TRAM_SEPAY_API_KEY`.
