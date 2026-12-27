@@ -1,0 +1,121 @@
+{
+ "slug": "video-style",
+ "name": "video-style",
+ "title": "Video-style: Nhân Bản Mọi Phong Cách Video",
+ "kind": "skill",
+ "groups": [
+  "video-edit",
+  "youtube"
+ ],
+ "short": "Phân tích 2-3 video mẫu của bất kỳ kênh nào thành bộ skill và thư viện riêng, rồi tự động dựng video MP4 hoàn chỉnh ngay trên máy.",
+ "intro": [
+  "Bạn có 2-3 video mẫu của một kênh yêu thích và muốn làm video mới mang đúng nhịp cắt, bảng màu, bố cục và chuyển động của kênh đó mà không phải dựng tay từ đầu. Video-style đo đạc video mẫu, đóng gói thành một style skill kèm thư viện nhân vật, bối cảnh và đạo cụ tái sử dụng, rồi dựng cảnh bằng HTML, SVG, GSAP, Three.js và FFmpeg ngay trên máy.",
+  "Bộ công cụ đi kèm sẵn 4 phong cách phổ biến (Vox, Rick's Clips, Zack D. Films, Fern), 5 preset mở rộng (BRU3D, BUILDCHAIN, KINETIC, PIXEL, ZELVA) cùng 3 thư viện phong cách đã nhân bản mẫu (my-apex, my-miko, my-aff). Mọi video đều dựng bản nháp 10-15 giây để chạy kiểm định 8 tiêu chí trước khi xuất bản dài."
+ ],
+ "input": [
+  "2-3 file video mẫu bỏ vào thư mục refs theo tên phong cách (hỗ trợ mp4, mov, webm, mkv)",
+  "Chủ đề, ý tưởng hoặc kịch bản bạn muốn làm video",
+  "Định dạng khung hình (16:9 ngang hoặc 9:16 dọc) và thời lượng mong muốn"
+ ],
+ "output": [
+  "File đặc tả phong cách, style skill riêng và thư viện nhân vật, bối cảnh, bảng màu",
+  "Video nháp demo.mp4 (10-15 giây) và video hoàn chỉnh final.mp4 kèm phụ đề SRT",
+  "Báo cáo kiểm định tự động kèm ảnh đối chiếu compare.jpg với khung hình gốc",
+  "Tệp STATUS.md và nhật ký renders/LOG.md để nối tiếp công việc nếu hết lượt chat"
+ ],
+ "features": [
+  {
+   "t": "Đo và nhân bản mọi phong cách",
+   "d": "Tự động đo nhịp cắt, tốc độ đọc, bảng màu và bố cục từ 2 phút đầu của các video mẫu, chỉ cần đưa vào một thư mục."
+  },
+  {
+   "t": "Sẵn 4 style nổi tiếng và 5 preset mở rộng",
+   "d": "Dùng ngay phong cách Vox, Rick's Clips, Zack D. Films (3D), Fern hoặc các preset mở rộng và 3 bộ thư viện mẫu đi kèm."
+  },
+  {
+   "t": "Render tất định bằng code ngay trên máy",
+   "d": "Dựng cảnh 2D/3D bằng SVG, Canvas, GSAP và Three.js qua Chrome rồi ghép MP4 bằng FFmpeg, 100% miễn phí phần hình ảnh."
+  },
+  {
+   "t": "Giọng đọc miễn phí hoặc nâng cao",
+   "d": "Cài sẵn giọng đọc offline miễn phí qua kokoro-js, hoặc tùy chọn gắn khóa API ai33.pro cho lời dẫn và hiệu ứng âm thanh Foley."
+  },
+  {
+   "t": "Kiểm định 8 tiêu chí trước khi bàn giao",
+   "d": "Tự soi nhịp shot, độ lớn âm thanh LUFS, lỗi chồng chữ DOM, khung hình đen hoặc đứng hình, và đối chiếu ảnh gốc qua compare.jpg."
+  },
+  {
+   "t": "Không mất tiến độ giữa chừng",
+   "d": "Lưu trạng thái từng bước trong STATUS.md và tích lũy bài học vào file style để các video sau tự động đẹp hơn."
+  }
+ ],
+ "steps": [
+  {
+   "t": "Cài đặt một lần",
+   "d": "Giải nén thư mục, mở dự án trong Google Antigravity và chạy bước thiết lập để tự kiểm tra Node.js, Chrome, FFmpeg và SFX."
+  },
+  {
+   "t": "Bỏ video mẫu vào thư mục",
+   "d": "Đưa 2-3 video của một kênh vào thư mục refs riêng để công cụ đo thông số và tạo skill phong cách mới."
+  },
+  {
+   "t": "Dựng và duyệt bản nháp 15 giây",
+   "d": "Chọn chủ đề để AI lên shot, dựng cảnh demo.mp4 và chạy QA đối chiếu với ảnh gốc cho tới khi đạt chuẩn."
+  },
+  {
+   "t": "Xuất video hoàn chỉnh",
+   "d": "Sau khi duyệt bản nháp, yêu cầu dựng bản đầy đủ thành final.mp4 kèm file phụ đề và kiểm tra QA lần cuối."
+  }
+ ],
+ "need": [
+  {
+   "t": "Google Antigravity và Google Chrome",
+   "d": "Hoạt động trên cả Windows và Mac. Chrome chạy ẩn để xuất từng khung hình độ nét cao."
+  },
+  {
+   "t": "Node.js 18 trở lên",
+   "d": "Miễn phí. Nếu máy chưa có, bộ thiết lập có hướng dẫn để AI tự cài bản cục bộ mà không cần quyền quản trị."
+  },
+  {
+   "t": "2-3 file video mẫu của bạn",
+   "d": "Bạn tự chuẩn bị và đặt vào thư mục refs; công cụ không tự tải video từ YouTube."
+  },
+  {
+   "t": "Khóa ai33.pro (không bắt buộc)",
+   "d": "Chỉ cần nếu muốn dùng giọng đọc hoặc hiệu ứng Foley nâng cao; mặc định có sẵn giọng miễn phí trên máy."
+  }
+ ],
+ "setup": [
+  "Giải nén file tải về thành thư mục Video-style và mở thư mục đó dưới dạng Project trong Google Antigravity.",
+  "Mở tài liệu hướng dẫn START_HERE.md và bộ câu lệnh PROMPTS.md có sẵn trong thư mục để lấy câu lệnh cài đặt đầu tiên.",
+  "Xác nhận cho AI chạy lệnh cài gói npm và kiểm tra setup.mjs cho tới khi báo hoàn tất."
+ ],
+ "platforms": [
+  "antigravity"
+ ],
+ "platformNote": "Thiết kế tối ưu cho Google Antigravity kết hợp Google Chrome trên Windows và macOS. Các công cụ dựng phim, giọng đọc offline và FFmpeg được cài tự động ngay trong thư mục dự án.",
+ "prompts": [
+  "Cài đặt và kiểm tra toàn bộ môi trường cho dự án Video-style theo hướng dẫn thiết lập có sẵn.",
+  "Phân tích các video mẫu trong thư mục refs/kenh_mau và tạo cho tôi một style skill riêng.",
+  "Dùng style vừa tạo làm bản nháp demo 15 giây về chủ đề [điền chủ đề] rồi chạy kiểm tra QA."
+ ],
+ "limits": [
+  "Bạn phải tự chuẩn bị sẵn 2-3 file video mẫu đặt vào thư mục refs, bộ công cụ không tải video từ YouTube hay mạng xã hội.",
+  "Luôn chạy và duyệt bản nháp 10-15 giây trước khi dựng video dài để tránh tốn lượt sử dụng model.",
+  "Các mô hình miễn phí có giới hạn lượt dùng theo tuần; nên mở chat mới cho mỗi video mới và dùng chức năng tiếp tục từ STATUS.md khi cần.",
+  "Chỉ học phong cách dàn dựng, phải dùng nội dung, nhân vật và tư liệu hợp pháp của riêng bạn."
+ ],
+ "audience": [
+  "Người làm kênh YouTube, Shorts, Reels muốn nhân bản phong cách dựng của kênh lớn",
+  "Người thích quy trình tự động hóa bằng code tại máy, không muốn trả phí tạo video AI mỗi tháng",
+  "Nhà sáng tạo nội dung cần giữ phong cách đồng nhất qua nhiều tập video"
+ ],
+ "tags": [
+  "video-style",
+  "nhân bản phong cách",
+  "antigravity",
+  "three.js",
+  "gsap",
+  "youtube automation"
+ ]
+}
