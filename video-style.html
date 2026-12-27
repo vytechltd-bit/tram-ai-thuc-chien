@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Style</title>
+<meta name="claude:search" content="Trang trưng bày video làm bằng Video Style: phim hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm. Rê chuột để xem trước, bấm để xem có tiếng. Nền trắng, chữ đậm rất lớn có video nhỏ xen giữa câu, một phần nền đen cho phim dài. Portfolio, showreel, hồ sơ năng lực làm video.">
+<meta name="description" content="Phim hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm, làm bằng Video Style.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Video Style, tuyển tập video của Tung Nguyen">
+<meta property="og:description" content="Phim hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm.">
+<meta property="og:image" content="https://tramaithucchien.vercel.app/assets/video-style/nen.jpg">
+<meta property="og:url" content="https://tramaithucchien.vercel.app/video-style.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0a0a0a;--mid:#6b6b74;--txt:#52525b;--line:#e6e6ea;--red:#dc2338;--dark:#0e0e11}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:650;text-align:center;text-wrap:balance}
+h1{font-size:clamp(38px,5.5vw,74px);line-height:1.16;letter-spacing:-.038em;max-width:15.5em;margin:26px auto 0}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.12;letter-spacing:-.036em}
+h3{font-size:16.5px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
+h1>span{display:block}
+em{font-style:normal;color:var(--mid)}
+strong{font-weight:inherit;color:var(--red)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1180px;margin:0 auto}
+.lead{max-width:36em;margin:20px auto 0;text-align:center;color:var(--txt);font-size:17.5px;text-wrap:pretty}
+section{padding:clamp(56px,8vw,112px) 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;border:0;border-radius:99px;background:var(--red);color:#fff;font:600 17px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 24px #dc233840}
+.btn:hover{background:#c01a2d}
+.btn.nho{min-height:44px;padding:0 20px;font-size:14.5px;box-shadow:none}
+.btn.trang{background:#fff;color:var(--ink);box-shadow:none}
+.btn.trang:hover{background:#ececf0}
+
+header{position:sticky;top:0;z-index:5;background:#fffffff0;border-bottom:1px solid var(--line);padding:0 20px}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:650;font-size:17px;letter-spacing:-.02em}
+.logo::before,.tam{content:"";width:30px;height:30px;border-radius:8px;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M11 8.5v13l11-6.5z' fill='%23fff'/%3E%3C/svg%3E") center/contain}
+header nav{display:flex;gap:4px;font-size:14.5px;font-weight:500}
+header nav a{padding:10px 12px;border-radius:99px}
+header nav a:hover{background:#f3f3f5}
+
+.dau{padding-top:clamp(36px,5vw,64px)}
+.the{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.the span{border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:14px}
+/* video nhỏ xen giữa câu */
+.xen{display:inline-block;vertical-align:middle;height:1.02em;width:1.72em;margin:-.12em .1em 0;border:3px solid #fff;border-radius:.2em;box-shadow:0 0 0 1px #0000001a,0 6px 16px #0000002e;transform:rotate(-4deg);object-fit:cover}
+.xen.doc{width:.66em;height:1.14em;transform:rotate(5deg)}
+.xen.tam{width:1em;height:1em;border:0;border-radius:.24em;background-color:var(--ink);transform:rotate(-3deg)}
+.nut{display:flex;justify-content:center;margin-top:30px}
+.luot{display:block;width:100%;aspect-ratio:16/9;margin-top:clamp(36px,5vw,60px);border-radius:24px;background:#0b0b0c;object-fit:cover;box-shadow:0 30px 70px -20px #00000059}
+
+.luoi{display:grid;gap:22px 18px;margin-top:clamp(30px,4vw,52px);grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.luoi.doc{grid-template-columns:repeat(5,minmax(0,1fr))}
+.v{display:block;width:100%;padding:8px 8px 16px;border:1px solid var(--line);border-radius:22px;background:#fff;color:inherit;text-align:left;font:inherit;cursor:pointer;box-shadow:0 10px 24px -14px #0000002e;transition:transform .18s,box-shadow .18s}
+.v:hover{transform:translateY(-3px);box-shadow:0 20px 36px -16px #00000047}
+.pic{display:block;position:relative;overflow:hidden;border-radius:15px;aspect-ratio:16/9;background:#0b0b0c}
+.doc .pic{aspect-ratio:9/16}
+.pic img,.pic video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic b{position:absolute;z-index:1;left:10px;bottom:10px;padding:3px 9px;border-radius:8px;background:#000000b3;color:#fff;font-size:13px;font-weight:500;line-height:1.5}
+.pic i{position:absolute;z-index:1;right:10px;bottom:10px;width:36px;height:36px;border-radius:50%;background:#000000b3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M14 11.5v13l11-6.5z' fill='%23fff'/%3E%3C/svg%3E")}
+.v h3{margin:13px 8px 0}
+.v p{margin:5px 8px 0;font-size:14px;line-height:1.5;color:var(--txt)}
+.nhac{margin-top:26px;text-align:center;font-size:14px;color:var(--mid)}
+
+.phim{background:var(--dark);color:#f5f5f6}
+.phim em{color:#8e8e99}.phim strong{color:#ff5c6c}
+.phim .lead{color:#a9a9b4}
+.phim .luoi{grid-template-columns:repeat(2,minmax(0,1fr))}
+.phim .luoi>:first-child{grid-column:1/-1}
+.phim .v{background:#17171b;border-color:#2a2a31;box-shadow:none}
+.phim .v p{color:#a9a9b4}
+.phim .luoi>:first-child h3{font-size:clamp(20px,2.4vw,28px);letter-spacing:-.025em}
+
+.cau h2{max-width:20em;margin:0 auto;line-height:1.42;font-size:clamp(27px,3.5vw,46px)}
+.su{background:#f4f4f6}
+
+.cuoi{padding-top:0}
+.cuoi .in{background:var(--dark);color:#f5f5f6;border-radius:32px;padding:clamp(48px,8vw,96px) 24px;text-align:center}
+.cuoi strong{color:#ff5c6c}
+.cuoi p{margin-top:18px;color:#a9a9b4}
+.cuoi div div{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.su+.cuoi{padding-top:clamp(56px,8vw,112px)}
+
+dialog{border:0;padding:0;background:none;color:#fff;max-width:none;max-height:none;margin:auto;width:min(94vw,1180px)}
+dialog.dung{width:min(94vw,calc((100dvh - 130px)*9/16))}
+dialog::backdrop{background:#060608f5}
+dialog video{display:block;width:100%;max-height:calc(100dvh - 130px);background:#000;border-radius:16px}
+dialog div{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-top:14px}
+@media(max-width:900px){
+  header nav{display:none}
+  .luoi{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .luoi.doc{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(180px,46vw,240px);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 26px;scroll-padding-inline:20px}
+  .luoi.doc .v{scroll-snap-align:start}
+}
+@media(max-width:600px){
+  .luoi,.phim .luoi{grid-template-columns:minmax(0,1fr)}
+  .luoi.doc{grid-template-columns:none}
+  .luot{border-radius:16px}
+  .the span{font-size:13.5px;padding:6px 13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.v{transition:none}.v:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="logo" href="#dau">Video Style</a>
+  <nav aria-label="Các nhóm video"><a href="#ngan">Video ngắn</a><a href="#phim">Phim hoạt hình</a><a href="#su">Lịch sử</a></nav>
+  <a class="btn nho" href="https://zalo.me/0968126922" target="_blank" rel="noopener">Nhắn Zalo</a>
+</div></header>
+
+<main>
+<section class="dau" id="dau"><div class="in">
+  <div class="the"><span>25 video hoàn chỉnh</span><span>YouTube, TikTok, Reels, Shorts</span><span>Tiếng Việt và tiếng Anh</span></div>
+  <h1><span>Quảng cáo <img class="xen doc" src="assets/video-style/mat-na-mat.jpg" alt=""> 20 giây.</span> <span>Phim hoạt hình <img class="xen" src="assets/video-style/tam-giac-vang.jpg" alt=""> 25 phút.</span> <span><em>Tất cả làm bằng</em> <span class="xen tam"></span> <strong>Video&nbsp;Style.</strong></span></h1>
+  <p class="lead">Tuyển tập video do Tung Nguyen sản xuất: hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm.</p>
+  <div class="nut"><a class="btn" href="#ngan">Xem các video</a></div>
+  <video class="luot" src="assets/video-style/luot-nhanh.mp4" poster="assets/video-style/luot-nhanh.jpg" muted loop autoplay playsinline aria-label="Trích nhanh các video, không tiếng"></video>
+</div></section>
+
+<section id="ngan" style="padding-top:0"><div class="in">
+  <h2>Video ngắn khổ dọc. <strong>Kể chuyện và bán hàng.</strong></h2>
+  <div class="luoi doc" data-nhom="ngan"></div>
+  <p class="nhac">Rê chuột để xem trước, bấm vào để xem có tiếng.</p>
+</div></section>
+
+<section class="phim" id="phim"><div class="in">
+  <h2>Phim hoạt hình dài. <strong>17 chương, một câu chuyện.</strong></h2>
+  <p class="lead">“10 năm ở Tam giác Vàng” dài 25 phút 45 giây, dựng 3D với nhân vật và bối cảnh riêng.</p>
+  <div class="luoi" data-nhom="phim"></div>
+</div></section>
+
+<section class="cau"><div class="in">
+  <h2>Mỗi câu chuyện có nhân vật <img class="xen" src="assets/video-style/vi-than.jpg" alt=""> riêng, bối cảnh <img class="xen" src="assets/video-style/nen.jpg" alt=""> riêng, cho màn hình ngang <img class="xen" src="assets/video-style/chuoc-vua.jpg" alt=""> lẫn màn hình dọc <img class="xen doc" src="assets/video-style/ba-huan-luyen.jpg" alt=""></h2>
+</div></section>
+
+<section class="su" id="su"><div class="in">
+  <h2>Kể chuyện lịch sử. <strong>18 tập tiếng Anh.</strong></h2>
+  <p class="lead">Mỗi tập dài 10 đến 12 phút. Dưới đây là đoạn mở đầu của sáu tập.</p>
+  <div class="luoi" data-nhom="su"></div>
+</div></section>
+
+<section class="cuoi" id="lien-he"><div class="in">
+  <h2>Cần một video như thế này? <strong>Nhắn Tung&nbsp;Nguyen.</strong></h2>
+  <p>Sáng lập SPART AI. Zalo 0968 126 922</p>
+  <div><a class="btn" href="https://zalo.me/0968126922" target="_blank" rel="noopener">Nhắn Zalo</a><a class="btn trang" href="https://tung.spartai.net" target="_blank" rel="noopener">Xem hồ sơ</a></div>
+</div></section>
+</main>
+
+<dialog id="phat" aria-labelledby="ten"><video id="may" controls playsinline></video><div><h3 id="ten"></h3><button class="btn nho trang" id="dong" type="button">Đóng</button></div></dialog>
+
+<script>
+{
+  // Thêm video: chép <ten>.mp4 và <ten>.jpg vào assets/video-style/, rồi thêm một dòng ở đây.
+  // [nhóm, tên file, thời lượng đoạn xem, tiêu đề, dòng phụ]. Nhóm: ngan (khổ dọc); phim, su (khổ ngang).
+  const VIDEO = [
+    ['ngan', 'ba-huan-luyen', '1:01', 'Bà bí mật huấn luyện bạn suốt 10 năm', 'Chuyện kể tiếng Việt, hình như ảnh chụp.'],
+    ['ngan', 'collagen', '0:33', 'Collagen Beauty White', 'Quảng cáo: da khô được ví như tấm nệm xẹp.'],
+    ['ngan', 'o-khoa', '0:15', 'Vì sao ổ khóa có một lỗ nhỏ?', 'Giải thích đồ vật bằng 3D, tiếng Anh.'],
+    ['ngan', 'mat-na-mat', '0:20', 'Mặt nạ mắt IMAGES', 'Quảng cáo cho người hay thức khuya.'],
+    ['ngan', 'gel-lanbena', '0:28', 'Gel LANBENA', 'Quảng cáo, hai nhân vật đối đáp.'],
+    ['phim', 'tam-giac-vang', '0:45', '10 năm ở Tam giác Vàng', 'Chương mở đầu'],
+    ['phim', 'cuoc-goi', '1:08', 'Cuộc gọi thứ mười', 'Chương 16 của “10 năm ở Tam giác Vàng”'],
+    ['phim', 'vi-than', '0:30', 'What If You Were a God Raised by Humans?', 'Phim ngắn tiếng Anh'],
+    ['su', 'vo-oc', '0:15', 'Why 50 Dollars in West Africa Took Five Porters to Carry', 'Tập đầy đủ 11 phút 32 giây'],
+    ['su', 'quan-doi-an-do', '0:15', 'Why British Army Life in India Killed More Soldiers Than War', 'Tập đầy đủ 11 phút 9 giây'],
+    ['su', 'chuoc-vua', '0:14', 'A French King Was Ransomed. His Towns Paid for 11 Years', 'Tập đầy đủ 11 phút 23 giây'],
+    ['su', 'athens', '0:19', 'Athens Let You Vote Anyone Out. One Man Ruined It', 'Tập đầy đủ 11 phút 59 giây'],
+    ['su', 'inca', '0:18', 'The Inca Tax Strings That Later Sued Their Conquerors', 'Tập đầy đủ 11 phút 23 giây'],
+    ['su', 'versailles', '0:19', "The Men Who Carried the King's Toilet at Versailles", 'Tập đầy đủ 11 phút 8 giây'],
+  ];
+  const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+  const src = f => `assets/video-style/${f}`;
+  for (const o of document.querySelectorAll('[data-nhom]'))
+    o.innerHTML = VIDEO.map((v, i) => v[0] === o.dataset.nhom ? `<button class="v" type="button" data-i="${i}"><span class="pic"><img src="${src(v[1])}.jpg" alt="" loading="lazy"><b>${v[2]}</b><i></i></span><h3>${esc(v[3])}</h3><p>${esc(v[4])}</p></button>` : '').join('');
+
+  const hop = document.getElementById('phat'), may = document.getElementById('may'), luot = document.querySelector('.luot');
+  const giam = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if (giam) { luot.removeAttribute('autoplay'); luot.pause(); luot.controls = true; }
+
+  // Rê chuột: phát thử không tiếng ngay trong thẻ
+  const bo = b => b.querySelector('.pic video')?.remove();
+  if (matchMedia('(hover:hover)').matches && !giam)
+    for (const b of document.querySelectorAll('.v')) {
+      b.addEventListener('mouseenter', () => {
+        bo(b);
+        const x = document.createElement('video');
+        x.muted = x.loop = x.playsInline = true;
+        x.poster = src(VIDEO[b.dataset.i][1]) + '.jpg';
+        x.src = src(VIDEO[b.dataset.i][1]) + '.mp4';
+        b.querySelector('img').after(x);
+        x.play().catch(() => {});
+      });
+      b.addEventListener('mouseleave', () => bo(b));
+    }
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.v');
+    if (!b) return;
+    const v = VIDEO[b.dataset.i];
+    bo(b);
+    hop.classList.toggle('dung', v[0] === 'ngan');
+    document.getElementById('ten').textContent = v[3];
+    may.poster = src(v[1]) + '.jpg';
+    may.src = src(v[1]) + '.mp4';
+    hop.showModal();
+    luot.pause();
+    may.play().catch(() => {});
+  });
+  document.getElementById('dong').onclick = () => hop.close();
+  hop.addEventListener('click', e => { if (e.target === hop) hop.close(); });
+  hop.addEventListener('close', () => { may.pause(); may.removeAttribute('src'); may.load(); if (!giam) luot.play().catch(() => {}); });
+}
+</script>
+</body>
+</html>
