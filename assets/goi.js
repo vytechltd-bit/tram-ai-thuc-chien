@@ -119,7 +119,7 @@
       pic.appendChild(img);
       pic.appendChild(tao("span", "tag", x.kind === "agent" ? "AI Agent" : "Skill"));
       var h = tao("h3"), link = tao("a", "", x.title);
-      link.href = "index.html#/skill-agent/" + x.slug;
+      link.href = "thu-vien.html#/skill-agent/" + x.slug;
       h.appendChild(link);
       body.appendChild(h);
       body.appendChild(tao("p", "", x.short));
@@ -324,7 +324,7 @@
   });
   $("dungNgay").addEventListener("click", function () { $("ma").value = maMoi; $("formMa").requestSubmit(); $("nhap-ma").scrollIntoView(); });
 
-  /* Tiếng Anh: chỉ tải từ điển khi khách chọn EN. Lựa chọn dùng chung với index.html. */
+  /* Tiếng Anh: chỉ tải từ điển khi khách chọn EN. Lựa chọn dùng chung với thu-vien.html. */
   function taiTiengAnh() {
     ["assets/i18n-en.js", "assets/goi-en.js", "assets/i18n.js"].forEach(function (src) {
       var s = document.createElement("script");
