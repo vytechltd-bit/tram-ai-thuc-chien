@@ -9,10 +9,10 @@ if(location.hash.indexOf("#/")===0)location.replace("thu-vien.html"+location.sea
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Video Style · Trạm AI Thực Chiến</title>
 <meta name="claude:search" content="Trang trưng bày video làm bằng Video Style: phim hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm. Rê chuột để xem trước, bấm để xem có tiếng. Nền trắng, chữ đậm rất lớn có video nhỏ xen giữa câu, một phần nền đen cho phim dài. Portfolio, showreel, hồ sơ năng lực làm video.">
-<meta name="description" content="Phim hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm, làm bằng Video Style.">
+<meta name="description" content="Đưa vài video mẫu, nhận video mới theo phong cách đó. Tuyển tập video làm bằng Video Style.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Video Style, tuyển tập video của Tung Nguyen">
-<meta property="og:description" content="Phim hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm.">
+<meta property="og:description" content="Đưa vài video mẫu, nhận video mới theo phong cách đó.">
 <meta property="og:image" content="https://tramaithucchien.vercel.app/assets/video-style/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -32,7 +32,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p{margin:0}
 h1,h2{font-weight:650;text-align:center;text-wrap:balance}
-h1{font-size:clamp(38px,5.5vw,74px);line-height:1.16;letter-spacing:-.038em;max-width:15.5em;margin:26px auto 0}
+h1{font-size:clamp(36px,4.9vw,66px);line-height:1.16;letter-spacing:-.038em;max-width:20em;margin:26px auto 0}
 h2{font-size:clamp(32px,4vw,52px);line-height:1.12;letter-spacing:-.036em}
 h3{font-size:16.5px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
 h1>span{display:block}
@@ -62,7 +62,7 @@ header nav{display:flex;gap:4px;font-size:14.5px;font-weight:500}
 header nav a{padding:10px 12px;border-radius:99px}
 header nav a:hover{background:#f3f3f5}
 
-.dau{padding-top:clamp(36px,5vw,64px)}
+.dau{padding-top:clamp(28px,3.4vw,44px)}
 .the{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .the span{border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:14px}
 /* video nhỏ xen giữa câu */
@@ -70,7 +70,12 @@ header nav a:hover{background:#f3f3f5}
 .xen.doc{width:.66em;height:1.14em;transform:rotate(5deg)}
 .xen.tam{width:1em;height:1em;border:0;border-radius:.24em;background-color:var(--ink);transform:rotate(-3deg)}
 .nut{display:flex;justify-content:center;margin-top:30px}
-.luot{display:block;width:100%;aspect-ratio:16/9;margin-top:clamp(36px,5vw,60px);border-radius:24px;background:#0b0b0c;object-fit:cover;box-shadow:0 30px 70px -20px #00000059}
+.dai{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:clamp(28px,4vw,46px);border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -20px #00000059}
+.dai button{position:relative;display:block;padding:0;border:0;aspect-ratio:9/17;background:#0b0b0c;color:#fff;font:600 15px/1.3 Inter,system-ui,sans-serif;text-align:left;cursor:pointer;overflow:hidden}
+.dai video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.dai button:hover video{transform:scale(1.05)}
+.dai span{position:absolute;inset:auto 0 0;padding:54px 14px 16px;background:linear-gradient(transparent,#000000d9)}
+.dai :focus-visible,.dai button:focus-visible{outline-offset:-5px}
 
 .luoi{display:grid;gap:22px 18px;margin-top:clamp(30px,4vw,52px);grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
 .luoi.doc{grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -124,7 +129,9 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
 @media(max-width:600px){
   .luoi,.phim .luoi{grid-template-columns:minmax(0,1fr)}
   .luoi.doc{grid-template-columns:none}
-  .luot{border-radius:16px}
+  .dai{grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px}
+  .dai button{aspect-ratio:9/14;font-size:13px}
+  .dai span{padding:40px 9px 10px}
   header{padding:0 14px}
   header .in{gap:8px}
   .logo{gap:8px;font-size:15.5px}
@@ -134,7 +141,7 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
   .loi a{padding:12px 14px;font-size:15px}
   .the span{font-size:13.5px;padding:6px 13px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.v{transition:none}.v:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.v{transition:none}.v:hover,.dai button:hover video{transform:none}.dai video{transition:none}}
 </style>
 </head>
 <body>
@@ -148,10 +155,9 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
 <main>
 <section class="dau" id="dau"><div class="in">
   <div class="the"><span>25 video hoàn chỉnh</span><span>YouTube, TikTok, Reels, Shorts</span><span>Tiếng Việt và tiếng Anh</span></div>
-  <h1><span>Quảng cáo <img class="xen doc" src="assets/video-style/mat-na-mat.jpg" alt=""> 20 giây.</span> <span>Phim hoạt hình <img class="xen" src="assets/video-style/tam-giac-vang.jpg" alt=""> 25 phút.</span> <span><em>Tất cả làm bằng</em> <span class="xen tam"></span> <strong>Video&nbsp;Style.</strong></span></h1>
-  <p class="lead">Tuyển tập video do Tung Nguyen sản xuất: hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm.</p>
-  <div class="nut"><a class="btn" href="#ngan">Xem các video</a></div>
-  <video class="luot" src="assets/video-style/luot-nhanh.mp4" poster="assets/video-style/luot-nhanh.jpg" muted loop autoplay playsinline aria-label="Trích nhanh các video, không tiếng"></video>
+  <h1><span>Đưa vài video mẫu.</span> <span>Nhận video&nbsp;mới <strong>theo phong cách đó.</strong></span></h1>
+  <p class="lead">Sáu phong cách dưới đây khác hẳn nhau và cùng làm từ một công cụ: Video&nbsp;Style. Bấm vào từng dải để xem.</p>
+  <div class="dai" id="phong-cach"></div>
 </div></section>
 
 <section id="ngan" style="padding-top:0"><div class="in">
@@ -212,14 +218,27 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
     ['su', 'inca', '0:18', 'The Inca Tax Strings That Later Sued Their Conquerors', 'Tập đầy đủ 11 phút 23 giây'],
     ['su', 'versailles', '0:19', "The Men Who Carried the King's Toilet at Versailles", 'Tập đầy đủ 11 phút 8 giây'],
   ];
+  // Dải phong cách đầu trang: [đoạn lặp ngắn trong assets/video-style/, tên phong cách, tên file video mở ra khi bấm]
+  const PHONG_CACH = [
+    ['pc-dien-anh', 'Hoạt hình điện ảnh', 'tam-giac-vang'],
+    ['pc-anh-that', 'Như ảnh chụp', 'ba-huan-luyen'],
+    ['pc-dau-tron', 'Nhân vật đầu tròn', 'vo-oc'],
+    ['pc-3d', '3D vật thể', 'o-khoa'],
+    ['pc-kich-tinh', 'Truyện tranh kịch tính', 'vi-than'],
+    ['pc-ve-phang', 'Vẽ phẳng viền đậm', 'mat-na-mat'],
+  ];
   const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
   const src = f => `assets/video-style/${f}`;
   for (const o of document.querySelectorAll('[data-nhom]'))
     o.innerHTML = VIDEO.map((v, i) => v[0] === o.dataset.nhom ? `<button class="v" type="button" data-i="${i}"><span class="pic"><img src="${src(v[1])}.jpg" alt="" loading="lazy"><b>${v[2]}</b><i></i></span><h3>${esc(v[3])}</h3><p>${esc(v[4])}</p></button>` : '').join('');
 
-  const hop = document.getElementById('phat'), may = document.getElementById('may'), luot = document.querySelector('.luot');
+  const hop = document.getElementById('phat'), may = document.getElementById('may');
   const giam = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  if (giam) { luot.removeAttribute('autoplay'); luot.pause(); luot.controls = true; }
+  const dai = document.getElementById('phong-cach');
+  dai.innerHTML = PHONG_CACH.map(([f, ten, mo]) => `<button type="button" data-i="${VIDEO.findIndex(v => v[1] === mo)}"><video src="${src(f)}.mp4" poster="${src(f)}.jpg" muted loop playsinline></video><span>${esc(ten)}</span></button>`).join('');
+  const chayDai = () => { if (!giam) for (const x of dai.querySelectorAll('video')) { x.muted = true; x.play().catch(() => {}); } };
+  const dungDai = () => { for (const x of dai.querySelectorAll('video')) x.pause(); };
+  chayDai();
 
   // Rê chuột: phát thử không tiếng ngay trong thẻ
   const bo = b => b.querySelector('.pic video')?.remove();
@@ -238,7 +257,7 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
     }
 
   document.addEventListener('click', e => {
-    const b = e.target.closest('.v');
+    const b = e.target.closest('.v, .dai button');
     if (!b) return;
     const v = VIDEO[b.dataset.i];
     bo(b);
@@ -247,12 +266,12 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
     may.poster = src(v[1]) + '.jpg';
     may.src = src(v[1]) + '.mp4';
     hop.showModal();
-    luot.pause();
+    dungDai();
     may.play().catch(() => {});
   });
   document.getElementById('dong').onclick = () => hop.close();
   hop.addEventListener('click', e => { if (e.target === hop) hop.close(); });
-  hop.addEventListener('close', () => { may.pause(); may.removeAttribute('src'); may.load(); if (!giam) luot.play().catch(() => {}); });
+  hop.addEventListener('close', () => { may.pause(); may.removeAttribute('src'); may.load(); chayDai(); });
 }
 </script>
 </body>
