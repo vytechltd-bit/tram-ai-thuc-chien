@@ -1,4 +1,4 @@
-/* Đầu trang dùng chung cho index.html và goi.html. Sửa ở đây thì cả hai trang cùng đổi.
+/* Đầu trang dùng chung cho thu-vien.html và goi.html. Sửa ở đây thì cả hai trang cùng đổi.
    Hai trang phải giữ cùng các mục menu theo cùng thứ tự. */
 .site-header{position:sticky;top:0;z-index:60;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:2px solid #F4C655}
 /* Light: đầu trang dùng nền xanh băng mờ để liền mạch với nền hero, bỏ viền vàng đậm ngăn cách */

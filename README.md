@@ -1,7 +1,7 @@
 # Trạm AI Thực Chiến, Git Library
 
 Kho repo, skill và giáo trình AI thực chiến của SPART AI (Smart Partner AI).
-Website tĩnh, không backend, không cần build. Mở trang chính là `index.html`.
+Website tĩnh, không backend, không cần build. Trang chủ là `index.html` (trưng bày video), thư viện nằm ở `thu-vien.html`.
 
 Trang live: https://tramaithucchien.vercel.app
 
@@ -42,7 +42,9 @@ Mở trình duyệt tại `http://localhost:8000`.
 ## Cấu trúc
 
 ```
-index.html                  Trang chính (SPA, toàn bộ giao diện và dữ liệu repo)
+index.html                  Trang chủ, trưng bày video. Thêm video: xem mảng VIDEO cuối file
+assets/video-style/         Video và ảnh bìa của trang chủ
+thu-vien.html               Thư viện (SPA, toàn bộ giao diện và dữ liệu repo)
 assets/
   reviews-data.js           File nguồn của bài review (1.115 repo, chấm điểm 8 tiêu chí), trang không tải file này
   reviews-index.js          Danh sách repo có bài review, sinh từ reviews-data.js

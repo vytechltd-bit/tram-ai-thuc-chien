@@ -2,7 +2,7 @@
    Dữ liệu ở assets/skills-data.js, assets/blog-data.js và assets/blog/<slug>.md, chỉ tải khi mở tab
    hoặc mở bài. Dữ liệu skill do tools/build_skills.py tạo từ tools/skills/, dữ liệu blog do
    tools/import_agentskills.py tạo ra.
-   index.html gọi TramKho.route(hash) khi địa chỉ đổi và TramKho.setActive(tab) khi chuyển tab. */
+   thu-vien.html gọi TramKho.route(hash) khi địa chỉ đổi và TramKho.setActive(tab) khi chuyển tab. */
 (function () {
   var PACK_URL = "goi.html";
   var CODE_URL = "goi.html#nhap-ma";
