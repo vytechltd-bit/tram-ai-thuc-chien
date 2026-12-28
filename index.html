@@ -9,10 +9,10 @@ if(location.hash.indexOf("#/")===0)location.replace("thu-vien.html"+location.sea
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Video Style · Trạm AI Thực Chiến</title>
 <meta name="claude:search" content="Trang trưng bày video làm bằng Video Style: phim hoạt hình, kể chuyện lịch sử, video ngắn và quảng cáo sản phẩm. Rê chuột để xem trước, bấm để xem có tiếng. Nền trắng, chữ đậm rất lớn có video nhỏ xen giữa câu, một phần nền đen cho phim dài. Portfolio, showreel, hồ sơ năng lực làm video.">
-<meta name="description" content="Đưa vài video mẫu, nhận video mới theo phong cách đó. Tuyển tập video làm bằng Video Style.">
+<meta name="description" content="Thấy video nào hay, học được phong cách đó. Dựng bằng gói Claude, Codex hoặc Antigravity của bạn, không cần mua thêm công cụ tạo video AI. Tuyển tập video làm bằng Video Style.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Video Style, tuyển tập video của Tung Nguyen">
-<meta property="og:description" content="Đưa vài video mẫu, nhận video mới theo phong cách đó.">
+<meta property="og:description" content="Thấy video nào hay, học được phong cách đó. Dựng bằng gói Claude, Codex hoặc Antigravity của bạn, không cần mua thêm công cụ tạo video AI.">
 <meta property="og:image" content="https://tramaithucchien.vercel.app/assets/video-style/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -75,6 +75,9 @@ header nav a:hover{background:#f3f3f5}
 .dai video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
 .dai button:hover video{transform:scale(1.05)}
 .dai span{position:absolute;inset:auto 0 0;padding:54px 14px 16px;background:linear-gradient(transparent,#000000d9)}
+.goi{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:20px 48px;margin-top:clamp(40px,5vw,64px);padding:clamp(28px,4vw,52px);border-radius:26px;background:#ffd24a;color:#211806}
+.goi h2{text-align:left;font-size:clamp(27px,3.3vw,44px);line-height:1.18}
+.goi p{font-size:clamp(18px,1.7vw,22px);font-weight:600;line-height:1.4;text-wrap:balance}
 .dai :focus-visible,.dai button:focus-visible{outline-offset:-5px}
 
 .luoi{display:grid;gap:22px 18px;margin-top:clamp(30px,4vw,52px);grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
@@ -129,6 +132,7 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
 @media(max-width:600px){
   .luoi,.phim .luoi{grid-template-columns:minmax(0,1fr)}
   .luoi.doc{grid-template-columns:none}
+  .goi{grid-template-columns:minmax(0,1fr);border-radius:18px}
   .dai{grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px}
   .dai button{aspect-ratio:9/14;font-size:13px}
   .dai span{padding:40px 9px 10px}
@@ -154,10 +158,14 @@ dialog div{display:flex;gap:16px;align-items:center;justify-content:space-betwee
 
 <main>
 <section class="dau" id="dau"><div class="in">
-  <div class="the"><span>25 video hoàn chỉnh</span><span>YouTube, TikTok, Reels, Shorts</span><span>Tiếng Việt và tiếng Anh</span></div>
-  <h1><span>Đưa vài video mẫu.</span> <span>Nhận video&nbsp;mới <strong>theo phong cách đó.</strong></span></h1>
-  <p class="lead">Sáu phong cách dưới đây khác hẳn nhau và cùng làm từ một công cụ: Video&nbsp;Style. Bấm vào từng dải để xem.</p>
+  <div class="the"><span>25 video hoàn chỉnh</span><span>Khổ ngang và khổ dọc</span><span>Tiếng Việt và tiếng Anh</span></div>
+  <h1><span>Thấy video nào hay,</span> <span>học được <strong>phong&nbsp;cách&nbsp;đó.</strong></span></h1>
+  <p class="lead">Đưa vài video mẫu, Video&nbsp;Style học phong cách rồi dựng video mới với nội dung của&nbsp;bạn. Đây là sáu phong cách đã ra thành phẩm, bấm vào để&nbsp;xem.</p>
   <div class="dai" id="phong-cach"></div>
+  <div class="goi">
+    <h2>Dựng hoàn toàn bằng gói Claude, Codex hoặc Antigravity của bạn.</h2>
+    <p>Không cần mua thêm công cụ tạo video AI bên&nbsp;ngoài.</p>
+  </div>
 </div></section>
 
 <section id="ngan" style="padding-top:0"><div class="in">
